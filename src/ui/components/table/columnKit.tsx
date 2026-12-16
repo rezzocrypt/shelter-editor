@@ -1,12 +1,11 @@
-import type { ColumnDef, FilterFn, Row, Table } from './tableFeatures.ts';
+import type { ColumnDef, FilterFn, Table } from './tableFeatures.ts';
 import type { RowData } from '@tanstack/react-table';
 
 import type { ReactNode } from 'react';
 import type { ItemIconType } from '../../../domain/gamedata/visualSchemas.ts';
 import { ItemIcon } from '../ItemIcon.tsx';
-import { IndeterminateCheckbox, RowSelectCheckbox } from '../dwellers/dwellerCells.tsx';
 import { TableActionButton } from './tableCells.tsx';
-import { useT } from '../../../i18n/index.ts';
+import { SelectAllCheckbox, SelectRowCheckbox } from './selectCheckboxes.tsx';
 
 // Shared type-agnostic column factories for the unified table system. Only stateful cells are
 // imported components; keep exports non-components so this file stays Fast-Refresh clean.
@@ -25,39 +24,6 @@ export const prettyBonus = (bonus: string): string => bonus.replace(/([a-z0-9])(
 /** A truncating text cell with the full value shown on hover. */
 export function nameCell(value: string): ReactNode {
   return <span title={value}>{value}</span>;
-}
-
-/** Select-all header checkbox (translated; subscribes to the locale store). */
-function SelectAllCheckbox<T extends RowData>({ table }: { table: Table<T> }) {
-  const t = useT();
-  return (
-    <IndeterminateCheckbox
-      label={t('tableExtra.selectAll')}
-      checked={table.getIsAllRowsSelected()}
-      indeterminate={table.getIsSomeRowsSelected()}
-      onChange={table.getToggleAllRowsSelectedHandler()}
-    />
-  );
-}
-
-/** Per-row select checkbox with a translated, row-specific aria label. */
-function SelectRowCheckbox<T extends RowData>({
-  row,
-  table,
-  getLabel,
-}: {
-  row: Row<T>;
-  table: Table<T>;
-  getLabel: (row: T) => string;
-}) {
-  const t = useT();
-  return (
-    <RowSelectCheckbox
-      row={row}
-      table={table}
-      label={t('tableExtra.selectRow', { name: getLabel(row.original) })}
-    />
-  );
 }
 
 /**
