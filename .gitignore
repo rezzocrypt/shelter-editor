@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Test output
+coverage/
+test-results/
+playwright-report/
+
+# Local game-data extraction output
+tools/AssetRipper/
+tools/export/
+tools/extract/.venv/
+tools/extract/*.json
+tools/extract/__pycache__/
+
+# Personal save files (never commit real saves)
+*.sav
+*.sav.bkp
+# Exception: the bundled new-game baseline save shipped with the app.
+# It is the one intentional committed save - a clean, synthetic-equivalent new vault.
+!/public/baseline/Vault2.sav
+# Season-pass data files (spd.dat / nvf.dat) are also personal saves
+*.dat
+*.dat.bkp
+
+# Env / editor
+.env
+.env.*
+.DS_Store
+*.log
+
+# Local Claude Code settings (per-machine, not shared)
+.claude/settings.local.json
+
+# Local files
+.local/

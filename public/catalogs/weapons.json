@@ -1,0 +1,3558 @@
+[
+  {
+    "id": "032Pistol",
+    "name": ".32 Pistol",
+    "damageMin": 1,
+    "damageMax": 2,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "0.32Pistol",
+    "codeId": "0",
+    "names": {
+      "ru": "Пистолет .32"
+    }
+  },
+  {
+    "id": "032Pistol_ArmorPiercing",
+    "name": "Armor Piercing .32 Pistol",
+    "damageMin": 1,
+    "damageMax": 5,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "0.32Pistol",
+    "codeId": "1",
+    "names": {
+      "ru": "Бронебойный пистолет .32"
+    }
+  },
+  {
+    "id": "032Pistol_Enhanced",
+    "name": "Enhanced .32 Pistol",
+    "damageMin": 1,
+    "damageMax": 3,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "0.32Pistol",
+    "codeId": "2",
+    "names": {
+      "ru": "Улучшенный пистолет .32"
+    }
+  },
+  {
+    "id": "032Pistol_Hardened",
+    "name": "Hardened .32 Pistol",
+    "damageMin": 1,
+    "damageMax": 4,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "0.32Pistol",
+    "codeId": "3",
+    "names": {
+      "ru": "Закаленный пистолет .32"
+    }
+  },
+  {
+    "id": "032Pistol_Rusty",
+    "name": "Rusty .32 Pistol",
+    "damageMin": 1,
+    "damageMax": 1,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "0.32Pistol",
+    "codeId": "4",
+    "names": {
+      "ru": "Ржавый пистолет .32"
+    }
+  },
+  {
+    "id": "032Pistol_WildBillsSidearm",
+    "name": "Wild Bill's Sidearm",
+    "damageMin": 1,
+    "damageMax": 6,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "0.32Pistol",
+    "codeId": "5",
+    "names": {
+      "ru": "Пистолет Дикого Билла"
+    }
+  },
+  {
+    "id": "50CalMachineGun",
+    "name": ".50 Cal Machine Gun",
+    "damageMin": 11,
+    "damageMax": 14,
+    "type": 6,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "50CalMachineGun",
+    "codeId": "238",
+    "names": {
+      "ru": "Пулемет .50 калибра"
+    }
+  },
+  {
+    "id": "50CalMachineGun_ArmorPiercing",
+    "name": "Armor Piercing .50 Cal Machine Gun",
+    "damageMin": 15,
+    "damageMax": 16,
+    "type": 6,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "50CalMachineGun",
+    "codeId": "239",
+    "names": {
+      "ru": "Бронебойный пулемет .50 калибра"
+    }
+  },
+  {
+    "id": "50CalMachineGun_Enhanced",
+    "name": "Enhanced .50 Cal Machine Gun",
+    "damageMin": 12,
+    "damageMax": 14,
+    "type": 6,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "50CalMachineGun",
+    "codeId": "241",
+    "names": {
+      "ru": "Улучшенный пулемет .50 калибра"
+    }
+  },
+  {
+    "id": "50CalMachineGun_Hardened",
+    "name": "Hardened .50 Cal Machine Gun",
+    "damageMin": 13,
+    "damageMax": 15,
+    "type": 6,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "50CalMachineGun",
+    "codeId": "240",
+    "names": {
+      "ru": "Закаленный пулемет .50 калибра"
+    }
+  },
+  {
+    "id": "50CalMachineGun_Rusty",
+    "name": "Rusty .50 Cal Machine Gun",
+    "damageMin": 10,
+    "damageMax": 12,
+    "type": 6,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "50CalMachineGun",
+    "codeId": "242",
+    "names": {
+      "ru": "Ржавый пулемет .50 калибра"
+    }
+  },
+  {
+    "id": "AlienBlaster",
+    "name": "Alien Blaster",
+    "damageMin": 18,
+    "damageMax": 19,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "AlienBlaster",
+    "codeId": "6",
+    "names": {
+      "ru": "Бластер Чужих"
+    }
+  },
+  {
+    "id": "AlienBlaster_Amplified",
+    "name": "Amplified Alien Blaster",
+    "damageMin": 18,
+    "damageMax": 22,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "AlienBlaster",
+    "codeId": "7",
+    "names": {
+      "ru": "Усиленный бластер Чужих"
+    }
+  },
+  {
+    "id": "AlienBlaster_Destabilizer",
+    "name": "Destabilizer",
+    "damageMin": 18,
+    "damageMax": 23,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "AlienBlaster",
+    "codeId": "8",
+    "names": {
+      "ru": "Дестабилизатор"
+    }
+  },
+  {
+    "id": "AlienBlaster_Focused",
+    "name": "Focused Alien Blaster",
+    "damageMin": 18,
+    "damageMax": 21,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "AlienBlaster",
+    "codeId": "9",
+    "names": {
+      "ru": "Сфокусированный бластер Чужих"
+    }
+  },
+  {
+    "id": "AlienBlaster_Rusty",
+    "name": "Rusty Alien Blaster",
+    "damageMin": 18,
+    "damageMax": 18,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "AlienBlaster",
+    "codeId": "10",
+    "names": {
+      "ru": "Ржавый бластер Чужих"
+    }
+  },
+  {
+    "id": "AlienBlaster_Tuned",
+    "name": "Tuned Alien Blaster",
+    "damageMin": 18,
+    "damageMax": 20,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "AlienBlaster",
+    "codeId": "11",
+    "names": {
+      "ru": "Настроенный бластер Чужих"
+    }
+  },
+  {
+    "id": "AlienDisintegrator",
+    "name": "Alien Disintegrator",
+    "damageMin": 17,
+    "damageMax": 17,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "AlienDisintegrator",
+    "codeId": "191",
+    "names": {
+      "ru": "Дезинтегратор Чужих"
+    }
+  },
+  {
+    "id": "AlienDisintegrator_Enhanced",
+    "name": "Enhanced Alien Disintegrator",
+    "damageMin": 18,
+    "damageMax": 18,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "AlienDisintegrator",
+    "codeId": "198",
+    "names": {
+      "ru": "Улучшенный дезинтегратор Чужих"
+    }
+  },
+  {
+    "id": "AlienDisintegrator_Hardened",
+    "name": "Hardened Alien Disintegrator",
+    "damageMin": 19,
+    "damageMax": 19,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "AlienDisintegrator",
+    "codeId": "197",
+    "names": {
+      "ru": "Закаленный дезинтегратор Чужих"
+    }
+  },
+  {
+    "id": "AlienDisintegrator_Rusty",
+    "name": "Rusty Alien Disintegrator",
+    "damageMin": 16,
+    "damageMax": 16,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "AlienDisintegrator",
+    "codeId": "199",
+    "names": {
+      "ru": "Ржавый дезинтегратор Чужих"
+    }
+  },
+  {
+    "id": "AmataPistol",
+    "name": "Amata's Pistol",
+    "damageMin": 2,
+    "damageMax": 5,
+    "type": 2,
+    "tier": 1,
+    "rarity": "None",
+    "sprite": "Pistol",
+    "codeId": "12",
+    "names": {
+      "ru": "Пистолет Аматы"
+    }
+  },
+  {
+    "id": "AssaultRifle",
+    "name": "Assault Rifle",
+    "damageMin": 8,
+    "damageMax": 9,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "AssaultRifle",
+    "codeId": "13",
+    "names": {
+      "ru": "Штурмовая винтовка"
+    }
+  },
+  {
+    "id": "AssaultRifle_ArmorPiercing",
+    "name": "Armor Piercing Assault Rifle",
+    "damageMin": 8,
+    "damageMax": 12,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "AssaultRifle",
+    "codeId": "14",
+    "names": {
+      "ru": "Бронебойная штурмовая винтовка"
+    }
+  },
+  {
+    "id": "AssaultRifle_Enhanced",
+    "name": "Enhanced Assault Rifle",
+    "damageMin": 8,
+    "damageMax": 10,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "AssaultRifle",
+    "codeId": "15",
+    "names": {
+      "ru": "Улучшенная штурмовая винтовка"
+    }
+  },
+  {
+    "id": "AssaultRifle_Hardened",
+    "name": "Hardened Assault Rifle",
+    "damageMin": 8,
+    "damageMax": 11,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "AssaultRifle",
+    "codeId": "16",
+    "names": {
+      "ru": "Закаленная штурмовая винтовка"
+    }
+  },
+  {
+    "id": "AssaultRifle_Infiltrator",
+    "name": "Infiltrator",
+    "damageMin": 8,
+    "damageMax": 13,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "AssaultRifle",
+    "codeId": "17",
+    "names": {
+      "ru": "Лазутчик"
+    }
+  },
+  {
+    "id": "AssaultRifle_Rusty",
+    "name": "Rusty Assault Rifle",
+    "damageMin": 8,
+    "damageMax": 8,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "AssaultRifle",
+    "codeId": "18",
+    "names": {
+      "ru": "Ржавая штурмовая винтовка"
+    }
+  },
+  {
+    "id": "AssaultronHead",
+    "name": "Assaultron Head",
+    "damageMin": 8,
+    "damageMax": 12,
+    "type": 2,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "AssaultronHead",
+    "codeId": "193",
+    "names": {
+      "ru": "Голова Ассаустрона"
+    }
+  },
+  {
+    "id": "AssaultronHead_Enhanced",
+    "name": "Enhanced Assaultron Head",
+    "damageMin": 9,
+    "damageMax": 13,
+    "type": 2,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "AssaultronHead",
+    "codeId": "216",
+    "names": {
+      "ru": "Улучшенная голова Ассаустрона"
+    }
+  },
+  {
+    "id": "AssaultronHead_Hardened",
+    "name": "Hardened Assaultron Head",
+    "damageMin": 10,
+    "damageMax": 14,
+    "type": 2,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "AssaultronHead",
+    "codeId": "215",
+    "names": {
+      "ru": "Закаленная голова Ассаустрона"
+    }
+  },
+  {
+    "id": "AssaultronHead_Rusty",
+    "name": "Rusty Assaultron Head",
+    "damageMin": 7,
+    "damageMax": 11,
+    "type": 2,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "AssaultronHead",
+    "codeId": "217",
+    "names": {
+      "ru": "Ржавая голова Ассаустрона"
+    }
+  },
+  {
+    "id": "BBGun",
+    "name": "BB Gun",
+    "damageMin": 0,
+    "damageMax": 2,
+    "type": 4,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "BBGun",
+    "codeId": "19",
+    "names": {
+      "ru": "Пневматическая винтовка"
+    }
+  },
+  {
+    "id": "BBGun_ArmorPiercing",
+    "name": "Armor Piercing BB Gun",
+    "damageMin": 0,
+    "damageMax": 5,
+    "type": 4,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "BBGun",
+    "codeId": "20",
+    "names": {
+      "ru": "Бронебойная пневматическая винтовка"
+    }
+  },
+  {
+    "id": "BBGun_Enhanced",
+    "name": "Enhanced BB Gun",
+    "damageMin": 0,
+    "damageMax": 3,
+    "type": 4,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "BBGun",
+    "codeId": "21",
+    "names": {
+      "ru": "Улучшенная пневматическая винтовка"
+    }
+  },
+  {
+    "id": "BBGun_Hardened",
+    "name": "Hardened BB Gun",
+    "damageMin": 0,
+    "damageMax": 4,
+    "type": 4,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "BBGun",
+    "codeId": "22",
+    "names": {
+      "ru": "Закаленная пневматическая винтовка"
+    }
+  },
+  {
+    "id": "BBGun_RedRocket",
+    "name": "Red Rocket",
+    "damageMin": 0,
+    "damageMax": 6,
+    "type": 4,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "BBGun",
+    "codeId": "23",
+    "names": {
+      "ru": "Ред Рокет"
+    }
+  },
+  {
+    "id": "BBGun_Rusty",
+    "name": "Rusty BB Gun",
+    "damageMin": 0,
+    "damageMax": 1,
+    "type": 4,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "BBGun",
+    "codeId": "24",
+    "names": {
+      "ru": "Ржавая пневматическая винтовка"
+    }
+  },
+  {
+    "id": "BOSAssaultRifle",
+    "name": "BOS Assault Rifle",
+    "damageMin": 16,
+    "damageMax": 16,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "BOSAssaultRifle",
+    "codeId": "233",
+    "names": {
+      "ru": "Штурмовая винтовка Братства Стали"
+    }
+  },
+  {
+    "id": "BOSAssaultRifle_ArmorPiercing",
+    "name": "Armor Piercing BOS Assault Rifle",
+    "damageMin": 19,
+    "damageMax": 21,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "BOSAssaultRifle",
+    "codeId": "229",
+    "names": {
+      "ru": "Бронебойная штурмовая винтовка Братства Стали"
+    }
+  },
+  {
+    "id": "BOSAssaultRifle_Enhanced",
+    "name": "Enhanced BOS Assault Rifle",
+    "damageMin": 16,
+    "damageMax": 18,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "BOSAssaultRifle",
+    "codeId": "230",
+    "names": {
+      "ru": "Улучшенная штурмовая винтовка Братства Стали"
+    }
+  },
+  {
+    "id": "BOSAssaultRifle_Hardened",
+    "name": "Hardened BOS Assault Rifle",
+    "damageMin": 17,
+    "damageMax": 19,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "BOSAssaultRifle",
+    "codeId": "231",
+    "names": {
+      "ru": "Закаленная штурмовая винтовка Братства Стали"
+    }
+  },
+  {
+    "id": "BOSAssaultRifle_Rusty",
+    "name": "Rusty BOS Assault Rifle",
+    "damageMin": 15,
+    "damageMax": 15,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "BOSAssaultRifle",
+    "codeId": "232",
+    "names": {
+      "ru": "Ржавая штурмовая винтовка Братства Стали"
+    }
+  },
+  {
+    "id": "CombatShotgun",
+    "name": "Combat Shotgun",
+    "damageMin": 13,
+    "damageMax": 14,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "CombatShogun",
+    "codeId": "26",
+    "names": {
+      "ru": "Боевой дробовик"
+    }
+  },
+  {
+    "id": "CombatShotgun_CharonsShotgun",
+    "name": "Charon's Shotgun",
+    "damageMin": 13,
+    "damageMax": 18,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "CombatShogun",
+    "codeId": "27",
+    "names": {
+      "ru": "Дробовик Харона"
+    }
+  },
+  {
+    "id": "CombatShotgun_DoubleBarrelled",
+    "name": "Double-Barrel Combat Shotgun",
+    "damageMin": 13,
+    "damageMax": 17,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "CombatShogun",
+    "codeId": "28",
+    "names": {
+      "ru": "Двуствольный боевой дробовик"
+    }
+  },
+  {
+    "id": "CombatShotgun_Enhanced",
+    "name": "Enhanced Combat Shotgun",
+    "damageMin": 13,
+    "damageMax": 15,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "CombatShogun",
+    "codeId": "29",
+    "names": {
+      "ru": "Улучшенный боевой дробовик"
+    }
+  },
+  {
+    "id": "CombatShotgun_Hardened",
+    "name": "Hardened Combat Shotgun",
+    "damageMin": 13,
+    "damageMax": 16,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "CombatShogun",
+    "codeId": "30",
+    "names": {
+      "ru": "Закаленный боевой дробовик"
+    }
+  },
+  {
+    "id": "CombatShotgun_Rusty",
+    "name": "Rusty Combat Shotgun",
+    "damageMin": 13,
+    "damageMax": 13,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "CombatShogun",
+    "codeId": "31",
+    "names": {
+      "ru": "Ржавый боевой дробовик"
+    }
+  },
+  {
+    "id": "Cryolator",
+    "name": "Cryolator",
+    "damageMin": 20,
+    "damageMax": 24,
+    "type": 3,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "Cryolator",
+    "codeId": "243",
+    "names": {
+      "ru": "Криолатор"
+    }
+  },
+  {
+    "id": "EnclavePlasmaRifle",
+    "name": "Enclave Plasma Rifle",
+    "damageMin": 18,
+    "damageMax": 22,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "Enclave_PlasmaRifle",
+    "codeId": "252",
+    "names": {
+      "ru": "Плазменная винтовка Анклава"
+    }
+  },
+  {
+    "id": "Fatman",
+    "name": "Fat Man",
+    "damageMin": 22,
+    "damageMax": 23,
+    "type": 5,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "FatMan",
+    "codeId": "32",
+    "names": {
+      "ru": "Толстяк"
+    }
+  },
+  {
+    "id": "Fatman_Enhanced",
+    "name": "Enhanced Fat Man",
+    "damageMin": 22,
+    "damageMax": 24,
+    "type": 5,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "FatMan",
+    "codeId": "33",
+    "names": {
+      "ru": "Улучшенный Толстяк"
+    }
+  },
+  {
+    "id": "Fatman_Guided",
+    "name": "Guided Fat Man",
+    "damageMin": 22,
+    "damageMax": 26,
+    "type": 5,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "FatMan",
+    "codeId": "34",
+    "names": {
+      "ru": "Управляемый Толстяк"
+    }
+  },
+  {
+    "id": "Fatman_Hardened",
+    "name": "Hardened Fat Man",
+    "damageMin": 22,
+    "damageMax": 25,
+    "type": 5,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "FatMan",
+    "codeId": "35",
+    "names": {
+      "ru": "Закаленный Толстяк"
+    }
+  },
+  {
+    "id": "Fatman_Mirv",
+    "name": "MIRV",
+    "damageMin": 22,
+    "damageMax": 27,
+    "type": 5,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "FatMan",
+    "codeId": "36",
+    "names": {
+      "ru": "MIRV"
+    }
+  },
+  {
+    "id": "Fatman_Rusty",
+    "name": "Rusty Fat Man",
+    "damageMin": 22,
+    "damageMax": 22,
+    "type": 5,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "FatMan",
+    "codeId": "37",
+    "names": {
+      "ru": "Ржавый Толстяк"
+    }
+  },
+  {
+    "id": "Fist",
+    "name": "Fist",
+    "damageMin": 1,
+    "damageMax": 1,
+    "type": 1,
+    "tier": 1,
+    "rarity": "None",
+    "sprite": "Fist",
+    "codeId": "38",
+    "names": {
+      "ru": "Кулак"
+    }
+  },
+  {
+    "id": "Flamer",
+    "name": "Flamer",
+    "damageMin": 15,
+    "damageMax": 16,
+    "type": 3,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "Flamer",
+    "codeId": "39",
+    "names": {
+      "ru": "Огнемет"
+    }
+  },
+  {
+    "id": "Flamer_Burnmaster",
+    "name": "Burnmaster",
+    "damageMin": 15,
+    "damageMax": 20,
+    "type": 3,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "Flamer",
+    "codeId": "40",
+    "names": {
+      "ru": "Повелитель пламени"
+    }
+  },
+  {
+    "id": "Flamer_Enhanced",
+    "name": "Enhanced Flamer",
+    "damageMin": 15,
+    "damageMax": 17,
+    "type": 3,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "Flamer",
+    "codeId": "41",
+    "names": {
+      "ru": "Улучшенный огнемет"
+    }
+  },
+  {
+    "id": "Flamer_Hardened",
+    "name": "Hardened Flamer",
+    "damageMin": 15,
+    "damageMax": 18,
+    "type": 3,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "Flamer",
+    "codeId": "42",
+    "names": {
+      "ru": "Закаленный огнемет"
+    }
+  },
+  {
+    "id": "Flamer_Pressurized",
+    "name": "Pressurized Flamer",
+    "damageMin": 15,
+    "damageMax": 19,
+    "type": 3,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "Flamer",
+    "codeId": "43",
+    "names": {
+      "ru": "Огнемет под давлением"
+    }
+  },
+  {
+    "id": "Flamer_Rusty",
+    "name": "Rusty Flamer",
+    "damageMin": 15,
+    "damageMax": 15,
+    "type": 3,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "Flamer",
+    "codeId": "44",
+    "names": {
+      "ru": "Ржавый огнемет"
+    }
+  },
+  {
+    "id": "GatlingLaser",
+    "name": "Gatling Laser",
+    "damageMin": 21,
+    "damageMax": 22,
+    "type": 7,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "GatlingLaser",
+    "codeId": "45",
+    "names": {
+      "ru": "Гатлинг-лазер"
+    }
+  },
+  {
+    "id": "GatlingLaser_Amplified",
+    "name": "Amplified Gatling Laser",
+    "damageMin": 21,
+    "damageMax": 25,
+    "type": 7,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "GatlingLaser",
+    "codeId": "46",
+    "names": {
+      "ru": "Усиленный гатлинг-лазер"
+    }
+  },
+  {
+    "id": "GatlingLaser_Focused",
+    "name": "Focused Gatling Laser",
+    "damageMin": 21,
+    "damageMax": 24,
+    "type": 7,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "GatlingLaser",
+    "codeId": "47",
+    "names": {
+      "ru": "Сфокусированный гатлинг-лазер"
+    }
+  },
+  {
+    "id": "GatlingLaser_Rusty",
+    "name": "Rusty Gatling Laser",
+    "damageMin": 21,
+    "damageMax": 21,
+    "type": 7,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "GatlingLaser",
+    "codeId": "48",
+    "names": {
+      "ru": "Ржавый гатлинг-лазер"
+    }
+  },
+  {
+    "id": "GatlingLaser_Tuned",
+    "name": "Tuned Gatling Laser",
+    "damageMin": 21,
+    "damageMax": 23,
+    "type": 7,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "GatlingLaser",
+    "codeId": "49",
+    "names": {
+      "ru": "Настроенный гатлинг-лазер"
+    }
+  },
+  {
+    "id": "GatlingLaser_Vengeance",
+    "name": "Vengeance",
+    "damageMin": 21,
+    "damageMax": 26,
+    "type": 7,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "GatlingLaser",
+    "codeId": "50",
+    "names": {
+      "ru": "Возмездие"
+    }
+  },
+  {
+    "id": "GaussPistol_Enhanced",
+    "name": "Enhanced Gauss Pistol",
+    "damageMin": 14,
+    "damageMax": 14,
+    "type": 2,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "GaussPistolRusty",
+    "codeId": "213",
+    "names": {
+      "ru": "Улучшенный гаусс-пистолет"
+    }
+  },
+  {
+    "id": "GaussPistol_Focused",
+    "name": "Focused Gauss Pistol",
+    "damageMin": 13,
+    "damageMax": 13,
+    "type": 2,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "GaussPistolRusty",
+    "codeId": "214",
+    "names": {
+      "ru": "Сфокусированный гаусс-пистолет"
+    }
+  },
+  {
+    "id": "GaussPistol_Hardened",
+    "name": "Hardened Gauss Pistol",
+    "damageMin": 15,
+    "damageMax": 15,
+    "type": 2,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "GaussPistolRusty",
+    "codeId": "212",
+    "names": {
+      "ru": "Закаленный гаусс-пистолет"
+    }
+  },
+  {
+    "id": "GaussPistol_Rusty",
+    "name": "Rusty Gauss Pistol",
+    "damageMin": 12,
+    "damageMax": 12,
+    "type": 2,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "GaussPistolRusty",
+    "codeId": "188",
+    "names": {
+      "ru": "Ржавый гаусс-пистолет"
+    }
+  },
+  {
+    "id": "GaussRifle",
+    "name": "Gauss Rifle",
+    "damageMin": 16,
+    "damageMax": 17,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "GaussRifle",
+    "codeId": "51",
+    "names": {
+      "ru": "Гаусс-винтовка"
+    }
+  },
+  {
+    "id": "GaussRifle_Accelerated",
+    "name": "Accelerated Gauss Rifle",
+    "damageMin": 16,
+    "damageMax": 20,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "GaussRifle",
+    "codeId": "190",
+    "names": {
+      "ru": "Ускоренная гаусс-винтовка"
+    }
+  },
+  {
+    "id": "GaussRifle_Enhanced",
+    "name": "Enhanced Gauss Rifle",
+    "damageMin": 16,
+    "damageMax": 18,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "GaussRifle",
+    "codeId": "53",
+    "names": {
+      "ru": "Улучшенная гаусс-винтовка"
+    }
+  },
+  {
+    "id": "GaussRifle_Hardened",
+    "name": "Hardened Gauss Rifle",
+    "damageMin": 16,
+    "damageMax": 19,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "GaussRifle",
+    "codeId": "54",
+    "names": {
+      "ru": "Закаленная гаусс-винтовка"
+    }
+  },
+  {
+    "id": "GaussRifle_Magnetro4000",
+    "name": "Magnetron 4000",
+    "damageMin": 16,
+    "damageMax": 21,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "GaussRifle",
+    "codeId": "55",
+    "names": {
+      "ru": "Магнетрон 4000"
+    }
+  },
+  {
+    "id": "GaussRifle_Rusty",
+    "name": "Rusty Gauss Rifle",
+    "damageMin": 16,
+    "damageMax": 16,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "GaussRifle",
+    "codeId": "56",
+    "names": {
+      "ru": "Ржавая гаусс-винтовка"
+    }
+  },
+  {
+    "id": "GhoulRevolver",
+    "name": "Ghoul Revolver",
+    "damageMin": 8,
+    "damageMax": 12,
+    "type": 2,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "GhoulRevolver",
+    "codeId": "221",
+    "names": {
+      "ru": "Револьвер гуля"
+    }
+  },
+  {
+    "id": "GrognaksAxe",
+    "name": "Grognak's Axe",
+    "damageMin": 18,
+    "damageMax": 26,
+    "type": 17,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "GrognaksAxe",
+    "codeId": "194",
+    "names": {
+      "ru": "Топор Грогнака"
+    }
+  },
+  {
+    "id": "HuntingRifle",
+    "name": "Hunting Rifle",
+    "damageMin": 5,
+    "damageMax": 6,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Normal",
+    "sprite": "HuntingRifle",
+    "codeId": "57",
+    "names": {
+      "ru": "Охотничья винтовка"
+    }
+  },
+  {
+    "id": "HuntingRifle_ArmorPiercing",
+    "name": "Armor Piercing Hunting Rifle",
+    "damageMin": 5,
+    "damageMax": 9,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "HuntingRifle",
+    "codeId": "58",
+    "names": {
+      "ru": "Бронебойная охотничья винтовка"
+    }
+  },
+  {
+    "id": "HuntingRifle_Enhanced",
+    "name": "Enhanced Hunting Rifle",
+    "damageMin": 5,
+    "damageMax": 7,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Normal",
+    "sprite": "HuntingRifle",
+    "codeId": "59",
+    "names": {
+      "ru": "Улучшенная охотничья винтовка"
+    }
+  },
+  {
+    "id": "HuntingRifle_Hardened",
+    "name": "Hardened Hunting Rifle",
+    "damageMin": 5,
+    "damageMax": 8,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "HuntingRifle",
+    "codeId": "60",
+    "names": {
+      "ru": "Закаленная охотничья винтовка"
+    }
+  },
+  {
+    "id": "HuntingRifle_OlPainless",
+    "name": "Ol' Painless",
+    "damageMin": 5,
+    "damageMax": 10,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "HuntingRifle",
+    "codeId": "61",
+    "names": {
+      "ru": "Безболезненный"
+    }
+  },
+  {
+    "id": "HuntingRifle_Rusty",
+    "name": "Rusty Hunting Rifle",
+    "damageMin": 5,
+    "damageMax": 5,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Normal",
+    "sprite": "HuntingRifle",
+    "codeId": "62",
+    "names": {
+      "ru": "Ржавая охотничья винтовка"
+    }
+  },
+  {
+    "id": "InstitutePistol",
+    "name": "Institute Pistol",
+    "damageMin": 9,
+    "damageMax": 11,
+    "type": 11,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "InstitutePistol",
+    "codeId": "161",
+    "names": {
+      "ru": "Пистолет Института"
+    }
+  },
+  {
+    "id": "InstitutePistol_Apotheosis",
+    "name": "Apotheosis",
+    "damageMin": 14,
+    "damageMax": 21,
+    "type": 11,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "InstitutePistol",
+    "codeId": "166",
+    "names": {
+      "ru": "Апофеоз"
+    }
+  },
+  {
+    "id": "InstitutePistol_Improved",
+    "name": "Improved Institute Pistol",
+    "damageMin": 11,
+    "damageMax": 15,
+    "type": 11,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "InstitutePistol",
+    "codeId": "163",
+    "names": {
+      "ru": "Усовершенствованный пистолет Института"
+    }
+  },
+  {
+    "id": "InstitutePistol_Incendiary",
+    "name": "Incendiary Institute Pistol",
+    "damageMin": 10,
+    "damageMax": 13,
+    "type": 11,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "InstitutePistol",
+    "codeId": "162",
+    "names": {
+      "ru": "Зажигательный пистолет Института"
+    }
+  },
+  {
+    "id": "InstitutePistol_Scattered",
+    "name": "Scattered Institute Pistol",
+    "damageMin": 13,
+    "damageMax": 19,
+    "type": 11,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "InstitutePistol",
+    "codeId": "165",
+    "names": {
+      "ru": "Разбросной пистолет Института"
+    }
+  },
+  {
+    "id": "InstitutePistol_Scoped",
+    "name": "Scoped Institute Pistol",
+    "damageMin": 12,
+    "damageMax": 17,
+    "type": 11,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "InstitutePistol",
+    "codeId": "164",
+    "names": {
+      "ru": "Пистолет Института с прицелом"
+    }
+  },
+  {
+    "id": "InstituteRifle",
+    "name": "Institute Rifle",
+    "damageMin": 14,
+    "damageMax": 16,
+    "type": 12,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "InstituteRifle",
+    "codeId": "167",
+    "names": {
+      "ru": "Винтовка Института"
+    }
+  },
+  {
+    "id": "InstituteRifle_Excited",
+    "name": "Excited Institute Rifle",
+    "damageMin": 15,
+    "damageMax": 18,
+    "type": 12,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "InstituteRifle",
+    "codeId": "169",
+    "names": {
+      "ru": "Активированная винтовка Института"
+    }
+  },
+  {
+    "id": "InstituteRifle_Long",
+    "name": "Long Institute Rifle",
+    "damageMin": 16,
+    "damageMax": 20,
+    "type": 12,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "InstituteRifle",
+    "codeId": "168",
+    "names": {
+      "ru": "Длинная винтовка Института"
+    }
+  },
+  {
+    "id": "InstituteRifle_NightVision",
+    "name": "Night-Vision Institute Rifle",
+    "damageMin": 17,
+    "damageMax": 22,
+    "type": 12,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "InstituteRifle",
+    "codeId": "170",
+    "names": {
+      "ru": "Винтовка Института с ночным прицелом"
+    }
+  },
+  {
+    "id": "InstituteRifle_Targeting",
+    "name": "Targeting Institute Rifle",
+    "damageMin": 18,
+    "damageMax": 24,
+    "type": 12,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "InstituteRifle",
+    "codeId": "171",
+    "names": {
+      "ru": "Винтовка Института с наводкой"
+    }
+  },
+  {
+    "id": "InstituteRifle_VirgilsRifle",
+    "name": "Virgil's Rifle",
+    "damageMin": 19,
+    "damageMax": 26,
+    "type": 12,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "InstituteRifle",
+    "codeId": "172",
+    "names": {
+      "ru": "Винтовка Вирджила"
+    }
+  },
+  {
+    "id": "JunkJet",
+    "name": "Junk Jet",
+    "damageMin": 13,
+    "damageMax": 15,
+    "type": 9,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "JunkJet",
+    "codeId": "173",
+    "names": {
+      "ru": "Мусоромет"
+    }
+  },
+  {
+    "id": "JunkJet_Electrified",
+    "name": "Electrified Junk Jet",
+    "damageMin": 16,
+    "damageMax": 21,
+    "type": 9,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "JunkJet",
+    "codeId": "176",
+    "names": {
+      "ru": "Электрический мусоромет"
+    }
+  },
+  {
+    "id": "JunkJet_Flaming",
+    "name": "Flaming Junk Jet",
+    "damageMin": 17,
+    "damageMax": 23,
+    "type": 9,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "JunkJet",
+    "codeId": "177",
+    "names": {
+      "ru": "Огненный мусоромет"
+    }
+  },
+  {
+    "id": "JunkJet_RecoilCompensated",
+    "name": "Recoil Compensated Junk Jet",
+    "damageMin": 14,
+    "damageMax": 17,
+    "type": 9,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "JunkJet",
+    "codeId": "174",
+    "names": {
+      "ru": "Мусоромет с компенсатором отдачи"
+    }
+  },
+  {
+    "id": "JunkJet_Tactical",
+    "name": "Tactical Junk Jet",
+    "damageMin": 15,
+    "damageMax": 19,
+    "type": 9,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "JunkJet",
+    "codeId": "175",
+    "names": {
+      "ru": "Тактический мусоромет"
+    }
+  },
+  {
+    "id": "JunkJet_TechniciansRevenge",
+    "name": "Technician's Revenge",
+    "damageMin": 18,
+    "damageMax": 25,
+    "type": 9,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "JunkJet",
+    "codeId": "178",
+    "names": {
+      "ru": "Месть техника"
+    }
+  },
+  {
+    "id": "KelloggsPistol",
+    "name": "Kellogg's Pistol",
+    "damageMin": 15,
+    "damageMax": 27,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "KelloggsGun",
+    "codeId": "253",
+    "names": {
+      "ru": "Пистолет Келлога"
+    }
+  },
+  {
+    "id": "LaserMusket",
+    "name": "Laser Musket",
+    "damageMin": 10,
+    "damageMax": 13,
+    "type": 4,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "LaserMusket",
+    "codeId": "63",
+    "names": {
+      "ru": "Лазерный мушкет"
+    }
+  },
+  {
+    "id": "LaserPistol",
+    "name": "Laser Pistol",
+    "damageMin": 7,
+    "damageMax": 8,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "LaserPistol",
+    "codeId": "64",
+    "names": {
+      "ru": "Лазерный пистолет"
+    }
+  },
+  {
+    "id": "LaserPistol_Amplified",
+    "name": "Amplified Laser Pistol",
+    "damageMin": 7,
+    "damageMax": 11,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "LaserPistol",
+    "codeId": "65",
+    "names": {
+      "ru": "Усиленный лазерный пистолет"
+    }
+  },
+  {
+    "id": "LaserPistol_Focused",
+    "name": "Focused Laser Pistol",
+    "damageMin": 7,
+    "damageMax": 10,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "LaserPistol",
+    "codeId": "66",
+    "names": {
+      "ru": "Сфокусированный лазерный пистолет"
+    }
+  },
+  {
+    "id": "LaserPistol_Rusty",
+    "name": "Rusty Laser Pistol",
+    "damageMin": 7,
+    "damageMax": 7,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "LaserPistol",
+    "codeId": "67",
+    "names": {
+      "ru": "Ржавый лазерный пистолет"
+    }
+  },
+  {
+    "id": "LaserPistol_SmugglersEnd",
+    "name": "Smuggler's End",
+    "damageMin": 7,
+    "damageMax": 12,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "LaserPistol",
+    "codeId": "68",
+    "names": {
+      "ru": "Конец контрабандиста"
+    }
+  },
+  {
+    "id": "LaserPistol_Tuned",
+    "name": "Tuned Laser Pistol",
+    "damageMin": 7,
+    "damageMax": 9,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "LaserPistol",
+    "codeId": "69",
+    "names": {
+      "ru": "Настроенный лазерный пистолет"
+    }
+  },
+  {
+    "id": "LaserRifle",
+    "name": "Laser Rifle",
+    "damageMin": 12,
+    "damageMax": 13,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "LaserRifle",
+    "codeId": "70",
+    "names": {
+      "ru": "Лазерная винтовка"
+    }
+  },
+  {
+    "id": "LaserRifle_Amplified",
+    "name": "Amplified Laser Rifle",
+    "damageMin": 12,
+    "damageMax": 16,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "LaserRifle",
+    "codeId": "71",
+    "names": {
+      "ru": "Усиленная лазерная винтовка"
+    }
+  },
+  {
+    "id": "LaserRifle_Focused",
+    "name": "Focused Laser Rifle",
+    "damageMin": 12,
+    "damageMax": 15,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "LaserRifle",
+    "codeId": "72",
+    "names": {
+      "ru": "Сфокусированная лазерная винтовка"
+    }
+  },
+  {
+    "id": "LaserRifle_Rusty",
+    "name": "Rusty Laser Rifle",
+    "damageMin": 12,
+    "damageMax": 12,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "LaserRifle",
+    "codeId": "73",
+    "names": {
+      "ru": "Ржавая лазерная винтовка"
+    }
+  },
+  {
+    "id": "LaserRifle_Tuned",
+    "name": "Tuned Laser Rifle",
+    "damageMin": 12,
+    "damageMax": 14,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "LaserRifle",
+    "codeId": "74",
+    "names": {
+      "ru": "Настроенная лазерная винтовка"
+    }
+  },
+  {
+    "id": "LaserRifle_WaserWifle",
+    "name": "Wazer Wifle",
+    "damageMin": 12,
+    "damageMax": 17,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "LaserRifle",
+    "codeId": "75",
+    "names": {
+      "ru": "Вейзер Вифл"
+    }
+  },
+  {
+    "id": "LeverActionRifle_Henrietta",
+    "name": "Henrietta",
+    "damageMin": 13,
+    "damageMax": 16,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "Henrietta",
+    "codeId": "179",
+    "names": {
+      "ru": "Генриетта"
+    }
+  },
+  {
+    "id": "Magnum",
+    "name": "Scoped .44",
+    "damageMin": 3,
+    "damageMax": 4,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "MagnumRevolver",
+    "codeId": "76",
+    "names": {
+      "ru": "Револьвер .44 с прицелом"
+    }
+  },
+  {
+    "id": "Magnum_ArmorPiercing",
+    "name": "Armor Piercing Scoped .44",
+    "damageMin": 3,
+    "damageMax": 7,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "MagnumRevolver",
+    "codeId": "77",
+    "names": {
+      "ru": "Бронебойный револьвер .44 с прицелом"
+    }
+  },
+  {
+    "id": "Magnum_Blackhawk",
+    "name": "Blackhawk",
+    "damageMin": 3,
+    "damageMax": 8,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "MagnumRevolver",
+    "codeId": "78",
+    "names": {
+      "ru": "Черный ястреб"
+    }
+  },
+  {
+    "id": "Magnum_Enhanced",
+    "name": "Enhanced Scoped .44",
+    "damageMin": 3,
+    "damageMax": 5,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "MagnumRevolver",
+    "codeId": "79",
+    "names": {
+      "ru": "Улучшенный револьвер .44 с прицелом"
+    }
+  },
+  {
+    "id": "Magnum_Hardened",
+    "name": "Hardened Scoped .44",
+    "damageMin": 3,
+    "damageMax": 6,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "MagnumRevolver",
+    "codeId": "80",
+    "names": {
+      "ru": "Закаленный револьвер .44 с прицелом"
+    }
+  },
+  {
+    "id": "Magnum_Rusty",
+    "name": "Rusty Scoped .44",
+    "damageMin": 3,
+    "damageMax": 3,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "MagnumRevolver",
+    "codeId": "81",
+    "names": {
+      "ru": "Ржавый револьвер .44 с прицелом"
+    }
+  },
+  {
+    "id": "MaresLeg",
+    "name": "Mare's Leg",
+    "damageMin": 9,
+    "damageMax": 13,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "MaresLeg",
+    "codeId": "218",
+    "names": {
+      "ru": "Кобылья нога"
+    }
+  },
+  {
+    "id": "Melee_BaseballBat",
+    "name": "Baseball Bat",
+    "damageMin": 5,
+    "damageMax": 15,
+    "type": 13,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "baseball_bat",
+    "codeId": "182",
+    "names": {
+      "ru": "Бейсбольная бита"
+    }
+  },
+  {
+    "id": "Melee_ButcherKnife",
+    "name": "Butcher Knife",
+    "damageMin": 8,
+    "damageMax": 18,
+    "type": 16,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "machete",
+    "codeId": "183",
+    "names": {
+      "ru": "Нож мясника"
+    }
+  },
+  {
+    "id": "Melee_FireHydrantBat",
+    "name": "Fire Hydrant Bat",
+    "damageMin": 19,
+    "damageMax": 31,
+    "type": 13,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "Fire_Hydrant_Bat",
+    "codeId": "186",
+    "names": {
+      "ru": "Бита из пожарного гидранта"
+    }
+  },
+  {
+    "id": "Melee_KitchenKnife",
+    "name": "Kitchen Knife",
+    "damageMin": 3,
+    "damageMax": 11,
+    "type": 16,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "butcher_knife",
+    "codeId": "181",
+    "names": {
+      "ru": "Кухонный нож"
+    }
+  },
+  {
+    "id": "Melee_Pickaxe",
+    "name": "Pickaxe",
+    "damageMin": 11,
+    "damageMax": 21,
+    "type": 17,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "PickAxe",
+    "codeId": "184",
+    "names": {
+      "ru": "Кирка"
+    }
+  },
+  {
+    "id": "Melee_PoolCue",
+    "name": "Pool Cue",
+    "damageMin": 0,
+    "damageMax": 8,
+    "type": 18,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "taco",
+    "codeId": "180",
+    "names": {
+      "ru": "Кий для бильярда"
+    }
+  },
+  {
+    "id": "Melee_RaiderSword",
+    "name": "Relentless Raider Sword",
+    "damageMin": 16,
+    "damageMax": 28,
+    "type": 19,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "bumper_sword",
+    "codeId": "185",
+    "names": {
+      "ru": "Меч неумолимого рейдера"
+    }
+  },
+  {
+    "id": "Minigun",
+    "name": "Minigun",
+    "damageMin": 19,
+    "damageMax": 20,
+    "type": 6,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "Minigun",
+    "codeId": "82",
+    "names": {
+      "ru": "Миниган"
+    }
+  },
+  {
+    "id": "Minigun_ArmorPiercing",
+    "name": "Armor Piercing Minigun",
+    "damageMin": 19,
+    "damageMax": 23,
+    "type": 6,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "Minigun",
+    "codeId": "83",
+    "names": {
+      "ru": "Бронебойный миниган"
+    }
+  },
+  {
+    "id": "Minigun_Enhanced",
+    "name": "Enhanced Minigun",
+    "damageMin": 19,
+    "damageMax": 21,
+    "type": 6,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "Minigun",
+    "codeId": "84",
+    "names": {
+      "ru": "Улучшенный миниган"
+    }
+  },
+  {
+    "id": "Minigun_Hardened",
+    "name": "Hardened Minigun",
+    "damageMin": 19,
+    "damageMax": 22,
+    "type": 6,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "Minigun",
+    "codeId": "85",
+    "names": {
+      "ru": "Закаленный миниган"
+    }
+  },
+  {
+    "id": "Minigun_LeadBelcher",
+    "name": "Lead Belcher",
+    "damageMin": 19,
+    "damageMax": 24,
+    "type": 6,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "Minigun",
+    "codeId": "86",
+    "names": {
+      "ru": "Пожиратель свинца"
+    }
+  },
+  {
+    "id": "Minigun_Rusty",
+    "name": "Rusty Minigun",
+    "damageMin": 19,
+    "damageMax": 19,
+    "type": 6,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "Minigun",
+    "codeId": "87",
+    "names": {
+      "ru": "Ржавый миниган"
+    }
+  },
+  {
+    "id": "MissilLauncher",
+    "name": "Missile Launcher",
+    "damageMin": 20,
+    "damageMax": 21,
+    "type": 8,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "MissileLauncher",
+    "codeId": "88",
+    "names": {
+      "ru": "Ракетная установка"
+    }
+  },
+  {
+    "id": "MissilLauncher_Enhanced",
+    "name": "Enhanced Missile Launcher",
+    "damageMin": 20,
+    "damageMax": 22,
+    "type": 8,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "MissileLauncher",
+    "codeId": "89",
+    "names": {
+      "ru": "Улучшенная ракетная установка"
+    }
+  },
+  {
+    "id": "MissilLauncher_Guided",
+    "name": "Guided Missile Launcher",
+    "damageMin": 20,
+    "damageMax": 24,
+    "type": 8,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "MissileLauncher",
+    "codeId": "90",
+    "names": {
+      "ru": "Управляемая ракетная установка"
+    }
+  },
+  {
+    "id": "MissilLauncher_Hardened",
+    "name": "Hardened Missile Launcher",
+    "damageMin": 20,
+    "damageMax": 23,
+    "type": 8,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "MissileLauncher",
+    "codeId": "91",
+    "names": {
+      "ru": "Закаленная ракетная установка"
+    }
+  },
+  {
+    "id": "MissilLauncher_MissLauncher",
+    "name": "Miss Launcher",
+    "damageMin": 20,
+    "damageMax": 25,
+    "type": 8,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "MissileLauncher",
+    "codeId": "92",
+    "names": {
+      "ru": "Промах"
+    }
+  },
+  {
+    "id": "MissilLauncher_Rusty",
+    "name": "Rusty Missile Launcher",
+    "damageMin": 20,
+    "damageMax": 20,
+    "type": 8,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "MissileLauncher",
+    "codeId": "93",
+    "names": {
+      "ru": "Ржавая ракетная установка"
+    }
+  },
+  {
+    "id": "MountainMomma",
+    "name": "Mountain Momma",
+    "damageMin": 14,
+    "damageMax": 19,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "CombatShogun",
+    "codeId": "196",
+    "names": {
+      "ru": "Горная мамаша"
+    }
+  },
+  {
+    "id": "PipePistol",
+    "name": "Pipe Pistol",
+    "damageMin": 1,
+    "damageMax": 3,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "PipePistol",
+    "codeId": "144",
+    "names": {
+      "ru": "Самодельный пистолет"
+    }
+  },
+  {
+    "id": "PipePistol_Auto",
+    "name": "Auto Pipe Pistol",
+    "damageMin": 5,
+    "damageMax": 11,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "PipePistol",
+    "codeId": "147",
+    "names": {
+      "ru": "Автоматический самодельный пистолет"
+    }
+  },
+  {
+    "id": "PipePistol_HairTrigger",
+    "name": "Hair Trigger Pipe Pistol",
+    "damageMin": 2,
+    "damageMax": 5,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "PipePistol",
+    "codeId": "143",
+    "names": {
+      "ru": "Самодельный пистолет с легким спуском"
+    }
+  },
+  {
+    "id": "PipePistol_Heavy",
+    "name": "Heavy Pipe Pistol",
+    "damageMin": 3,
+    "damageMax": 7,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "PipePistol",
+    "codeId": "145",
+    "names": {
+      "ru": "Тяжелый самодельный пистолет"
+    }
+  },
+  {
+    "id": "PipePistol_LittleBrother",
+    "name": "Little Brother",
+    "damageMin": 6,
+    "damageMax": 13,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "PipePistol",
+    "codeId": "148",
+    "names": {
+      "ru": "Младший брат"
+    }
+  },
+  {
+    "id": "PipePistol_Scoped",
+    "name": "Scoped Pipe Pistol",
+    "damageMin": 4,
+    "damageMax": 9,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "PipePistol",
+    "codeId": "146",
+    "names": {
+      "ru": "Самодельный пистолет с прицелом"
+    }
+  },
+  {
+    "id": "PipeRifle",
+    "name": "Pipe Rifle",
+    "damageMin": 5,
+    "damageMax": 7,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Normal",
+    "sprite": "PipeRifle",
+    "codeId": "149",
+    "names": {
+      "ru": "Самодельная винтовка"
+    }
+  },
+  {
+    "id": "PipeRifle_Bayoneted",
+    "name": "Bayoneted Pipe Rifle",
+    "damageMin": 9,
+    "damageMax": 15,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "PipeRifle",
+    "codeId": "153",
+    "names": {
+      "ru": "Самодельная винтовка со штыком"
+    }
+  },
+  {
+    "id": "PipeRifle_BigSister",
+    "name": "Big Sister",
+    "damageMin": 10,
+    "damageMax": 17,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "PipeRifle",
+    "codeId": "154",
+    "names": {
+      "ru": "Старшая сестра"
+    }
+  },
+  {
+    "id": "PipeRifle_Calibrated",
+    "name": "Calibrated Pipe Rifle",
+    "damageMin": 6,
+    "damageMax": 9,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "PipeRifle",
+    "codeId": "150",
+    "names": {
+      "ru": "Откалиброванная самодельная винтовка"
+    }
+  },
+  {
+    "id": "PipeRifle_Long",
+    "name": "Long Pipe Rifle",
+    "damageMin": 7,
+    "damageMax": 11,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "PipeRifle",
+    "codeId": "151",
+    "names": {
+      "ru": "Длинная самодельная винтовка"
+    }
+  },
+  {
+    "id": "PipeRifle_NightVision",
+    "name": "Night-Vision Pipe Rifle",
+    "damageMin": 8,
+    "damageMax": 13,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "PipeRifle",
+    "codeId": "152",
+    "names": {
+      "ru": "Самодельная винтовка с ночным прицелом"
+    }
+  },
+  {
+    "id": "Pistol",
+    "name": "10mm Pistol",
+    "damageMin": 2,
+    "damageMax": 3,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "Pistol",
+    "codeId": "94",
+    "names": {
+      "ru": "Пистолет 10 мм"
+    }
+  },
+  {
+    "id": "Pistol_ArmorPiercing",
+    "name": "Armor Piercing 10mm Pistol",
+    "damageMin": 2,
+    "damageMax": 6,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "Pistol",
+    "codeId": "95",
+    "names": {
+      "ru": "Бронебойный пистолет 10 мм"
+    }
+  },
+  {
+    "id": "Pistol_Enhanced",
+    "name": "Enhanced 10mm Pistol",
+    "damageMin": 2,
+    "damageMax": 4,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "Pistol",
+    "codeId": "96",
+    "names": {
+      "ru": "Улучшенный пистолет 10 мм"
+    }
+  },
+  {
+    "id": "Pistol_Hardened",
+    "name": "Hardened 10mm Pistol",
+    "damageMin": 2,
+    "damageMax": 5,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "Pistol",
+    "codeId": "97",
+    "names": {
+      "ru": "Закаленный пистолет 10 мм"
+    }
+  },
+  {
+    "id": "Pistol_LoneWanderer",
+    "name": "Lone Wanderer",
+    "damageMin": 2,
+    "damageMax": 7,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "Pistol",
+    "codeId": "98",
+    "names": {
+      "ru": "Одинокий странник"
+    }
+  },
+  {
+    "id": "Pistol_Rusty",
+    "name": "Rusty 10mm Pistol",
+    "damageMin": 2,
+    "damageMax": 2,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "Pistol",
+    "codeId": "99",
+    "names": {
+      "ru": "Ржавый пистолет 10 мм"
+    }
+  },
+  {
+    "id": "PlasmaCaster",
+    "name": "Plasma Caster",
+    "damageMin": 17,
+    "damageMax": 21,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "PlasmaCaster",
+    "codeId": "52",
+    "names": {
+      "ru": "Плазменная пушка"
+    }
+  },
+  {
+    "id": "PlasmaCaster_Enhanced",
+    "name": "Enhanced Plasma Caster",
+    "damageMin": 18,
+    "damageMax": 22,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "PlasmaCaster",
+    "codeId": "207",
+    "names": {
+      "ru": "Улучшенная плазменная пушка"
+    }
+  },
+  {
+    "id": "PlasmaCaster_Hardened",
+    "name": "Hardened Plasma Caster",
+    "damageMin": 19,
+    "damageMax": 23,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "PlasmaCaster",
+    "codeId": "206",
+    "names": {
+      "ru": "Закаленная плазменная пушка"
+    }
+  },
+  {
+    "id": "PlasmaCaster_Rusty",
+    "name": "Rusty Plasma Caster",
+    "damageMin": 16,
+    "damageMax": 20,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "PlasmaCaster",
+    "codeId": "208",
+    "names": {
+      "ru": "Ржавая плазменная пушка"
+    }
+  },
+  {
+    "id": "PlasmaPistol",
+    "name": "Plasma Pistol",
+    "damageMin": 11,
+    "damageMax": 12,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "PlasmaPistol",
+    "codeId": "100",
+    "names": {
+      "ru": "Плазменный пистолет"
+    }
+  },
+  {
+    "id": "PlasmaPistol_Amplified",
+    "name": "Amplified Plasma Pistol",
+    "damageMin": 11,
+    "damageMax": 15,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "PlasmaPistol",
+    "codeId": "101",
+    "names": {
+      "ru": "Усиленный плазменный пистолет"
+    }
+  },
+  {
+    "id": "PlasmaPistol_Focused",
+    "name": "Focused Plasma Pistol",
+    "damageMin": 11,
+    "damageMax": 14,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "PlasmaPistol",
+    "codeId": "102",
+    "names": {
+      "ru": "Сфокусированный плазменный пистолет"
+    }
+  },
+  {
+    "id": "PlasmaPistol_MPLXNovasurge",
+    "name": "MPLX Novasurge",
+    "damageMin": 11,
+    "damageMax": 16,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "PlasmaPistol",
+    "codeId": "103",
+    "names": {
+      "ru": "MPLX Novasurge"
+    }
+  },
+  {
+    "id": "PlasmaPistol_Rusty",
+    "name": "Rusty Plasma Pistol",
+    "damageMin": 11,
+    "damageMax": 11,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "PlasmaPistol",
+    "codeId": "104",
+    "names": {
+      "ru": "Ржавый плазменный пистолет"
+    }
+  },
+  {
+    "id": "PlasmaPistol_Tuned",
+    "name": "Tuned Plasma Pistol",
+    "damageMin": 11,
+    "damageMax": 13,
+    "type": 2,
+    "tier": 1,
+    "rarity": "Rare",
+    "sprite": "PlasmaPistol",
+    "codeId": "105",
+    "names": {
+      "ru": "Настроенный плазменный пистолет"
+    }
+  },
+  {
+    "id": "PlasmaRifle",
+    "name": "Plasma Rifle",
+    "damageMin": 17,
+    "damageMax": 18,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "PlasmaRifle",
+    "codeId": "106",
+    "names": {
+      "ru": "Плазменная винтовка"
+    }
+  },
+  {
+    "id": "PlasmaRifle_Amplified",
+    "name": "Amplified Plasma Rifle",
+    "damageMin": 17,
+    "damageMax": 22,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "PlasmaRifle",
+    "codeId": "107",
+    "names": {
+      "ru": "Усиленная плазменная винтовка"
+    }
+  },
+  {
+    "id": "PlasmaRifle_Focused",
+    "name": "Focused Plasma Rifle",
+    "damageMin": 17,
+    "damageMax": 20,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "PlasmaRifle",
+    "codeId": "108",
+    "names": {
+      "ru": "Сфокусированная плазменная винтовка"
+    }
+  },
+  {
+    "id": "PlasmaRifle_MeanGreenMonster",
+    "name": "Mean Green Monster",
+    "damageMin": 17,
+    "damageMax": 23,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "PlasmaRifle",
+    "codeId": "109",
+    "names": {
+      "ru": "Зеленый монстр"
+    }
+  },
+  {
+    "id": "PlasmaRifle_Rusty",
+    "name": "Rusty Plasma Rifle",
+    "damageMin": 17,
+    "damageMax": 17,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "PlasmaRifle",
+    "codeId": "110",
+    "names": {
+      "ru": "Ржавая плазменная винтовка"
+    }
+  },
+  {
+    "id": "PlasmaRifle_Tuned",
+    "name": "Tuned Plasma Rifle",
+    "damageMin": 17,
+    "damageMax": 19,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "PlasmaRifle",
+    "codeId": "111",
+    "names": {
+      "ru": "Настроенная плазменная винтовка"
+    }
+  },
+  {
+    "id": "PlasmaThrower",
+    "name": "Plasma Thrower",
+    "damageMin": 17,
+    "damageMax": 19,
+    "type": 10,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "PlasmaThrower",
+    "codeId": "155",
+    "names": {
+      "ru": "Плазменный метатель"
+    }
+  },
+  {
+    "id": "PlasmaThrower_Agitated",
+    "name": "Agitated Plasma Thrower",
+    "damageMin": 18,
+    "damageMax": 21,
+    "type": 10,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "PlasmaThrower",
+    "codeId": "156",
+    "names": {
+      "ru": "Возбужденный плазменный метатель"
+    }
+  },
+  {
+    "id": "PlasmaThrower_Boosted",
+    "name": "Boosted Plasma Thrower",
+    "damageMin": 20,
+    "damageMax": 25,
+    "type": 10,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "PlasmaThrower",
+    "codeId": "158",
+    "names": {
+      "ru": "Форсированный плазменный метатель"
+    }
+  },
+  {
+    "id": "PlasmaThrower_DragonsMaw",
+    "name": "Dragon's Maw",
+    "damageMin": 22,
+    "damageMax": 29,
+    "type": 10,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "PlasmaThrower",
+    "codeId": "160",
+    "names": {
+      "ru": "Пасть дракона"
+    }
+  },
+  {
+    "id": "PlasmaThrower_Overcharged",
+    "name": "Overcharged Plasma Thrower",
+    "damageMin": 21,
+    "damageMax": 27,
+    "type": 10,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "PlasmaThrower",
+    "codeId": "159",
+    "names": {
+      "ru": "Перегруженный плазменный метатель"
+    }
+  },
+  {
+    "id": "PlasmaThrower_Tactical",
+    "name": "Tactical Plasma Thrower",
+    "damageMin": 19,
+    "damageMax": 23,
+    "type": 10,
+    "tier": 1,
+    "rarity": "Legendary",
+    "sprite": "PlasmaThrower",
+    "codeId": "157",
+    "names": {
+      "ru": "Тактический плазменный метатель"
+    }
+  },
+  {
+    "id": "PoliceBaton",
+    "name": "Police Baton",
+    "damageMin": 1,
+    "damageMax": 1,
+    "type": 1,
+    "tier": 1,
+    "rarity": "None",
+    "sprite": "Police_Baton",
+    "codeId": "112",
+    "names": {
+      "ru": "Полицейская дубинка"
+    }
+  },
+  {
+    "id": "PowerFist",
+    "name": "Power Fist",
+    "damageMin": 13,
+    "damageMax": 18,
+    "type": 21,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "PowerFist",
+    "codeId": "189",
+    "names": {
+      "ru": "Силовая перчатка"
+    }
+  },
+  {
+    "id": "PowerFist_Enhanced",
+    "name": "Enhanced Power Fist",
+    "damageMin": 14,
+    "damageMax": 19,
+    "type": 21,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "PowerFist",
+    "codeId": "210",
+    "names": {
+      "ru": "Улучшенная силовая перчатка"
+    }
+  },
+  {
+    "id": "PowerFist_Hardened",
+    "name": "Hardened Power Fist",
+    "damageMin": 15,
+    "damageMax": 20,
+    "type": 21,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "PowerFist",
+    "codeId": "209",
+    "names": {
+      "ru": "Закаленная силовая перчатка"
+    }
+  },
+  {
+    "id": "PowerFist_Rusty",
+    "name": "Rusty Power Fist",
+    "damageMin": 12,
+    "damageMax": 17,
+    "type": 21,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "PowerFist",
+    "codeId": "211",
+    "names": {
+      "ru": "Ржавая силовая перчатка"
+    }
+  },
+  {
+    "id": "PowerFistEd",
+    "name": "Ed's Custom Power Fist",
+    "damageMin": 16,
+    "damageMax": 22,
+    "type": 21,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "PowerFist",
+    "codeId": "195",
+    "names": {
+      "ru": "Силовая перчатка Эда"
+    }
+  },
+  {
+    "id": "PulseRifle",
+    "name": "Pulse Rifle",
+    "damageMin": 18,
+    "damageMax": 19,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "PulseRifle",
+    "codeId": "192",
+    "names": {
+      "ru": "Импульсная винтовка"
+    }
+  },
+  {
+    "id": "PulseRifle_Enhanced",
+    "name": "Enhanced Pulse Rifle",
+    "damageMin": 19,
+    "damageMax": 20,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "PulseRifle",
+    "codeId": "201",
+    "names": {
+      "ru": "Улучшенная импульсная винтовка"
+    }
+  },
+  {
+    "id": "PulseRifle_Hardened",
+    "name": "Hardened Pulse Rifle",
+    "damageMin": 20,
+    "damageMax": 21,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "PulseRifle",
+    "codeId": "200",
+    "names": {
+      "ru": "Закаленная импульсная винтовка"
+    }
+  },
+  {
+    "id": "PulseRifle_Rusty",
+    "name": "Rusty Pulse Rifle",
+    "damageMin": 17,
+    "damageMax": 18,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "PulseRifle",
+    "codeId": "202",
+    "names": {
+      "ru": "Ржавая импульсная винтовка"
+    }
+  },
+  {
+    "id": "RadiumRifle",
+    "name": "Radium Rifle",
+    "damageMin": 18,
+    "damageMax": 22,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "RadiumRifle",
+    "codeId": "245",
+    "names": {
+      "ru": "Радиевая винтовка"
+    }
+  },
+  {
+    "id": "Railgun",
+    "name": "Railway Rifle",
+    "damageMin": 14,
+    "damageMax": 15,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "Railgun",
+    "codeId": "113",
+    "names": {
+      "ru": "Железнодорожная винтовка"
+    }
+  },
+  {
+    "id": "Railgun_Accelerated",
+    "name": "Accelerated Railway Rifle",
+    "damageMin": 14,
+    "damageMax": 18,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "Railgun",
+    "codeId": "114",
+    "names": {
+      "ru": "Ускоренная железнодорожная винтовка"
+    }
+  },
+  {
+    "id": "Railgun_Enhanced",
+    "name": "Enhanced Railway Rifle",
+    "damageMin": 14,
+    "damageMax": 16,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "Railgun",
+    "codeId": "115",
+    "names": {
+      "ru": "Улучшенная железнодорожная винтовка"
+    }
+  },
+  {
+    "id": "Railgun_Hardened",
+    "name": "Hardened Railway Rifle",
+    "damageMin": 14,
+    "damageMax": 17,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "Railgun",
+    "codeId": "116",
+    "names": {
+      "ru": "Закаленная железнодорожная винтовка"
+    }
+  },
+  {
+    "id": "Railgun_Railmaster",
+    "name": "Railmaster",
+    "damageMin": 14,
+    "damageMax": 19,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "Railgun",
+    "codeId": "117",
+    "names": {
+      "ru": "Мастер рельсов"
+    }
+  },
+  {
+    "id": "Railgun_Rusty",
+    "name": "Rusty Railway Rifle",
+    "damageMin": 14,
+    "damageMax": 14,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "Railgun",
+    "codeId": "118",
+    "names": {
+      "ru": "Ржавая железнодорожная винтовка"
+    }
+  },
+  {
+    "id": "Rifle",
+    "name": "Lever-Action Rifle",
+    "damageMin": 4,
+    "damageMax": 5,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Normal",
+    "sprite": "LeverActionRifle",
+    "codeId": "119",
+    "names": {
+      "ru": "Рычажная винтовка"
+    }
+  },
+  {
+    "id": "Rifle_ArmorPiercing",
+    "name": "Armor Piercing Lever-Action Rifle",
+    "damageMin": 4,
+    "damageMax": 8,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "LeverActionRifle",
+    "codeId": "120",
+    "names": {
+      "ru": "Бронебойная рычажная винтовка"
+    }
+  },
+  {
+    "id": "Rifle_Enhanced",
+    "name": "Enhanced Lever-Action Rifle",
+    "damageMin": 4,
+    "damageMax": 6,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Normal",
+    "sprite": "LeverActionRifle",
+    "codeId": "121",
+    "names": {
+      "ru": "Улучшенная рычажная винтовка"
+    }
+  },
+  {
+    "id": "Rifle_Hardened",
+    "name": "Hardened Lever-Action Rifle",
+    "damageMin": 4,
+    "damageMax": 7,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "LeverActionRifle",
+    "codeId": "122",
+    "names": {
+      "ru": "Закаленная рычажная винтовка"
+    }
+  },
+  {
+    "id": "Rifle_LincolnsRepeater",
+    "name": "Lincoln's Repeater",
+    "damageMin": 4,
+    "damageMax": 9,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "LeverActionRifle",
+    "codeId": "123",
+    "names": {
+      "ru": "Повторитель Линкольна"
+    }
+  },
+  {
+    "id": "Rifle_Rusty",
+    "name": "Rusty Lever-Action Rifle",
+    "damageMin": 4,
+    "damageMax": 4,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Normal",
+    "sprite": "LeverActionRifle",
+    "codeId": "124",
+    "names": {
+      "ru": "Ржавая рычажная винтовка"
+    }
+  },
+  {
+    "id": "Ripper",
+    "name": "Ripper",
+    "damageMin": 11,
+    "damageMax": 16,
+    "type": 20,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "Ripper",
+    "codeId": "187",
+    "names": {
+      "ru": "Потрошитель"
+    }
+  },
+  {
+    "id": "Ripper_Enhanced",
+    "name": "Enhanced Ripper",
+    "damageMin": 12,
+    "damageMax": 17,
+    "type": 20,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "Ripper",
+    "codeId": "204",
+    "names": {
+      "ru": "Улучшенный потрошитель"
+    }
+  },
+  {
+    "id": "Ripper_Hardened",
+    "name": "Hardened Ripper",
+    "damageMin": 13,
+    "damageMax": 18,
+    "type": 20,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "Ripper",
+    "codeId": "203",
+    "names": {
+      "ru": "Закаленный потрошитель"
+    }
+  },
+  {
+    "id": "Ripper_Rusty",
+    "name": "Rusty Ripper",
+    "damageMin": 10,
+    "damageMax": 15,
+    "type": 20,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "Ripper",
+    "codeId": "205",
+    "names": {
+      "ru": "Ржавый потрошитель"
+    }
+  },
+  {
+    "id": "SawedOffShotgun",
+    "name": "Sawed-Off Shotgun",
+    "damageMin": 6,
+    "damageMax": 7,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Normal",
+    "sprite": "SawedOff",
+    "codeId": "125",
+    "names": {
+      "ru": "Обрез"
+    }
+  },
+  {
+    "id": "SawedOffShotgun_DoubleBarrelled",
+    "name": "Double-Barrel Sawed-Off Shotgun",
+    "damageMin": 6,
+    "damageMax": 10,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "SawedOff",
+    "codeId": "126",
+    "names": {
+      "ru": "Двуствольный обрез"
+    }
+  },
+  {
+    "id": "SawedOffShotgun_Enhanced",
+    "name": "Enhanced Sawed-Off Shotgun",
+    "damageMin": 6,
+    "damageMax": 8,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Normal",
+    "sprite": "SawedOff",
+    "codeId": "127",
+    "names": {
+      "ru": "Улучшенный обрез"
+    }
+  },
+  {
+    "id": "SawedOffShotgun_Hardened",
+    "name": "Hardened Sawed-Off Shotgun",
+    "damageMin": 6,
+    "damageMax": 9,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "SawedOff",
+    "codeId": "128",
+    "names": {
+      "ru": "Закаленный обрез"
+    }
+  },
+  {
+    "id": "SawedOffShotgun_Kneecapper",
+    "name": "Kneecapper",
+    "damageMin": 6,
+    "damageMax": 11,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "SawedOff",
+    "codeId": "129",
+    "names": {
+      "ru": "Коленолом"
+    }
+  },
+  {
+    "id": "SawedOffShotgun_Rusty",
+    "name": "Rusty Sawed-Off Shotgun",
+    "damageMin": 6,
+    "damageMax": 6,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Normal",
+    "sprite": "SawedOff",
+    "codeId": "130",
+    "names": {
+      "ru": "Ржавый обрез"
+    }
+  },
+  {
+    "id": "Shotgun",
+    "name": "Shotgun",
+    "damageMin": 9,
+    "damageMax": 10,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "Shotgun",
+    "codeId": "131",
+    "names": {
+      "ru": "Дробовик"
+    }
+  },
+  {
+    "id": "Shotgun_DoubleBarrelled",
+    "name": "Double-Barrel Shotgun",
+    "damageMin": 9,
+    "damageMax": 13,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "Shotgun",
+    "codeId": "132",
+    "names": {
+      "ru": "Двуствольный дробовик"
+    }
+  },
+  {
+    "id": "Shotgun_Enhanced",
+    "name": "Enhanced Shotgun",
+    "damageMin": 9,
+    "damageMax": 11,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "Shotgun",
+    "codeId": "133",
+    "names": {
+      "ru": "Улучшенный дробовик"
+    }
+  },
+  {
+    "id": "Shotgun_FarmersDaughter",
+    "name": "Farmer's Daughter",
+    "damageMin": 9,
+    "damageMax": 14,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "Shotgun",
+    "codeId": "134",
+    "names": {
+      "ru": "Дочь фермера"
+    }
+  },
+  {
+    "id": "Shotgun_Hardened",
+    "name": "Hardened Shotgun",
+    "damageMin": 9,
+    "damageMax": 12,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "Shotgun",
+    "codeId": "135",
+    "names": {
+      "ru": "Закаленный дробовик"
+    }
+  },
+  {
+    "id": "Shotgun_Rusty",
+    "name": "Rusty Shotgun",
+    "damageMin": 9,
+    "damageMax": 9,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "Shotgun",
+    "codeId": "136",
+    "names": {
+      "ru": "Ржавый дробовик"
+    }
+  },
+  {
+    "id": "SniperRifle",
+    "name": "Sniper Rifle",
+    "damageMin": 10,
+    "damageMax": 11,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "SniperRifle",
+    "codeId": "137",
+    "names": {
+      "ru": "Снайперская винтовка"
+    }
+  },
+  {
+    "id": "SniperRifle_ArmorPiercing",
+    "name": "Armor Piercing Sniper Rifle",
+    "damageMin": 10,
+    "damageMax": 14,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "SniperRifle",
+    "codeId": "138",
+    "names": {
+      "ru": "Бронебойная снайперская винтовка"
+    }
+  },
+  {
+    "id": "SniperRifle_Enhanced",
+    "name": "Enhanced Sniper Rifle",
+    "damageMin": 10,
+    "damageMax": 12,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "SniperRifle",
+    "codeId": "139",
+    "names": {
+      "ru": "Улучшенная снайперская винтовка"
+    }
+  },
+  {
+    "id": "SniperRifle_Hardened",
+    "name": "Hardened Sniper Rifle",
+    "damageMin": 10,
+    "damageMax": 13,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "SniperRifle",
+    "codeId": "140",
+    "names": {
+      "ru": "Закаленная снайперская винтовка"
+    }
+  },
+  {
+    "id": "SniperRifle_Rusty",
+    "name": "Rusty Sniper Rifle",
+    "damageMin": 10,
+    "damageMax": 10,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "SniperRifle",
+    "codeId": "141",
+    "names": {
+      "ru": "Ржавая снайперская винтовка"
+    }
+  },
+  {
+    "id": "SniperRifle_VictoryRifle",
+    "name": "Victory Rifle",
+    "damageMin": 10,
+    "damageMax": 15,
+    "type": 4,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "SniperRifle",
+    "codeId": "142",
+    "names": {
+      "ru": "Винтовка победы"
+    }
+  },
+  {
+    "id": "SuperSledge",
+    "name": "Super Sledge",
+    "damageMin": 18,
+    "damageMax": 32,
+    "type": 13,
+    "tier": 2,
+    "rarity": "Legendary",
+    "sprite": "SuperSledge",
+    "codeId": "244",
+    "names": {
+      "ru": "Суперкувалда"
+    }
+  },
+  {
+    "id": "SurgicalRipper",
+    "name": "Surgical Ripper",
+    "damageMin": 13,
+    "damageMax": 14,
+    "type": 20,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "SurgicalRipper",
+    "codeId": "235",
+    "names": {
+      "ru": "Хирургический потрошитель"
+    }
+  },
+  {
+    "id": "SurgicalRipper_Enhanced",
+    "name": "Enhanced Surgical Ripper",
+    "damageMin": 14,
+    "damageMax": 15,
+    "type": 20,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "SurgicalRipper",
+    "codeId": "236",
+    "names": {
+      "ru": "Улучшенный хирургический потрошитель"
+    }
+  },
+  {
+    "id": "SurgicalRipper_Hardened",
+    "name": "Hardened Surgical Ripper",
+    "damageMin": 16,
+    "damageMax": 17,
+    "type": 20,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "SurgicalRipper",
+    "codeId": "237",
+    "names": {
+      "ru": "Закаленный хирургический потрошитель"
+    }
+  },
+  {
+    "id": "SurgicalRipper_Rusty",
+    "name": "Rusty Surgical Ripper",
+    "damageMin": 12,
+    "damageMax": 12,
+    "type": 20,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "SurgicalRipper",
+    "codeId": "234",
+    "names": {
+      "ru": "Ржавый хирургический потрошитель"
+    }
+  },
+  {
+    "id": "T60Pistol",
+    "name": "T60 Pistol",
+    "damageMin": 10,
+    "damageMax": 14,
+    "type": 2,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "T60Pistol",
+    "codeId": "219",
+    "names": {
+      "ru": "Пистолет T60"
+    }
+  },
+  {
+    "id": "T60Pistol_ArmorPiercing",
+    "name": "Armor Piercing T60 Pistol",
+    "damageMin": 13,
+    "damageMax": 16,
+    "type": 2,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "T60Pistol",
+    "codeId": "225",
+    "names": {
+      "ru": "Бронебойный пистолет T60"
+    }
+  },
+  {
+    "id": "T60Pistol_Enhanced",
+    "name": "Enhanced T60 Pistol",
+    "damageMin": 11,
+    "damageMax": 14,
+    "type": 2,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "T60Pistol",
+    "codeId": "224",
+    "names": {
+      "ru": "Улучшенный пистолет T60"
+    }
+  },
+  {
+    "id": "T60Pistol_Hardened",
+    "name": "Hardened T60 Pistol",
+    "damageMin": 12,
+    "damageMax": 15,
+    "type": 2,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "T60Pistol",
+    "codeId": "223",
+    "names": {
+      "ru": "Закаленный пистолет T60"
+    }
+  },
+  {
+    "id": "T60Pistol_Rusty",
+    "name": "Rusty T60 Pistol",
+    "damageMin": 9,
+    "damageMax": 13,
+    "type": 2,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "T60Pistol",
+    "codeId": "222",
+    "names": {
+      "ru": "Ржавый пистолет T60"
+    }
+  },
+  {
+    "id": "TranqPistol",
+    "name": "Tranq Gun",
+    "damageMin": 2,
+    "damageMax": 12,
+    "type": 2,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "TranqPistol",
+    "codeId": "220",
+    "names": {
+      "ru": "Транквилизатор"
+    }
+  },
+  {
+    "id": "TranqPistol_Enhanced",
+    "name": "Enhanced Tranq Gun",
+    "damageMin": 4,
+    "damageMax": 12,
+    "type": 2,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "TranqPistol",
+    "codeId": "228",
+    "names": {
+      "ru": "Улучшенный транквилизатор"
+    }
+  },
+  {
+    "id": "TranqPistol_Hardened",
+    "name": "Hardened Tranq Gun",
+    "damageMin": 6,
+    "damageMax": 12,
+    "type": 2,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "TranqPistol",
+    "codeId": "227",
+    "names": {
+      "ru": "Закаленный транквилизатор"
+    }
+  },
+  {
+    "id": "TranqPistol_Rusty",
+    "name": "Rusty Tranq Gun",
+    "damageMin": 1,
+    "damageMax": 10,
+    "type": 2,
+    "tier": 2,
+    "rarity": "Rare",
+    "sprite": "TranqPistol",
+    "codeId": "226",
+    "names": {
+      "ru": "Ржавый транквилизатор"
+    }
+  },
+  {
+    "id": "TriBeamLaserRifle",
+    "name": "Tri-Beam Laser Rifle",
+    "damageMin": 16,
+    "damageMax": 24,
+    "type": 4,
+    "tier": 3,
+    "rarity": "Legendary",
+    "sprite": "LaserRifle",
+    "codeId": "25",
+    "names": {
+      "ru": "Трехлучевая лазерная винтовка"
+    }
+  },
+  {
+    "id": "UltraciteGatling1",
+    "name": "Ultracite Gatling Laser",
+    "damageMin": 7,
+    "damageMax": 12,
+    "type": 7,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "UltraciteGatlingLaser",
+    "codeId": "248",
+    "names": {
+      "ru": "Гатлинг-лазер из ультрацита"
+    }
+  },
+  {
+    "id": "UltraciteGatling2",
+    "name": "Maximized Ultracite Gatling Laser",
+    "damageMin": 20,
+    "damageMax": 22,
+    "type": 7,
+    "tier": 4,
+    "rarity": "Legendary",
+    "sprite": "UltraciteGatlingLaser",
+    "codeId": "247",
+    "names": {
+      "ru": "Максимальный гатлинг-лазер из ультрацита"
+    }
+  },
+  {
+    "id": "UltracitePlasma1",
+    "name": "Ultracite Plasma Rifle",
+    "damageMin": 6,
+    "damageMax": 8,
+    "type": 4,
+    "tier": 1,
+    "rarity": "Normal",
+    "sprite": "UltracitePlasmaRifle",
+    "codeId": "251",
+    "names": {
+      "ru": "Плазменная винтовка из ультрацита"
+    }
+  },
+  {
+    "id": "UltracitePlasma2",
+    "name": "Optimized Ultracite Plasma Rifle",
+    "damageMin": 16,
+    "damageMax": 18,
+    "type": 4,
+    "tier": 4,
+    "rarity": "Legendary",
+    "sprite": "UltracitePlasmaRifle",
+    "codeId": "246",
+    "names": {
+      "ru": "Оптимизированная плазменная винтовка из ультрацита"
+    }
+  },
+  {
+    "id": "UltraciteSword1",
+    "name": "Ultracite Sword",
+    "damageMin": 3,
+    "damageMax": 6,
+    "type": 19,
+    "tier": 2,
+    "rarity": "Normal",
+    "sprite": "UltraciteTerrorSword",
+    "codeId": "249",
+    "names": {
+      "ru": "Меч из ультрацита"
+    }
+  },
+  {
+    "id": "UltraciteSword2",
+    "name": "Ultracite Sword2",
+    "damageMin": 10,
+    "damageMax": 14,
+    "type": 19,
+    "tier": 3,
+    "rarity": "Rare",
+    "sprite": "UltraciteTerrorSword",
+    "codeId": "250",
+    "names": {
+      "ru": "Меч из ультрацита 2"
+    }
+  }
+]

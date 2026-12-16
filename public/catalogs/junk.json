@@ -1,0 +1,244 @@
+[
+  {
+    "id": "AlarmClock",
+    "name": "Alarm Clock",
+    "rarity": "Normal",
+    "value": 2,
+    "sprite": "AlarmClock",
+    "codeId": "AlarmClock",
+    "names": {
+      "ru": "Будильник"
+    }
+  },
+  {
+    "id": "BaseballGlove",
+    "name": "Baseball Glove",
+    "rarity": "Normal",
+    "value": 2,
+    "sprite": "BaseballGlove",
+    "codeId": "BaseballGlove",
+    "names": {
+      "ru": "Бейсбольная перчатка"
+    }
+  },
+  {
+    "id": "BrahminHide",
+    "name": "Brahmin Hide",
+    "rarity": "Rare",
+    "value": 50,
+    "sprite": "Leather-Brahmin",
+    "codeId": "BrahminHide",
+    "names": {
+      "ru": "Шкура брамина"
+    }
+  },
+  {
+    "id": "Camera",
+    "name": "Camera",
+    "rarity": "Rare",
+    "value": 50,
+    "sprite": "camera",
+    "codeId": "Camera",
+    "names": {
+      "ru": "Фотоаппарат"
+    }
+  },
+  {
+    "id": "ChemistrySet",
+    "name": "Chemistry Flask",
+    "rarity": "Legendary",
+    "value": 200,
+    "sprite": "ChemestryJar",
+    "codeId": "ChemistrySet",
+    "names": {
+      "ru": "Набор химика"
+    }
+  },
+  {
+    "id": "DeskFan",
+    "name": "Desk Fan",
+    "rarity": "Normal",
+    "value": 2,
+    "sprite": "fan",
+    "codeId": "DeskFan",
+    "names": {
+      "ru": "Настольный вентилятор"
+    }
+  },
+  {
+    "id": "DuctTape",
+    "name": "Duct Tape",
+    "rarity": "Normal",
+    "value": 2,
+    "sprite": "DuctTape",
+    "codeId": "DuctTape",
+    "names": {
+      "ru": "Изолента"
+    }
+  },
+  {
+    "id": "GiddyupButtercup",
+    "name": "Giddyup Buttercup",
+    "rarity": "Legendary",
+    "value": 200,
+    "sprite": "Giddyup_Buttercup",
+    "codeId": "GiddyupButtercup",
+    "names": {
+      "ru": "Но-но, Баттеркап"
+    }
+  },
+  {
+    "id": "Globe",
+    "name": "Globe",
+    "rarity": "Rare",
+    "value": 50,
+    "sprite": "Globe",
+    "codeId": "Globe",
+    "names": {
+      "ru": "Глобус"
+    }
+  },
+  {
+    "id": "GoldWatch",
+    "name": "Gold Watch",
+    "rarity": "Legendary",
+    "value": 200,
+    "sprite": "Gold_Watch",
+    "codeId": "GoldWatch",
+    "names": {
+      "ru": "Золотые часы"
+    }
+  },
+  {
+    "id": "MagnifyingGlass",
+    "name": "Magnifying Glass",
+    "rarity": "Normal",
+    "value": 2,
+    "sprite": "MagnifyingGlass",
+    "codeId": "MagnifyingGlass",
+    "names": {
+      "ru": "Лупа"
+    }
+  },
+  {
+    "id": "Microscope",
+    "name": "Microscope",
+    "rarity": "Rare",
+    "value": 50,
+    "sprite": "Microscope",
+    "codeId": "Microscope",
+    "names": {
+      "ru": "Микроскоп"
+    }
+  },
+  {
+    "id": "MilitaryCircuitBoard",
+    "name": "Military Circuit Board",
+    "rarity": "Legendary",
+    "value": 200,
+    "sprite": "Military-Grade_Circuit_Board",
+    "codeId": "MilitaryCircuitBoard",
+    "names": {
+      "ru": "Военная печатная плата"
+    }
+  },
+  {
+    "id": "MilitaryDuctTape",
+    "name": "Military Duct Tape",
+    "rarity": "Legendary",
+    "value": 200,
+    "sprite": "DuctTape-Military",
+    "codeId": "MilitaryDuctTape",
+    "names": {
+      "ru": "Военная изолента"
+    }
+  },
+  {
+    "id": "Shovel",
+    "name": "Shovel",
+    "rarity": "Rare",
+    "value": 50,
+    "sprite": "Shovel",
+    "codeId": "Shovel",
+    "names": {
+      "ru": "Лопата"
+    }
+  },
+  {
+    "id": "TeddyBear",
+    "name": "Teddy Bear",
+    "rarity": "Rare",
+    "value": 50,
+    "sprite": "TeddyBear",
+    "codeId": "TeddyBear",
+    "names": {
+      "ru": "Плюшевый мишка"
+    }
+  },
+  {
+    "id": "ToyCar",
+    "name": "Toy Car",
+    "rarity": "Normal",
+    "value": 2,
+    "sprite": "car",
+    "codeId": "ToyCar",
+    "names": {
+      "ru": "Игрушечная машинка"
+    }
+  },
+  {
+    "id": "TriFoldFlag",
+    "name": "Tri-Fold Flag",
+    "rarity": "Legendary",
+    "value": 200,
+    "sprite": "Tri-FoldFlag",
+    "codeId": "TriFoldFlag",
+    "names": {
+      "ru": "Складной флаг"
+    }
+  },
+  {
+    "id": "Ultracite",
+    "name": "Ultracite",
+    "rarity": "Normal",
+    "value": 200,
+    "sprite": "Ultracite",
+    "codeId": "Ultracite",
+    "names": {
+      "ru": "Ультрацит"
+    }
+  },
+  {
+    "id": "Wonderglue",
+    "name": "Wonderglue",
+    "rarity": "Rare",
+    "value": 50,
+    "sprite": "WonderGlue",
+    "codeId": "Wonderglue",
+    "names": {
+      "ru": "Чудо-клей"
+    }
+  },
+  {
+    "id": "YaoGuaiHide",
+    "name": "Yao Guai Hide",
+    "rarity": "Legendary",
+    "value": 200,
+    "sprite": "Leather-YaoGuai",
+    "codeId": "YaoGuaiHide",
+    "names": {
+      "ru": "Шкура яо-гая"
+    }
+  },
+  {
+    "id": "Yarn",
+    "name": "Yarn",
+    "rarity": "Normal",
+    "value": 2,
+    "sprite": "Cotton_Yarn",
+    "codeId": "Yarn",
+    "names": {
+      "ru": "Пряжа"
+    }
+  }
+]

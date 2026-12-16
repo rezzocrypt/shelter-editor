@@ -1,0 +1,4732 @@
+[
+  {
+    "id": "AbrahamSpecial",
+    "name": "Abraham's Relaxedwear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 1,
+      "C": 0,
+      "I": 2,
+      "A": 2,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Abraham_Washington",
+    "gender": "male",
+    "codeId": "0",
+    "names": {
+      "ru": "Повседневная одежда Авраама"
+    }
+  },
+  {
+    "id": "ActionWeddingDress",
+    "name": "Action Wedding Dress",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 2,
+      "L": 2
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "ActionWeddingDress",
+    "gender": "female",
+    "codeId": "180",
+    "names": {
+      "ru": "Свадебное платье экшн"
+    }
+  },
+  {
+    "id": "AlienSpaceSuit",
+    "name": "Alien Space Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 0,
+      "C": 0,
+      "I": 4,
+      "A": 2,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "AlienSpaceSuit",
+    "gender": null,
+    "codeId": "166",
+    "names": {
+      "ru": "Скафандр пришельца"
+    }
+  },
+  {
+    "id": "AlienSpaceSuitEnemy",
+    "name": "Alien Space Suit",
+    "category": 4,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 1,
+      "C": 0,
+      "I": 2,
+      "A": 2,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "AlienSpaceSuit",
+    "gender": "male",
+    "codeId": "169",
+    "names": {
+      "ru": "Скафандр пришельца"
+    }
+  },
+  {
+    "id": "AlistairSpecial",
+    "name": "Tenpenny's Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 0,
+      "C": 2,
+      "I": 2,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Alistair_Tempenny",
+    "gender": "male",
+    "codeId": "1",
+    "names": {
+      "ru": "Костюм Тенпенни"
+    }
+  },
+  {
+    "id": "AllNightware",
+    "name": "Nightwear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 3,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "Nightwear",
+    "gender": null,
+    "codeId": "2",
+    "names": {
+      "ru": "Ночная одежда"
+    }
+  },
+  {
+    "id": "AllNightware_Lucky",
+    "name": "Lucky Nightwear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 7,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Nightwear",
+    "gender": null,
+    "codeId": "3",
+    "names": {
+      "ru": "Счастливая ночная одежда"
+    }
+  },
+  {
+    "id": "AllNightware_Naughty",
+    "name": "Naughty Nightwear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 5,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "Nightwear",
+    "gender": null,
+    "codeId": "4",
+    "names": {
+      "ru": "Соблазнительная ночная одежда"
+    }
+  },
+  {
+    "id": "AmataSpecial",
+    "name": "Amata's Jumpsuit",
+    "category": 4,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 2,
+      "I": 2,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "Normal",
+    "gender": "female",
+    "codeId": "5",
+    "names": {
+      "ru": "Комбинезон Аматы"
+    }
+  },
+  {
+    "id": "ArgyleSweater",
+    "name": "Accountant Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 4,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "M_ArgyleSweater",
+    "gender": "male",
+    "codeId": "146",
+    "names": {
+      "ru": "Костюм бухгалтера"
+    }
+  },
+  {
+    "id": "BaseballUniform",
+    "name": "Baseball Uniform",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 4,
+      "L": 1
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "BaseballUniform",
+    "gender": null,
+    "codeId": "137",
+    "names": {
+      "ru": "Бейсбольная форма"
+    }
+  },
+  {
+    "id": "BattleArmor",
+    "name": "Battle Armor",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 1,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "BattleArmor",
+    "gender": null,
+    "codeId": "6",
+    "names": {
+      "ru": "Боевые доспехи"
+    }
+  },
+  {
+    "id": "BattleArmor_Heavy",
+    "name": "Heavy Battle Armor",
+    "category": 2,
+    "special": {
+      "S": 4,
+      "P": 0,
+      "E": 3,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "BattleArmor",
+    "gender": null,
+    "codeId": "7",
+    "names": {
+      "ru": "Тяжёлые боевые доспехи"
+    }
+  },
+  {
+    "id": "BattleArmor_Sturdy",
+    "name": "Sturdy Battle Armor",
+    "category": 2,
+    "special": {
+      "S": 3,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "BattleArmor",
+    "gender": null,
+    "codeId": "8",
+    "names": {
+      "ru": "Прочные боевые доспехи"
+    }
+  },
+  {
+    "id": "BishopSpecial",
+    "name": "Clergy Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 4,
+      "I": 0,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "Cleric",
+    "gender": "male",
+    "codeId": "9",
+    "names": {
+      "ru": "Одеяние священника"
+    }
+  },
+  {
+    "id": "BittercupSpecial",
+    "name": "Bittercup's Outfit",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 2,
+      "E": 2,
+      "C": 1,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Bittercup",
+    "gender": "female",
+    "codeId": "10",
+    "names": {
+      "ru": "Костюм Биттеркап"
+    }
+  },
+  {
+    "id": "BOSCasual",
+    "name": "BOS Casual",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 2,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "BOSCasual",
+    "gender": null,
+    "codeId": "176",
+    "names": {
+      "ru": "Повседневная одежда Братства"
+    }
+  },
+  {
+    "id": "BOSUniform",
+    "name": "BoS Uniform",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 0,
+      "C": 1,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "BOS_Orange",
+    "gender": null,
+    "codeId": "134",
+    "names": {
+      "ru": "Форма Братства Стали"
+    }
+  },
+  {
+    "id": "BOSUniform_Advanced",
+    "name": "Advanced BoS Uniform",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 3,
+      "E": 0,
+      "C": 2,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "BOS_Olive",
+    "gender": null,
+    "codeId": "135",
+    "names": {
+      "ru": "Улучшенная форма Братства Стали"
+    }
+  },
+  {
+    "id": "BOSUniform_Expert",
+    "name": "Expert BoS Uniform",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 4,
+      "E": 0,
+      "C": 3,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "BOS_JetBlack",
+    "gender": null,
+    "codeId": "136",
+    "names": {
+      "ru": "Экспертная форма Братства Стали"
+    }
+  },
+  {
+    "id": "BowlingShirt",
+    "name": "Drag Racer",
+    "category": 2,
+    "special": {
+      "S": 1,
+      "P": 0,
+      "E": 1,
+      "C": 0,
+      "I": 0,
+      "A": 1,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "M_BowlingShirt",
+    "gender": "male",
+    "codeId": "139",
+    "names": {
+      "ru": "Драг-рейсер"
+    }
+  },
+  {
+    "id": "BusinessDress",
+    "name": "Agent Provocateur",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 4,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "F_BusinessDress",
+    "gender": "female",
+    "codeId": "152",
+    "names": {
+      "ru": "Агент-провокатор"
+    }
+  },
+  {
+    "id": "BusinessSuit",
+    "name": "Business Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 4,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "M_BusinessSuit",
+    "gender": "male",
+    "codeId": "148",
+    "names": {
+      "ru": "Деловой костюм"
+    }
+  },
+  {
+    "id": "ButchSpecial",
+    "name": "Tunnel Snakes' Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 1,
+      "C": 2,
+      "I": 0,
+      "A": 2,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Butch",
+    "gender": "male",
+    "codeId": "11",
+    "names": {
+      "ru": "Костюм Туннельных Змей"
+    }
+  },
+  {
+    "id": "CaitsCorset",
+    "name": "Cait's Corset",
+    "category": 2,
+    "special": {
+      "S": 3,
+      "P": 0,
+      "E": 4,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "Cait Corset",
+    "gender": "female",
+    "codeId": "188",
+    "names": {
+      "ru": "Корсет Кейт"
+    }
+  },
+  {
+    "id": "CheckeredShirt",
+    "name": "Spring Casualwear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 1,
+      "C": 0,
+      "I": 0,
+      "A": 1,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "M_CheckeredShirt",
+    "gender": "male",
+    "codeId": "128",
+    "names": {
+      "ru": "Весенняя повседневная одежда"
+    }
+  },
+  {
+    "id": "ColonelSpecial",
+    "name": "Autumn's Uniform",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 2,
+      "E": 2,
+      "C": 1,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Colonel_Autumn",
+    "gender": "male",
+    "codeId": "12",
+    "names": {
+      "ru": "Форма Отем"
+    }
+  },
+  {
+    "id": "CombatArmor",
+    "name": "Combat Armor",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 1,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "CombatArmor",
+    "gender": null,
+    "codeId": "13",
+    "names": {
+      "ru": "Боевая броня"
+    }
+  },
+  {
+    "id": "CombatArmor_Heavy",
+    "name": "Heavy Combat Armor",
+    "category": 2,
+    "special": {
+      "S": 4,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 3,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "CombatArmor",
+    "gender": null,
+    "codeId": "14",
+    "names": {
+      "ru": "Тяжёлая боевая броня"
+    }
+  },
+  {
+    "id": "CombatArmor_Sturdy",
+    "name": "Sturdy Combat Armor",
+    "category": 2,
+    "special": {
+      "S": 3,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 2,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "CombatArmor",
+    "gender": null,
+    "codeId": "15",
+    "names": {
+      "ru": "Прочная боевая броня"
+    }
+  },
+  {
+    "id": "ComedianSpecial",
+    "name": "Comedian Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 0,
+      "C": 2,
+      "I": 0,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "comedian",
+    "gender": "male",
+    "codeId": "16",
+    "names": {
+      "ru": "Костюм комика"
+    }
+  },
+  {
+    "id": "costume_01",
+    "name": "Casual01",
+    "category": 1,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "",
+    "gender": null,
+    "codeId": "17",
+    "names": {
+      "ru": "Повседневная одежда 01"
+    }
+  },
+  {
+    "id": "costume_02",
+    "name": "Casual02",
+    "category": 1,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "",
+    "gender": null,
+    "codeId": "18",
+    "names": {
+      "ru": "Повседневная одежда 02"
+    }
+  },
+  {
+    "id": "costume_03",
+    "name": "Casual03",
+    "category": 1,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "",
+    "gender": null,
+    "codeId": "19",
+    "names": {
+      "ru": "Повседневная одежда 03"
+    }
+  },
+  {
+    "id": "costume_04",
+    "name": "Casual04",
+    "category": 1,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "",
+    "gender": null,
+    "codeId": "20",
+    "names": {
+      "ru": "Повседневная одежда 04"
+    }
+  },
+  {
+    "id": "costume_05",
+    "name": "Casual05",
+    "category": 1,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "",
+    "gender": null,
+    "codeId": "21",
+    "names": {
+      "ru": "Повседневная одежда 05"
+    }
+  },
+  {
+    "id": "costume_06",
+    "name": "Casual06",
+    "category": 1,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "",
+    "gender": null,
+    "codeId": "22",
+    "names": {
+      "ru": "Повседневная одежда 06"
+    }
+  },
+  {
+    "id": "costume_07",
+    "name": "Casual07",
+    "category": 1,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "",
+    "gender": null,
+    "codeId": "23",
+    "names": {
+      "ru": "Повседневная одежда 07"
+    }
+  },
+  {
+    "id": "costume_08",
+    "name": "Casual08",
+    "category": 1,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "",
+    "gender": null,
+    "codeId": "24",
+    "names": {
+      "ru": "Повседневная одежда 08"
+    }
+  },
+  {
+    "id": "costume_09",
+    "name": "Casual09",
+    "category": 1,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "",
+    "gender": null,
+    "codeId": "25",
+    "names": {
+      "ru": "Повседневная одежда 09"
+    }
+  },
+  {
+    "id": "costume_10",
+    "name": "Casual10",
+    "category": 1,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "",
+    "gender": null,
+    "codeId": "26",
+    "names": {
+      "ru": "Повседневная одежда 10"
+    }
+  },
+  {
+    "id": "CourserUniform",
+    "name": "Courser Uniform",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 5,
+      "E": 5,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Courser",
+    "gender": null,
+    "codeId": "211",
+    "names": {
+      "ru": "Форма Курсора"
+    }
+  },
+  {
+    "id": "CromwellSpecial",
+    "name": "Confessor Cromwell's Rags",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 2,
+      "C": 0,
+      "I": 1,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Confessor_Cromwell",
+    "gender": "male",
+    "codeId": "27",
+    "names": {
+      "ru": "Лохмотья исповедника Кромвеля"
+    }
+  },
+  {
+    "id": "Detective",
+    "name": "Detective Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 4,
+      "E": 4,
+      "C": 0,
+      "I": 4,
+      "A": 0,
+      "L": 4
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Colonel_Autumn",
+    "gender": "male",
+    "codeId": "158",
+    "names": {
+      "ru": "Костюм детектива"
+    }
+  },
+  {
+    "id": "DooWopOutfit",
+    "name": "Doo-Wop Singer",
+    "category": 2,
+    "special": {
+      "S": 1,
+      "P": 0,
+      "E": 0,
+      "C": 1,
+      "I": 0,
+      "A": 1,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "F_DooWopOutfit",
+    "gender": "female",
+    "codeId": "145",
+    "names": {
+      "ru": "Певица ду-вопа"
+    }
+  },
+  {
+    "id": "DrLiSpecial",
+    "name": "Doctor Li's Outfit",
+    "category": 4,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 3,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "LabCoat",
+    "gender": "female",
+    "codeId": "28",
+    "names": {
+      "ru": "Костюм доктора Ли"
+    }
+  },
+  {
+    "id": "ElderLyonsSpecial",
+    "name": "Elder Lyon's Robe",
+    "category": 4,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 1,
+      "C": 6,
+      "I": 2,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "Elder_Lyons",
+    "gender": "male",
+    "codeId": "29",
+    "names": {
+      "ru": "Одеяние старейшины Лайона"
+    }
+  },
+  {
+    "id": "EmpressSpecial",
+    "name": "Republic Robes",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 4,
+      "I": 0,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "empress",
+    "gender": "female",
+    "codeId": "30",
+    "names": {
+      "ru": "Одеяния Республики"
+    }
+  },
+  {
+    "id": "EnclaveOfficerUniform",
+    "name": "Enclave Officer Uniform",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 4,
+      "E": 2,
+      "C": 4,
+      "I": 2,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "EnclaveOfficerUniform",
+    "gender": null,
+    "codeId": "201",
+    "names": {
+      "ru": "Форма офицера Анклава"
+    }
+  },
+  {
+    "id": "EnclaveOfficerUniform_Helmetless",
+    "name": "Enclave Officer Uniform",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 4,
+      "E": 2,
+      "C": 4,
+      "I": 2,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "EnclaveOfficerUniform",
+    "gender": null,
+    "codeId": "206",
+    "names": {
+      "ru": "Форма офицера Анклава"
+    }
+  },
+  {
+    "id": "EnclavePowerArmor",
+    "name": "Enclave Power Armor",
+    "category": 2,
+    "special": {
+      "S": 6,
+      "P": 0,
+      "E": 6,
+      "C": 0,
+      "I": 2,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "EnclavePowerArmor",
+    "gender": null,
+    "codeId": "199",
+    "names": {
+      "ru": "Силовая броня Анклава"
+    }
+  },
+  {
+    "id": "EnclaveSecurityOutfit",
+    "name": "Enclave Security Outfit",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "EnclaveSecurityOutfit",
+    "gender": null,
+    "codeId": "184",
+    "names": {
+      "ru": "Форма охраны Анклава"
+    }
+  },
+  {
+    "id": "EnclaveSecurityOutfit_Helmetless",
+    "name": "Enclave Security Outfit",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "EnclaveSecurityOutfit",
+    "gender": null,
+    "codeId": "205",
+    "names": {
+      "ru": "Форма охраны Анклава"
+    }
+  },
+  {
+    "id": "EngineerSpecial",
+    "name": "Engineer Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 2,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "Engineer",
+    "gender": "female",
+    "codeId": "31",
+    "names": {
+      "ru": "Костюм инженера"
+    }
+  },
+  {
+    "id": "EulogyJonesSpecial",
+    "name": "Eulogy Jones' Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 0,
+      "C": 2,
+      "I": 1,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Eulogy_Jones",
+    "gender": "male",
+    "codeId": "32",
+    "names": {
+      "ru": "Костюм Юлоджи Джонса"
+    }
+  },
+  {
+    "id": "FarHarborSpecial",
+    "name": "Tattered Longcoat",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 2,
+      "C": 2,
+      "I": 0,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "OldLongFellow",
+    "gender": "male",
+    "codeId": "155",
+    "names": {
+      "ru": "Рваный длинный плащ"
+    }
+  },
+  {
+    "id": "FlightSuit",
+    "name": "Flight Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 1,
+      "C": 0,
+      "I": 0,
+      "A": 2,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "FlightSuit",
+    "gender": null,
+    "codeId": "122",
+    "names": {
+      "ru": "Лётный костюм"
+    }
+  },
+  {
+    "id": "FlightSuit_Advanced",
+    "name": "Advanced Flight Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 3,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "FlightSuit",
+    "gender": null,
+    "codeId": "123",
+    "names": {
+      "ru": "Улучшенный лётный костюм"
+    }
+  },
+  {
+    "id": "FlightSuit_Expert",
+    "name": "Expert Flight Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 3,
+      "C": 0,
+      "I": 0,
+      "A": 4,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "FlightSuit",
+    "gender": null,
+    "codeId": "124",
+    "names": {
+      "ru": "Экспертный лётный костюм"
+    }
+  },
+  {
+    "id": "FormalWear",
+    "name": "Formal Wear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 3
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "GamblerSuit",
+    "gender": null,
+    "codeId": "33",
+    "names": {
+      "ru": "Деловой костюм"
+    }
+  },
+  {
+    "id": "FormalWear_Fancy",
+    "name": "Fancy Formal Wear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 5
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "GamblerSuit",
+    "gender": null,
+    "codeId": "34",
+    "names": {
+      "ru": "Роскошный деловой костюм"
+    }
+  },
+  {
+    "id": "FormalWear_Lucky",
+    "name": "Lucky Formal Wear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 7
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "GamblerSuit",
+    "gender": null,
+    "codeId": "35",
+    "names": {
+      "ru": "Счастливый деловой костюм"
+    }
+  },
+  {
+    "id": "Gen1Synth",
+    "name": "Gen1 Synth",
+    "category": 4,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 3,
+      "I": 0,
+      "A": 0,
+      "L": 4
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Gen1Synth",
+    "gender": "male",
+    "codeId": "209",
+    "names": {
+      "ru": "Синт первого поколения"
+    }
+  },
+  {
+    "id": "Gen2SynthEnemy",
+    "name": "Gen2 Synth Enemy",
+    "category": 4,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "Gen2Synth",
+    "gender": "male",
+    "codeId": "210",
+    "names": {
+      "ru": "Вражеский синт второго поколения"
+    }
+  },
+  {
+    "id": "GreaserSpecial",
+    "name": "Greaser Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 2,
+      "I": 0,
+      "A": 2,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "Greaser",
+    "gender": "male",
+    "codeId": "36",
+    "names": {
+      "ru": "Костюм стиляги"
+    }
+  },
+  {
+    "id": "HandymanJumpsuit",
+    "name": "Handyman Jumpsuit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 3,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "HandymanJumpsuit",
+    "gender": null,
+    "codeId": "37",
+    "names": {
+      "ru": "Комбинезон разнорабочего"
+    }
+  },
+  {
+    "id": "HandymanJumpsuit_Advanced",
+    "name": "Advanced Jumpsuit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 5,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "HandymanJumpsuit",
+    "gender": null,
+    "codeId": "38",
+    "names": {
+      "ru": "Улучшенный комбинезон"
+    }
+  },
+  {
+    "id": "HandymanJumpsuit_Expert",
+    "name": "Expert Jumpsuit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 7,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "HandymanJumpsuit",
+    "gender": null,
+    "codeId": "39",
+    "names": {
+      "ru": "Экспертный комбинезон"
+    }
+  },
+  {
+    "id": "HanksPowerArmor",
+    "name": "Hank's Power Armor",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 3,
+      "C": 2,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "PA_60",
+    "gender": "male",
+    "codeId": "190",
+    "names": {
+      "ru": "Силовая броня Хэнка"
+    }
+  },
+  {
+    "id": "HarknessSpecial",
+    "name": "Harkness' Security Uniform",
+    "category": 4,
+    "special": {
+      "S": 0,
+      "P": 5,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 3,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "BattleArmor",
+    "gender": "male",
+    "codeId": "40",
+    "names": {
+      "ru": "Форма охраны Харкнесса"
+    }
+  },
+  {
+    "id": "HazmatSuit",
+    "name": "Wasteland Gear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 3,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Normal",
+    "sprite": "HazmatSuit",
+    "gender": null,
+    "codeId": "41",
+    "names": {
+      "ru": "Снаряжение Пустошей"
+    }
+  },
+  {
+    "id": "HazmatSuit_Heavy",
+    "name": "Heavy Wasteland Gear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 7,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "HazmatSuit",
+    "gender": null,
+    "codeId": "42",
+    "names": {
+      "ru": "Тяжёлое снаряжение Пустошей"
+    }
+  },
+  {
+    "id": "HazmatSuit_Sturdy",
+    "name": "Sturdy Wasteland Gear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 5,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "HazmatSuit",
+    "gender": null,
+    "codeId": "43",
+    "names": {
+      "ru": "Прочное снаряжение Пустошей"
+    }
+  },
+  {
+    "id": "Horseman_DeathJacket",
+    "name": "Death's Jacket",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 4,
+      "E": 4,
+      "C": 0,
+      "I": 0,
+      "A": 4,
+      "L": 4
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "M&F_JacketTshirt",
+    "gender": null,
+    "codeId": "163",
+    "names": {
+      "ru": "Куртка Смерти"
+    }
+  },
+  {
+    "id": "Horseman_FamineVestment",
+    "name": "Famine's Vestment",
+    "category": 2,
+    "special": {
+      "S": 4,
+      "P": 0,
+      "E": 4,
+      "C": 0,
+      "I": 4,
+      "A": 0,
+      "L": 4
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Elder_Lyons",
+    "gender": null,
+    "codeId": "160",
+    "names": {
+      "ru": "Одеяние Голода"
+    }
+  },
+  {
+    "id": "Horseman_PestilencePlating",
+    "name": "Pestilence's Plating",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 4,
+      "C": 4,
+      "I": 4,
+      "A": 4,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "SynthArmor",
+    "gender": null,
+    "codeId": "161",
+    "names": {
+      "ru": "Броня Чумы"
+    }
+  },
+  {
+    "id": "Horseman_WarArmor",
+    "name": "War's Armor",
+    "category": 2,
+    "special": {
+      "S": 4,
+      "P": 4,
+      "E": 4,
+      "C": 4,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "PA_60",
+    "gender": null,
+    "codeId": "162",
+    "names": {
+      "ru": "Броня Войны"
+    }
+  },
+  {
+    "id": "HunterGear_Bounty",
+    "name": "Bounty Hunter Gear",
+    "category": 2,
+    "special": {
+      "S": 3,
+      "P": 2,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "TreasureHunter",
+    "gender": null,
+    "codeId": "120",
+    "names": {
+      "ru": "Снаряжение охотника за головами"
+    }
+  },
+  {
+    "id": "HunterGear_Mutant",
+    "name": "Mutant Hunter Gear",
+    "category": 2,
+    "special": {
+      "S": 4,
+      "P": 3,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "TreasureHunter",
+    "gender": null,
+    "codeId": "121",
+    "names": {
+      "ru": "Снаряжение охотника на мутантов"
+    }
+  },
+  {
+    "id": "HunterGear_Treasure",
+    "name": "Treasure Hunter Gear",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 1,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "TreasureHunter",
+    "gender": null,
+    "codeId": "119",
+    "names": {
+      "ru": "Снаряжение охотника за сокровищами"
+    }
+  },
+  {
+    "id": "Incognito",
+    "name": "Incognito Leisurewear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 2,
+      "I": 2,
+      "A": 2,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Incognito_Leisureware",
+    "gender": null,
+    "codeId": "170",
+    "names": {
+      "ru": "Одежда для отдыха инкогнито"
+    }
+  },
+  {
+    "id": "InstituteJumper_Advanced",
+    "name": "Advanced Institute Jumper",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 3,
+      "A": 2,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "InstituteJumper",
+    "gender": null,
+    "codeId": "132",
+    "names": {
+      "ru": "Улучшенный комбинезон Института"
+    }
+  },
+  {
+    "id": "InstituteJumper_Expert",
+    "name": "Expert Institute Jumper",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 4,
+      "A": 3,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "InstituteJumper",
+    "gender": null,
+    "codeId": "133",
+    "names": {
+      "ru": "Экспертный комбинезон Института"
+    }
+  },
+  {
+    "id": "JacketTshirt",
+    "name": "Motorcycle Jacket",
+    "category": 2,
+    "special": {
+      "S": 6,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "M&F_JacketTshirt",
+    "gender": null,
+    "codeId": "150",
+    "names": {
+      "ru": "Мотоциклетная куртка"
+    }
+  },
+  {
+    "id": "JailhouseRocker",
+    "name": "Jailhouse Rocker",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 4,
+      "L": 4
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "GhoulKing",
+    "gender": "male",
+    "codeId": "194",
+    "names": {
+      "ru": "Тюремный рокер"
+    }
+  },
+  {
+    "id": "JamesSpecial",
+    "name": "Dad's Lab Uniform",
+    "category": 4,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 5,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "LabCoat",
+    "gender": "male",
+    "codeId": "44",
+    "names": {
+      "ru": "Лабораторная форма папы"
+    }
+  },
+  {
+    "id": "JerichoSpecial",
+    "name": "Jericho's Leather Armor",
+    "category": 4,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 6,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "WandrersArmor",
+    "gender": "male",
+    "codeId": "45",
+    "names": {
+      "ru": "Кожаная броня Джерико"
+    }
+  },
+  {
+    "id": "JobinsonsJersey",
+    "name": "Rackie Jobinson's Jersey",
+    "category": 2,
+    "special": {
+      "S": 4,
+      "P": 4,
+      "E": 0,
+      "C": 4,
+      "I": 0,
+      "A": 4,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "BaseballUniform",
+    "gender": null,
+    "codeId": "157",
+    "names": {
+      "ru": "Джерси Рэки Джобинсона"
+    }
+  },
+  {
+    "id": "jumpsuit",
+    "name": "Vault Suit",
+    "category": 3,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "Normal",
+    "gender": null,
+    "codeId": "46",
+    "names": {
+      "ru": "Комбинезон убежища"
+    }
+  },
+  {
+    "id": "KelloggsOutfit",
+    "name": "Kellogg's Armor",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 4,
+      "C": 0,
+      "I": 0,
+      "A": 6,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Kellogg_Armor",
+    "gender": "male",
+    "codeId": "213",
+    "names": {
+      "ru": "Броня Келлога"
+    }
+  },
+  {
+    "id": "KingSpecial",
+    "name": "Medieval Ruler Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 0,
+      "C": 2,
+      "I": 0,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "King",
+    "gender": "male",
+    "codeId": "47",
+    "names": {
+      "ru": "Костюм средневекового правителя"
+    }
+  },
+  {
+    "id": "KnightSpecial",
+    "name": "Knight Armor",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 2,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "Knight",
+    "gender": "male",
+    "codeId": "48",
+    "names": {
+      "ru": "Рыцарские доспехи"
+    }
+  },
+  {
+    "id": "LabCoat",
+    "name": "Lab Coat",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 3,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "LabCoat",
+    "gender": null,
+    "codeId": "49",
+    "names": {
+      "ru": "Лабораторный халат"
+    }
+  },
+  {
+    "id": "LabCoat_Advanced",
+    "name": "Advanced Lab Coat",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 5,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "LabCoat",
+    "gender": null,
+    "codeId": "50",
+    "names": {
+      "ru": "Улучшенный лабораторный халат"
+    }
+  },
+  {
+    "id": "LabCoat_Expert",
+    "name": "Expert Lab Coat",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 7,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "LabCoat",
+    "gender": null,
+    "codeId": "51",
+    "names": {
+      "ru": "Экспертный лабораторный халат"
+    }
+  },
+  {
+    "id": "LegatesArmor",
+    "name": "Legate's Armor",
+    "category": 2,
+    "special": {
+      "S": 4,
+      "P": 0,
+      "E": 6,
+      "C": 4,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "Legate",
+    "gender": "male",
+    "codeId": "195",
+    "names": {
+      "ru": "Броня легата"
+    }
+  },
+  {
+    "id": "LibrarianSpecial",
+    "name": "Librarian Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 4,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "Librarian",
+    "gender": "female",
+    "codeId": "52",
+    "names": {
+      "ru": "Костюм библиотекаря"
+    }
+  },
+  {
+    "id": "LifeguardOutfit",
+    "name": "Lifeguard Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 4,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "Lifeguard",
+    "gender": null,
+    "codeId": "138",
+    "names": {
+      "ru": "Костюм спасателя"
+    }
+  },
+  {
+    "id": "LoungeShirt",
+    "name": "Bowling Shirt",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 6,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "M_LoungeShirt",
+    "gender": "male",
+    "codeId": "149",
+    "names": {
+      "ru": "Рубашка для боулинга"
+    }
+  },
+  {
+    "id": "LucasSpecial",
+    "name": "Sheriff's Duster",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 5,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Lucas_Simms",
+    "gender": "male",
+    "codeId": "53",
+    "names": {
+      "ru": "Плащ шерифа"
+    }
+  },
+  {
+    "id": "LucysVaultSuit",
+    "name": "Lucy's Vault Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 3,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 3
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "LucysVaultSuit",
+    "gender": null,
+    "codeId": "172",
+    "names": {
+      "ru": "Комбинезон убежища Люси"
+    }
+  },
+  {
+    "id": "LucysYellowDress",
+    "name": "Lucy's Yellow Dress",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 6,
+      "I": 0,
+      "A": 4,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "LucyYellowDress",
+    "gender": "female",
+    "codeId": "197",
+    "names": {
+      "ru": "Жёлтое платье Люси"
+    }
+  },
+  {
+    "id": "MaJuneJacket",
+    "name": "Ma June Jacket",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "MaJuneJacket",
+    "gender": null,
+    "codeId": "174",
+    "names": {
+      "ru": "Куртка Мэй Джун"
+    }
+  },
+  {
+    "id": "MaximusJacket",
+    "name": "Maximus' Jacket",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 0,
+      "C": 2,
+      "I": 0,
+      "A": 4,
+      "L": 4
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Maximus Coat",
+    "gender": "male",
+    "codeId": "193",
+    "names": {
+      "ru": "Куртка Максимуса"
+    }
+  },
+  {
+    "id": "MayorSpecial",
+    "name": "Mayor Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 2,
+      "I": 2,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "Mayor",
+    "gender": "male",
+    "codeId": "54",
+    "names": {
+      "ru": "Костюм мэра"
+    }
+  },
+  {
+    "id": "MechanicJumpsuit",
+    "name": "Mechanic Jumpsuit",
+    "category": 2,
+    "special": {
+      "S": 1,
+      "P": 0,
+      "E": 0,
+      "C": 1,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "M_MechanicJumpSuit",
+    "gender": "male",
+    "codeId": "129",
+    "names": {
+      "ru": "Комбинезон механика"
+    }
+  },
+  {
+    "id": "MetalArmor_Heavy",
+    "name": "Heavy Metal Armor",
+    "category": 2,
+    "special": {
+      "S": 4,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 3
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "MetalArmor",
+    "gender": null,
+    "codeId": "127",
+    "names": {
+      "ru": "Тяжёлая металлическая броня"
+    }
+  },
+  {
+    "id": "MetalArmor_Sturdy",
+    "name": "Sturdy Metal Armor",
+    "category": 2,
+    "special": {
+      "S": 3,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "MetalArmor",
+    "gender": null,
+    "codeId": "126",
+    "names": {
+      "ru": "Прочная металлическая броня"
+    }
+  },
+  {
+    "id": "MetalArmorRaiderBoss",
+    "name": "Metal Armor Raider Boss",
+    "category": 0,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Common",
+    "sprite": "MetalArmor",
+    "gender": null,
+    "codeId": "143",
+    "names": {
+      "ru": "Металлическая броня главаря рейдеров"
+    }
+  },
+  {
+    "id": "MilitaryJumpsuit",
+    "name": "Military Fatigues",
+    "category": 2,
+    "special": {
+      "S": 3,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "Military",
+    "gender": null,
+    "codeId": "55",
+    "names": {
+      "ru": "Военная форма"
+    }
+  },
+  {
+    "id": "MilitaryJumpsuit_Commander",
+    "name": "Commander Fatigues",
+    "category": 2,
+    "special": {
+      "S": 7,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Military",
+    "gender": null,
+    "codeId": "56",
+    "names": {
+      "ru": "Форма командира"
+    }
+  },
+  {
+    "id": "MilitaryJumpsuit_Officer",
+    "name": "Officer Fatigues",
+    "category": 2,
+    "special": {
+      "S": 5,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "Military",
+    "gender": null,
+    "codeId": "57",
+    "names": {
+      "ru": "Форма офицера"
+    }
+  },
+  {
+    "id": "MoiraSpecial",
+    "name": "Moira's RobCo Jumpsuit",
+    "category": 4,
+    "special": {
+      "S": 0,
+      "P": 3,
+      "E": 1,
+      "C": 0,
+      "I": 2,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "Moira_Brown",
+    "gender": "female",
+    "codeId": "58",
+    "names": {
+      "ru": "Комбинезон РобКо Мойры"
+    }
+  },
+  {
+    "id": "MojaveWastelandSurvivor",
+    "name": "Mojave Wasteland Survivor",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 1,
+      "E": 5,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "LucyNewVegas",
+    "gender": "female",
+    "codeId": "100",
+    "names": {
+      "ru": "Выживший в Пустошах Мохаве"
+    }
+  },
+  {
+    "id": "MoldaversArmor",
+    "name": "Moldaver's Armor",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 2,
+      "E": 4,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 4
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "MoldaversArmor",
+    "gender": null,
+    "codeId": "181",
+    "names": {
+      "ru": "Броня Молдавер"
+    }
+  },
+  {
+    "id": "MoviefanSpecial",
+    "name": "Movie Fan Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 4,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "Movie_Fan",
+    "gender": "female",
+    "codeId": "59",
+    "names": {
+      "ru": "Костюм киномана"
+    }
+  },
+  {
+    "id": "MrBurkeSpecial",
+    "name": "Mr. Burke's Businesswear",
+    "category": 4,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 4,
+      "I": 0,
+      "A": 0,
+      "L": 4
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "Mr_Burque",
+    "gender": "male",
+    "codeId": "60",
+    "names": {
+      "ru": "Деловой костюм мистера Бёрка"
+    }
+  },
+  {
+    "id": "MrHousesSuit",
+    "name": "Mr. House's Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 4,
+      "I": 2,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Mr House",
+    "gender": "male",
+    "codeId": "192",
+    "names": {
+      "ru": "Костюм мистера Хауса"
+    }
+  },
+  {
+    "id": "NCR_Ranger",
+    "name": "NCR Ranger Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 4,
+      "E": 0,
+      "C": 2,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "ncr_ranger",
+    "gender": null,
+    "codeId": "168",
+    "names": {
+      "ru": "Форма рейнджера НКР"
+    }
+  },
+  {
+    "id": "NCR_Ranger_Helmetless",
+    "name": "NCR Ranger Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 4,
+      "E": 0,
+      "C": 2,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "ncr_ranger",
+    "gender": null,
+    "codeId": "204",
+    "names": {
+      "ru": "Форма рейнджера НКР"
+    }
+  },
+  {
+    "id": "NCRPowerArmor",
+    "name": "NCR Power Armor",
+    "category": 2,
+    "special": {
+      "S": 1,
+      "P": 2,
+      "E": 4,
+      "C": 2,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "NCRPowerArmor",
+    "gender": null,
+    "codeId": "196",
+    "names": {
+      "ru": "Силовая броня НКР"
+    }
+  },
+  {
+    "id": "NinjaSuit",
+    "name": "Ninja Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 4,
+      "L": 1
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "Ninja",
+    "gender": "male",
+    "codeId": "61",
+    "names": {
+      "ru": "Костюм ниндзя"
+    }
+  },
+  {
+    "id": "NormalClothing",
+    "name": "Normal Clothing",
+    "category": 1,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "NormalClothing",
+    "gender": null,
+    "codeId": "62",
+    "names": {
+      "ru": "Обычная одежда"
+    }
+  },
+  {
+    "id": "OrionsExplorerGear",
+    "name": "Orion's Explorer Gear",
+    "category": 2,
+    "special": {
+      "S": 3,
+      "P": 5,
+      "E": 4,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "OrionMoreno_Outfit",
+    "gender": "male",
+    "codeId": "203",
+    "names": {
+      "ru": "Снаряжение исследователя Ориона"
+    }
+  },
+  {
+    "id": "OverseerClaffsJumpsuit",
+    "name": "Pioneer Overseer Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 3,
+      "C": 4,
+      "I": 5,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Claff_Armor",
+    "gender": "male",
+    "codeId": "200",
+    "names": {
+      "ru": "Комбинезон смотрителя-пионера"
+    }
+  },
+  {
+    "id": "PaladinDansesPowerArmor",
+    "name": "Paladin Danse's Power Armor",
+    "category": 2,
+    "special": {
+      "S": 5,
+      "P": 1,
+      "E": 1,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "PaladinDanse_T60",
+    "gender": "male",
+    "codeId": "208",
+    "names": {
+      "ru": "Силовая броня паладина Дэнса"
+    }
+  },
+  {
+    "id": "PaladinDansesPowerArmorWithHelmet",
+    "name": "Paladin Danse's Power Armor",
+    "category": 2,
+    "special": {
+      "S": 5,
+      "P": 1,
+      "E": 1,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "PaladinDanse_T60",
+    "gender": "male",
+    "codeId": "214",
+    "names": {
+      "ru": "Силовая броня паладина Дэнса"
+    }
+  },
+  {
+    "id": "PaladinJacket",
+    "name": "BoS Paladin Jacket",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 4,
+      "E": 0,
+      "C": 2,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "BOS Paladin",
+    "gender": null,
+    "codeId": "191",
+    "names": {
+      "ru": "Куртка паладина Братства Стали"
+    }
+  },
+  {
+    "id": "PiperSpecial",
+    "name": "Piper's Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 2,
+      "L": 2
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "Piper",
+    "gender": "female",
+    "codeId": "116",
+    "names": {
+      "ru": "Костюм Пайпер"
+    }
+  },
+  {
+    "id": "PolkaDotDress",
+    "name": "Polka Dot Sundress",
+    "category": 2,
+    "special": {
+      "S": 1,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 1,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "F_PolkaDot",
+    "gender": "female",
+    "codeId": "142",
+    "names": {
+      "ru": "Сарафан в горошек"
+    }
+  },
+  {
+    "id": "PowerArmor",
+    "name": "T-45a Power Armor",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 3,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "PowerArmor",
+    "gender": null,
+    "codeId": "63",
+    "names": {
+      "ru": "Силовая броня T-45a"
+    }
+  },
+  {
+    "id": "PowerArmor_51a",
+    "name": "T-51a Power Armor",
+    "category": 2,
+    "special": {
+      "S": 3,
+      "P": 1,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "PA_51",
+    "gender": null,
+    "codeId": "64",
+    "names": {
+      "ru": "Силовая броня T-51a"
+    }
+  },
+  {
+    "id": "PowerArmor_51d",
+    "name": "T-51d Power Armor",
+    "category": 2,
+    "special": {
+      "S": 3,
+      "P": 2,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "PA_51",
+    "gender": null,
+    "codeId": "65",
+    "names": {
+      "ru": "Силовая броня T-51d"
+    }
+  },
+  {
+    "id": "PowerArmor_51f",
+    "name": "T-51f Power Armor",
+    "category": 2,
+    "special": {
+      "S": 4,
+      "P": 3,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "PA_51",
+    "gender": null,
+    "codeId": "66",
+    "names": {
+      "ru": "Силовая броня T-51f"
+    }
+  },
+  {
+    "id": "PowerArmor_MkI",
+    "name": "X-01 Mk I Power Armor",
+    "category": 2,
+    "special": {
+      "S": 3,
+      "P": 1,
+      "E": 1,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "PA_X1",
+    "gender": null,
+    "codeId": "67",
+    "names": {
+      "ru": "Силовая броня X-01 Mk I"
+    }
+  },
+  {
+    "id": "PowerArmor_MkIV",
+    "name": "X-01 Mk IV Power Armor",
+    "category": 2,
+    "special": {
+      "S": 4,
+      "P": 1,
+      "E": 1,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "PA_X1",
+    "gender": null,
+    "codeId": "68",
+    "names": {
+      "ru": "Силовая броня X-01 Mk IV"
+    }
+  },
+  {
+    "id": "PowerArmor_MkVI",
+    "name": "X-01 Mk VI Power Armor",
+    "category": 2,
+    "special": {
+      "S": 5,
+      "P": 1,
+      "E": 1,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "PA_X1",
+    "gender": null,
+    "codeId": "69",
+    "names": {
+      "ru": "Силовая броня X-01 Mk VI"
+    }
+  },
+  {
+    "id": "PowerArmor_T45d",
+    "name": "T-45d Power Armor",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 4,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "PowerArmor",
+    "gender": null,
+    "codeId": "70",
+    "names": {
+      "ru": "Силовая броня T-45d"
+    }
+  },
+  {
+    "id": "PowerArmor_T45f",
+    "name": "T-45f Power Armor",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 5,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "PowerArmor",
+    "gender": null,
+    "codeId": "71",
+    "names": {
+      "ru": "Силовая броня T-45f"
+    }
+  },
+  {
+    "id": "PowerArmor_T60a",
+    "name": "T-60a Power Armor",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 3,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "PA_60",
+    "gender": null,
+    "codeId": "72",
+    "names": {
+      "ru": "Силовая броня T-60a"
+    }
+  },
+  {
+    "id": "PowerArmor_T60d",
+    "name": "T-60d Power Armor",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 4,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "PA_60",
+    "gender": null,
+    "codeId": "73",
+    "names": {
+      "ru": "Силовая броня T-60d"
+    }
+  },
+  {
+    "id": "PowerArmor_T60f",
+    "name": "T-60f Power Armor",
+    "category": 2,
+    "special": {
+      "S": 1,
+      "P": 1,
+      "E": 5,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "PA_60",
+    "gender": null,
+    "codeId": "74",
+    "names": {
+      "ru": "Силовая броня T-60f"
+    }
+  },
+  {
+    "id": "PrestonSpecial",
+    "name": "Minuteman Uniform",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 2,
+      "E": 0,
+      "C": 0,
+      "I": 2,
+      "A": 2,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Preston",
+    "gender": "male",
+    "codeId": "75",
+    "names": {
+      "ru": "Форма Минитменов"
+    }
+  },
+  {
+    "id": "PrewarCowboy",
+    "name": "Prewar Cowboy Costume",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 2,
+      "I": 0,
+      "A": 2,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "PrewarCowboy",
+    "gender": null,
+    "codeId": "178",
+    "names": {
+      "ru": "Довоенный костюм ковбоя"
+    }
+  },
+  {
+    "id": "PrinceSpecial",
+    "name": "Nobility Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 2,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "Prince",
+    "gender": "male",
+    "codeId": "76",
+    "names": {
+      "ru": "Костюм знати"
+    }
+  },
+  {
+    "id": "ProfessorSpecial",
+    "name": "Professor Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 4,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "Professor",
+    "gender": "male",
+    "codeId": "77",
+    "names": {
+      "ru": "Костюм профессора"
+    }
+  },
+  {
+    "id": "RadiationSuit",
+    "name": "Radiation Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 1,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Normal",
+    "sprite": "EnvironmentSuit",
+    "gender": null,
+    "codeId": "78",
+    "names": {
+      "ru": "Противорадиационный костюм"
+    }
+  },
+  {
+    "id": "RadiationSuit_Advanced",
+    "name": "Advanced Radiation Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 3,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "EnvironmentSuit",
+    "gender": null,
+    "codeId": "79",
+    "names": {
+      "ru": "Улучшенный противорадиационный костюм"
+    }
+  },
+  {
+    "id": "RadiationSuit_Expert",
+    "name": "Expert Radiation Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 3,
+      "E": 4,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "EnvironmentSuit",
+    "gender": null,
+    "codeId": "80",
+    "names": {
+      "ru": "Экспертный противорадиационный костюм"
+    }
+  },
+  {
+    "id": "RaiderArmor",
+    "name": "Raider Armor",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 1,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 2,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "RaidersArmor",
+    "gender": null,
+    "codeId": "81",
+    "names": {
+      "ru": "Броня рейдера"
+    }
+  },
+  {
+    "id": "RaiderArmor_Heavy",
+    "name": "Heavy Raider Armor",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 3,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 4,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "RaidersArmor",
+    "gender": null,
+    "codeId": "82",
+    "names": {
+      "ru": "Тяжёлая броня рейдера"
+    }
+  },
+  {
+    "id": "RaiderArmor_Sturdy",
+    "name": "Sturdy Raider Armor",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 3,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "RaidersArmor",
+    "gender": null,
+    "codeId": "83",
+    "names": {
+      "ru": "Прочная броня рейдера"
+    }
+  },
+  {
+    "id": "RegsDirtyBlackSuit",
+    "name": "Regs' Dirty Black Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 6,
+      "E": 0,
+      "C": 0,
+      "I": 4,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "SleekSuit",
+    "gender": "male",
+    "codeId": "202",
+    "names": {
+      "ru": "Грязный чёрный костюм Рэгса"
+    }
+  },
+  {
+    "id": "RiotGear",
+    "name": "Merc Gear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 1,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 1,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "RiotGear",
+    "gender": null,
+    "codeId": "84",
+    "names": {
+      "ru": "Снаряжение наёмника"
+    }
+  },
+  {
+    "id": "RiotGear_Heavy",
+    "name": "Heavy Merc Gear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 3,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "RiotGear",
+    "gender": null,
+    "codeId": "85",
+    "names": {
+      "ru": "Тяжёлое снаряжение наёмника"
+    }
+  },
+  {
+    "id": "RiotGear_Sturdy",
+    "name": "Sturdy Merc Gear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 1,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 2,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "RiotGear",
+    "gender": null,
+    "codeId": "86",
+    "names": {
+      "ru": "Прочное снаряжение наёмника"
+    }
+  },
+  {
+    "id": "RobCoFactoryUniform",
+    "name": "RobCo Factory Uniform",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "RobCoFactoryUniform",
+    "gender": null,
+    "codeId": "165",
+    "names": {
+      "ru": "Форма фабрики РобКо"
+    }
+  },
+  {
+    "id": "RobCoRdSuit",
+    "name": "RobCo R&D Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 4,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "RobCoRdSuit",
+    "gender": null,
+    "codeId": "164",
+    "names": {
+      "ru": "Костюм отдела разработок РобКо"
+    }
+  },
+  {
+    "id": "RobCoRdSuit_Helmetless",
+    "name": "RobCo R&D Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 4,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "RobCoRdSuit",
+    "gender": null,
+    "codeId": "207",
+    "names": {
+      "ru": "Костюм отдела разработок РобКо"
+    }
+  },
+  {
+    "id": "RobotArmor",
+    "name": "Robot Armor",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "RobotArmor",
+    "gender": null,
+    "codeId": "167",
+    "names": {
+      "ru": "Броня робота"
+    }
+  },
+  {
+    "id": "RothchildSpecial",
+    "name": "Scribe Rothchild's Robe",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 1,
+      "C": 2,
+      "I": 2,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "ScribeRobe",
+    "gender": "male",
+    "codeId": "87",
+    "names": {
+      "ru": "Одеяние писца Ротшильда"
+    }
+  },
+  {
+    "id": "RottedDuster",
+    "name": "The Ghoul's Coat",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 2,
+      "C": 2,
+      "I": 0,
+      "A": 2,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "RottedDuster",
+    "gender": null,
+    "codeId": "171",
+    "names": {
+      "ru": "Пальто Гуля"
+    }
+  },
+  {
+    "id": "SantaSuit_Original",
+    "name": "Original Santa Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 4,
+      "E": 3,
+      "C": 4,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Santa",
+    "gender": null,
+    "codeId": "159",
+    "names": {
+      "ru": "Классический костюм Санты"
+    }
+  },
+  {
+    "id": "SarahSpecial",
+    "name": "Lyon's Pride Armor",
+    "category": 4,
+    "special": {
+      "S": 4,
+      "P": 3,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "PowerArmor",
+    "gender": "female",
+    "codeId": "88",
+    "names": {
+      "ru": "Броня «Гордость Лайона»"
+    }
+  },
+  {
+    "id": "ScarredPowerArmor",
+    "name": "Scarred Power Armor",
+    "category": 2,
+    "special": {
+      "S": 4,
+      "P": 2,
+      "E": 4,
+      "C": 2,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "ScarredPowerArmor",
+    "gender": null,
+    "codeId": "177",
+    "names": {
+      "ru": "Израненная силовая броня"
+    }
+  },
+  {
+    "id": "ScientistScrubs",
+    "name": "Junior Officer Uniform",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 1,
+      "I": 2,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "ScientistScrubs",
+    "gender": null,
+    "codeId": "89",
+    "names": {
+      "ru": "Форма младшего офицера"
+    }
+  },
+  {
+    "id": "ScientistScrubs_Commander",
+    "name": "Commander Uniform",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 3,
+      "I": 4,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "ScientistScrubs",
+    "gender": null,
+    "codeId": "90",
+    "names": {
+      "ru": "Форма командира"
+    }
+  },
+  {
+    "id": "ScientistScrubs_Officer",
+    "name": "Officer Uniform",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 2,
+      "I": 3,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "ScientistScrubs",
+    "gender": null,
+    "codeId": "91",
+    "names": {
+      "ru": "Форма офицера"
+    }
+  },
+  {
+    "id": "ScifiSpecial",
+    "name": "Sci-Fi Fan Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 2,
+      "A": 2,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "Scifi_Fan",
+    "gender": "male",
+    "codeId": "92",
+    "names": {
+      "ru": "Костюм фаната фантастики"
+    }
+  },
+  {
+    "id": "Scorched",
+    "name": "Scorched",
+    "category": 4,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 1,
+      "C": 0,
+      "I": 2,
+      "A": 2,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Scorched",
+    "gender": null,
+    "codeId": "187",
+    "names": {
+      "ru": "Опалённый"
+    }
+  },
+  {
+    "id": "ScorchedHeavy",
+    "name": "Scorched",
+    "category": 4,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 1,
+      "C": 0,
+      "I": 2,
+      "A": 2,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Scorched 2",
+    "gender": null,
+    "codeId": "186",
+    "names": {
+      "ru": "Опалённый"
+    }
+  },
+  {
+    "id": "ScribeRobe",
+    "name": "Scribe Robe",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 3,
+      "I": 0,
+      "A": 2,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "ScribeRobe",
+    "gender": null,
+    "codeId": "93",
+    "names": {
+      "ru": "Одеяние писца"
+    }
+  },
+  {
+    "id": "ScribeRobe_Elder",
+    "name": "Elder Robe",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 4,
+      "I": 0,
+      "A": 3,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Elder_Lyons",
+    "gender": null,
+    "codeId": "94",
+    "names": {
+      "ru": "Одеяние старейшины"
+    }
+  },
+  {
+    "id": "ScribeRobe_Initiate",
+    "name": "Initiate Robe",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 2,
+      "I": 0,
+      "A": 1,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "ScribeRobe",
+    "gender": null,
+    "codeId": "95",
+    "names": {
+      "ru": "Одеяние послушника"
+    }
+  },
+  {
+    "id": "SequinDress",
+    "name": "Vault Socialite",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 1,
+      "I": 0,
+      "A": 1,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "F_SequinDress",
+    "gender": "female",
+    "codeId": "140",
+    "names": {
+      "ru": "Светская львица убежища"
+    }
+  },
+  {
+    "id": "SlasherSpecial",
+    "name": "Horror Fan Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 4,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "Horror",
+    "gender": "male",
+    "codeId": "96",
+    "names": {
+      "ru": "Костюм любителя ужасов"
+    }
+  },
+  {
+    "id": "SleazySuit",
+    "name": "Sleazy Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 2,
+      "I": 2,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "SleazySuit",
+    "gender": null,
+    "codeId": "175",
+    "names": {
+      "ru": "Пошлый костюм"
+    }
+  },
+  {
+    "id": "SleekSuit",
+    "name": "Sleek Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 2,
+      "I": 2,
+      "A": 4,
+      "L": 4
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "SleekSuit",
+    "gender": null,
+    "codeId": "183",
+    "names": {
+      "ru": "Элегантный костюм"
+    }
+  },
+  {
+    "id": "SodaFountainDress",
+    "name": "Soda Fountain Dress",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 1,
+      "E": 1,
+      "C": 0,
+      "I": 1,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "F_SodaFountainDress",
+    "gender": "female",
+    "codeId": "144",
+    "names": {
+      "ru": "Платье продавщицы газировки"
+    }
+  },
+  {
+    "id": "SoldierSpecial",
+    "name": "Soldier Uniform",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "Soldier",
+    "gender": "female",
+    "codeId": "97",
+    "names": {
+      "ru": "Солдатская форма"
+    }
+  },
+  {
+    "id": "SpecialThemeHalloween",
+    "name": "Ghost Costume",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 3,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "Ghost",
+    "gender": null,
+    "codeId": "113",
+    "names": {
+      "ru": "Костюм призрака"
+    }
+  },
+  {
+    "id": "SpecialThemeHalloween2",
+    "name": "Skeleton Costume",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 3
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "Skeleton",
+    "gender": null,
+    "codeId": "117",
+    "names": {
+      "ru": "Костюм скелета"
+    }
+  },
+  {
+    "id": "SpecialThemeThanksGiving",
+    "name": "Pilgrim Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 3,
+      "I": 2,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "Pilgrim",
+    "gender": null,
+    "codeId": "115",
+    "names": {
+      "ru": "Костюм пилигрима"
+    }
+  },
+  {
+    "id": "SpecialThemeXmas",
+    "name": "Santa Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 3,
+      "E": 0,
+      "C": 2,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "Santa",
+    "gender": null,
+    "codeId": "114",
+    "names": {
+      "ru": "Костюм Санты"
+    }
+  },
+  {
+    "id": "SpecialThemeXmas2",
+    "name": "Elf Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 3,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "Elf",
+    "gender": null,
+    "codeId": "118",
+    "names": {
+      "ru": "Костюм эльфа"
+    }
+  },
+  {
+    "id": "SportsfanSpecial",
+    "name": "Sports Fan Outfit",
+    "category": 2,
+    "special": {
+      "S": 4,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "Sports_Fan",
+    "gender": "male",
+    "codeId": "98",
+    "names": {
+      "ru": "Костюм болельщика"
+    }
+  },
+  {
+    "id": "StarPaladinSpecial",
+    "name": "Cross' Power Armor",
+    "category": 4,
+    "special": {
+      "S": 5,
+      "P": 2,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "None",
+    "sprite": "PowerArmor",
+    "gender": "female",
+    "codeId": "99",
+    "names": {
+      "ru": "Силовая броня Кросс"
+    }
+  },
+  {
+    "id": "SurgeonSpecial",
+    "name": "Surgeon Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 2,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "Surgeon",
+    "gender": "female",
+    "codeId": "198",
+    "names": {
+      "ru": "Костюм хирурга"
+    }
+  },
+  {
+    "id": "SurvivorSpecial",
+    "name": "Survivor Armor",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 2,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "Survivor",
+    "gender": "male",
+    "codeId": "101",
+    "names": {
+      "ru": "Броня выжившего"
+    }
+  },
+  {
+    "id": "Suspenders",
+    "name": "Bespoke Attire",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 4,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "M_Suspenders",
+    "gender": "male",
+    "codeId": "147",
+    "names": {
+      "ru": "Костюм на заказ"
+    }
+  },
+  {
+    "id": "SweaterVest",
+    "name": "Pre-War Suburbanite",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 1,
+      "E": 0,
+      "C": 0,
+      "I": 1,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "M_SweaterVest",
+    "gender": "male",
+    "codeId": "112",
+    "names": {
+      "ru": "Довоенный житель пригорода"
+    }
+  },
+  {
+    "id": "Swimsuit",
+    "name": "Swimsuit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 2,
+      "C": 2,
+      "I": 0,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "Swimsuit",
+    "gender": null,
+    "codeId": "125",
+    "names": {
+      "ru": "Купальник"
+    }
+  },
+  {
+    "id": "SwingDress",
+    "name": "Swing Dress",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 6,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "F_SwingDress",
+    "gender": "female",
+    "codeId": "153",
+    "names": {
+      "ru": "Платье для свинга"
+    }
+  },
+  {
+    "id": "SynthArmor_Heavy",
+    "name": "Heavy Synth Armor",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 4,
+      "C": 0,
+      "I": 3,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "SynthArmor",
+    "gender": null,
+    "codeId": "130",
+    "names": {
+      "ru": "Тяжёлая броня синтов"
+    }
+  },
+  {
+    "id": "ThreedogSpecial",
+    "name": "Three Dog's Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 0,
+      "C": 5,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Three_Dog",
+    "gender": "male",
+    "codeId": "102",
+    "names": {
+      "ru": "Костюм Три-Собаки"
+    }
+  },
+  {
+    "id": "TiedBlouse",
+    "name": "Country Girl",
+    "category": 2,
+    "special": {
+      "S": 4,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Normal",
+    "sprite": "F_TiedBlouse",
+    "gender": "female",
+    "codeId": "154",
+    "names": {
+      "ru": "Деревенская девушка"
+    }
+  },
+  {
+    "id": "UtilityJumpsuit",
+    "name": "Armored Vault Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 3,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "UtilityJumpSuit",
+    "gender": null,
+    "codeId": "103",
+    "names": {
+      "ru": "Бронированный комбинезон убежища"
+    }
+  },
+  {
+    "id": "UtilityJumpsuit_Heavy",
+    "name": "Heavy Vault Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 7,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "UtilityJumpSuit",
+    "gender": null,
+    "codeId": "104",
+    "names": {
+      "ru": "Тяжёлый комбинезон убежища"
+    }
+  },
+  {
+    "id": "UtilityJumpsuit_Sturdy",
+    "name": "Sturdy Vault Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 5,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "UtilityJumpSuit",
+    "gender": null,
+    "codeId": "105",
+    "names": {
+      "ru": "Прочный комбинезон убежища"
+    }
+  },
+  {
+    "id": "ValentinesTrenchCoat",
+    "name": "Valentine's Trench Coat",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 6,
+      "E": 0,
+      "C": 0,
+      "I": 4,
+      "A": 4,
+      "L": 0
+    },
+    "hasHelmet": true,
+    "rarity": "Legendary",
+    "sprite": "NickValentine_TrenchCoat",
+    "gender": "male",
+    "codeId": "212",
+    "names": {
+      "ru": "Плащ Валентайна"
+    }
+  },
+  {
+    "id": "Vault33Suit",
+    "name": "Vault 33 Suit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 3,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "Vault33Suit",
+    "gender": null,
+    "codeId": "173",
+    "names": {
+      "ru": "Комбинезон убежища 33"
+    }
+  },
+  {
+    "id": "VaultSecurityOutfit",
+    "name": "Vault Security Outfit",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "VaultSecurityOutfit",
+    "gender": null,
+    "codeId": "185",
+    "names": {
+      "ru": "Форма охраны убежища"
+    }
+  },
+  {
+    "id": "Vest",
+    "name": "Post-War Casanova",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 1,
+      "E": 0,
+      "C": 1,
+      "I": 1,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "M_Vest",
+    "gender": "male",
+    "codeId": "131",
+    "names": {
+      "ru": "Послевоенный Казанова"
+    }
+  },
+  {
+    "id": "WaitressUniform",
+    "name": "Waitress Uniform",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 4,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "F_WaitressUniform",
+    "gender": "female",
+    "codeId": "151",
+    "names": {
+      "ru": "Форма официантки"
+    }
+  },
+  {
+    "id": "WandererArmor",
+    "name": "Leather Armor",
+    "category": 2,
+    "special": {
+      "S": 1,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "WandrersArmor",
+    "gender": null,
+    "codeId": "106",
+    "names": {
+      "ru": "Кожаная броня"
+    }
+  },
+  {
+    "id": "WandererArmor_Heavy",
+    "name": "Heavy Leather Armor",
+    "category": 2,
+    "special": {
+      "S": 3,
+      "P": 0,
+      "E": 4,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "WandrersArmor",
+    "gender": null,
+    "codeId": "107",
+    "names": {
+      "ru": "Тяжёлая кожаная броня"
+    }
+  },
+  {
+    "id": "WandererArmor_Sturdy",
+    "name": "Sturdy Leather Armor",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 3,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "WandrersArmor",
+    "gender": null,
+    "codeId": "108",
+    "names": {
+      "ru": "Прочная кожаная броня"
+    }
+  },
+  {
+    "id": "WastelandSurgeon",
+    "name": "Wasteland Surgeon",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 4,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 3
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "WastelandSurgeon",
+    "gender": null,
+    "codeId": "109",
+    "names": {
+      "ru": "Хирург Пустошей"
+    }
+  },
+  {
+    "id": "WastelandSurgeon_Doctor",
+    "name": "Wasteland Doctor",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 3,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": false,
+    "rarity": "Rare",
+    "sprite": "WastelandSurgeon",
+    "gender": null,
+    "codeId": "110",
+    "names": {
+      "ru": "Врач Пустошей"
+    }
+  },
+  {
+    "id": "WastelandSurgeon_Settler",
+    "name": "Wasteland Medic",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 2,
+      "E": 0,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "WastelandSurgeon",
+    "gender": null,
+    "codeId": "111",
+    "names": {
+      "ru": "Медик Пустошей"
+    }
+  },
+  {
+    "id": "WeddingDress",
+    "name": "Wedding Dress",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 2,
+      "I": 0,
+      "A": 0,
+      "L": 2
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "WeddingDress",
+    "gender": "female",
+    "codeId": "179",
+    "names": {
+      "ru": "Свадебное платье"
+    }
+  },
+  {
+    "id": "WilzigsTravelwear",
+    "name": "Wilzig's Travelwear",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 4,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 2,
+      "L": 4
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "WilzigsTravelwear",
+    "gender": null,
+    "codeId": "182",
+    "names": {
+      "ru": "Дорожная одежда Вилзига"
+    }
+  },
+  {
+    "id": "WorkDress",
+    "name": "Rural Schoolmarm",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 1,
+      "E": 1,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 0
+    },
+    "hasHelmet": false,
+    "rarity": "Normal",
+    "sprite": "F_WorkDress",
+    "gender": "female",
+    "codeId": "141",
+    "names": {
+      "ru": "Сельская учительница"
+    }
+  },
+  {
+    "id": "WrestlerSpecial",
+    "name": "Wrestler Outfit",
+    "category": 2,
+    "special": {
+      "S": 2,
+      "P": 0,
+      "E": 2,
+      "C": 0,
+      "I": 0,
+      "A": 0,
+      "L": 1
+    },
+    "hasHelmet": true,
+    "rarity": "Rare",
+    "sprite": "Wrestler",
+    "gender": "male",
+    "codeId": "156",
+    "names": {
+      "ru": "Костюм рестлера"
+    }
+  },
+  {
+    "id": "ZekesJacketAndJeans",
+    "name": "Zeke's Jacket and Jeans",
+    "category": 2,
+    "special": {
+      "S": 0,
+      "P": 0,
+      "E": 0,
+      "C": 3,
+      "I": 0,
+      "A": 0,
+      "L": 4
+    },
+    "hasHelmet": false,
+    "rarity": "Legendary",
+    "sprite": "Zeke jacket and jeans",
+    "gender": "male",
+    "codeId": "189",
+    "names": {
+      "ru": "Куртка и джинсы Зика"
+    }
+  }
+]

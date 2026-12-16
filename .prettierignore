@@ -1,0 +1,14 @@
+dist
+node_modules
+coverage
+playwright-report
+public/gamedata
+pnpm-lock.yaml
+tools/AssetRipper
+tools/export
+tools/extract/.venv
+tools/extract/*.json
+
+# Codec fixture: must stay byte-for-byte the compact form stringifyLossless emits
+# (losslessJson.test.ts asserts re-encode === source). Prettifying it breaks that gate.
+tests/fixtures/season-sample.json

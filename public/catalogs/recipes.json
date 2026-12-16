@@ -1,0 +1,3651 @@
+[
+  {
+    "id": "032Pistol",
+    "kind": "Weapon",
+    "name": ".32 Pistol",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Пистолет .32"
+    }
+  },
+  {
+    "id": "032Pistol_ArmorPiercing",
+    "kind": "Weapon",
+    "name": "Armor Piercing .32 Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Бронебойный пистолет .32"
+    }
+  },
+  {
+    "id": "032Pistol_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced .32 Pistol",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Улучшенный пистолет .32"
+    }
+  },
+  {
+    "id": "032Pistol_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened .32 Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленный пистолет .32"
+    }
+  },
+  {
+    "id": "032Pistol_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty .32 Pistol",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Ржавый пистолет .32"
+    }
+  },
+  {
+    "id": "032Pistol_WildBillsSidearm",
+    "kind": "Weapon",
+    "name": "Wild Bill's Sidearm",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Пистолет Дикого Билла"
+    }
+  },
+  {
+    "id": "50CalMachineGun",
+    "kind": "Weapon",
+    "name": ".50 Cal Machine Gun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Пулемет .50 калибра"
+    }
+  },
+  {
+    "id": "50CalMachineGun_ArmorPiercing",
+    "kind": "Weapon",
+    "name": "Armor Piercing .50 Cal Machine Gun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Бронебойный пулемет .50 калибра"
+    }
+  },
+  {
+    "id": "50CalMachineGun_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced .50 Cal Machine Gun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенный пулемет .50 калибра"
+    }
+  },
+  {
+    "id": "50CalMachineGun_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened .50 Cal Machine Gun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленный пулемет .50 калибра"
+    }
+  },
+  {
+    "id": "50CalMachineGun_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty .50 Cal Machine Gun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавый пулемет .50 калибра"
+    }
+  },
+  {
+    "id": "AbrahamSpecial",
+    "kind": "Outfit",
+    "name": "Abraham's Relaxedwear",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Повседневная одежда Авраама"
+    }
+  },
+  {
+    "id": "ActionWeddingDress",
+    "kind": "Outfit",
+    "name": "Action Wedding Dress",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Свадебное платье экшн"
+    }
+  },
+  {
+    "id": "AlienBlaster",
+    "kind": "Weapon",
+    "name": "Alien Blaster",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Бластер Чужих"
+    }
+  },
+  {
+    "id": "AlienBlaster_Amplified",
+    "kind": "Weapon",
+    "name": "Amplified Alien Blaster",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Усиленный бластер Чужих"
+    }
+  },
+  {
+    "id": "AlienBlaster_Destabilizer",
+    "kind": "Weapon",
+    "name": "Destabilizer",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Дестабилизатор"
+    }
+  },
+  {
+    "id": "AlienBlaster_Focused",
+    "kind": "Weapon",
+    "name": "Focused Alien Blaster",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Сфокусированный бластер Чужих"
+    }
+  },
+  {
+    "id": "AlienBlaster_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Alien Blaster",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Ржавый бластер Чужих"
+    }
+  },
+  {
+    "id": "AlienBlaster_Tuned",
+    "kind": "Weapon",
+    "name": "Tuned Alien Blaster",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Настроенный бластер Чужих"
+    }
+  },
+  {
+    "id": "AlienDisintegrator",
+    "kind": "Weapon",
+    "name": "Alien Disintegrator",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Дезинтегратор Чужих"
+    }
+  },
+  {
+    "id": "AlienDisintegrator_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Alien Disintegrator",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Улучшенный дезинтегратор Чужих"
+    }
+  },
+  {
+    "id": "AlienDisintegrator_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Alien Disintegrator",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Закаленный дезинтегратор Чужих"
+    }
+  },
+  {
+    "id": "AlienDisintegrator_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Alien Disintegrator",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Ржавый дезинтегратор Чужих"
+    }
+  },
+  {
+    "id": "AlistairSpecial",
+    "kind": "Outfit",
+    "name": "Tenpenny's Suit",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Костюм Тенпенни"
+    }
+  },
+  {
+    "id": "AllNightware",
+    "kind": "Outfit",
+    "name": "Nightwear",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Ночная одежда"
+    }
+  },
+  {
+    "id": "AllNightware_Lucky",
+    "kind": "Outfit",
+    "name": "Lucky Nightwear",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Счастливая ночная одежда"
+    }
+  },
+  {
+    "id": "AllNightware_Naughty",
+    "kind": "Outfit",
+    "name": "Naughty Nightwear",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Соблазнительная ночная одежда"
+    }
+  },
+  {
+    "id": "AssaultRifle",
+    "kind": "Weapon",
+    "name": "Assault Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Штурмовая винтовка"
+    }
+  },
+  {
+    "id": "AssaultRifle_ArmorPiercing",
+    "kind": "Weapon",
+    "name": "Armor Piercing Assault Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Бронебойная штурмовая винтовка"
+    }
+  },
+  {
+    "id": "AssaultRifle_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Assault Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенная штурмовая винтовка"
+    }
+  },
+  {
+    "id": "AssaultRifle_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Assault Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленная штурмовая винтовка"
+    }
+  },
+  {
+    "id": "AssaultRifle_Infiltrator",
+    "kind": "Weapon",
+    "name": "Infiltrator",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Лазутчик"
+    }
+  },
+  {
+    "id": "AssaultRifle_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Assault Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавая штурмовая винтовка"
+    }
+  },
+  {
+    "id": "AssaultronHead",
+    "kind": "Weapon",
+    "name": "Assaultron Head",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Голова Ассаустрона"
+    }
+  },
+  {
+    "id": "AssaultronHead_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Assaultron Head",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенная голова Ассаустрона"
+    }
+  },
+  {
+    "id": "AssaultronHead_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Assaultron Head",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленная голова Ассаустрона"
+    }
+  },
+  {
+    "id": "AssaultronHead_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Assaultron Head",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавая голова Ассаустрона"
+    }
+  },
+  {
+    "id": "BaseballUniform",
+    "kind": "Outfit",
+    "name": "Baseball Uniform",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Бейсбольная форма"
+    }
+  },
+  {
+    "id": "BattleArmor",
+    "kind": "Outfit",
+    "name": "Battle Armor",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Боевые доспехи"
+    }
+  },
+  {
+    "id": "BattleArmor_Heavy",
+    "kind": "Outfit",
+    "name": "Heavy Battle Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Тяжёлые боевые доспехи"
+    }
+  },
+  {
+    "id": "BattleArmor_Sturdy",
+    "kind": "Outfit",
+    "name": "Sturdy Battle Armor",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Прочные боевые доспехи"
+    }
+  },
+  {
+    "id": "BBGun",
+    "kind": "Weapon",
+    "name": "BB Gun",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Пневматическая винтовка"
+    }
+  },
+  {
+    "id": "BBGun_ArmorPiercing",
+    "kind": "Weapon",
+    "name": "Armor Piercing BB Gun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Бронебойная пневматическая винтовка"
+    }
+  },
+  {
+    "id": "BBGun_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced BB Gun",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Улучшенная пневматическая винтовка"
+    }
+  },
+  {
+    "id": "BBGun_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened BB Gun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленная пневматическая винтовка"
+    }
+  },
+  {
+    "id": "BBGun_RedRocket",
+    "kind": "Weapon",
+    "name": "Red Rocket",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Ред Рокет"
+    }
+  },
+  {
+    "id": "BBGun_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty BB Gun",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Ржавая пневматическая винтовка"
+    }
+  },
+  {
+    "id": "BishopSpecial",
+    "kind": "Outfit",
+    "name": "Clergy Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Одеяние священника"
+    }
+  },
+  {
+    "id": "BittercupSpecial",
+    "kind": "Outfit",
+    "name": "Bittercup's Outfit",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Костюм Биттеркап"
+    }
+  },
+  {
+    "id": "BOSAssaultRifle",
+    "kind": "Weapon",
+    "name": "BOS Assault Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Штурмовая винтовка Братства Стали"
+    }
+  },
+  {
+    "id": "BOSAssaultRifle_ArmorPiercing",
+    "kind": "Weapon",
+    "name": "Armor Piercing BOS Assault Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Бронебойная штурмовая винтовка Братства Стали"
+    }
+  },
+  {
+    "id": "BOSAssaultRifle_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced BOS Assault Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенная штурмовая винтовка Братства Стали"
+    }
+  },
+  {
+    "id": "BOSAssaultRifle_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened BOS Assault Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленная штурмовая винтовка Братства Стали"
+    }
+  },
+  {
+    "id": "BOSAssaultRifle_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty BOS Assault Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавая штурмовая винтовка Братства Стали"
+    }
+  },
+  {
+    "id": "BOSCasual",
+    "kind": "Outfit",
+    "name": "BOS Casual",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Повседневная одежда Братства"
+    }
+  },
+  {
+    "id": "BOSUniform",
+    "kind": "Outfit",
+    "name": "BoS Uniform",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Форма Братства Стали"
+    }
+  },
+  {
+    "id": "BOSUniform_Advanced",
+    "kind": "Outfit",
+    "name": "Advanced BoS Uniform",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенная форма Братства Стали"
+    }
+  },
+  {
+    "id": "BOSUniform_Expert",
+    "kind": "Outfit",
+    "name": "Expert BoS Uniform",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Экспертная форма Братства Стали"
+    }
+  },
+  {
+    "id": "BowlingShirt",
+    "kind": "Outfit",
+    "name": "Drag Racer",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Драг-рейсер"
+    }
+  },
+  {
+    "id": "ButchSpecial",
+    "kind": "Outfit",
+    "name": "Tunnel Snakes' Outfit",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Костюм Туннельных Змей"
+    }
+  },
+  {
+    "id": "CafeteriaAnniversary",
+    "kind": "Theme",
+    "roomType": "Cafeteria",
+    "themeValue": "AnniversaryParty",
+    "name": "Cafeteria: Anniversary",
+    "names": {
+      "ru": "Столовая: Годовщина"
+    }
+  },
+  {
+    "id": "CafeteriaBrotherOfSteel",
+    "kind": "Theme",
+    "roomType": "Cafeteria",
+    "themeValue": "BrotherOfSteel",
+    "name": "Cafeteria: Brotherhood of Steel",
+    "names": {
+      "ru": "Столовая: Братство Стали"
+    }
+  },
+  {
+    "id": "CafeteriaEnclave",
+    "kind": "Theme",
+    "roomType": "Cafeteria",
+    "themeValue": "Enclave",
+    "name": "Cafeteria: Enclave",
+    "names": {
+      "ru": "Столовая: Анклав"
+    }
+  },
+  {
+    "id": "CafeteriaInstitute",
+    "kind": "Theme",
+    "roomType": "Cafeteria",
+    "themeValue": "Institute",
+    "name": "Cafeteria: Institute",
+    "names": {
+      "ru": "Столовая: Институт"
+    }
+  },
+  {
+    "id": "CafeteriaMinutemen",
+    "kind": "Theme",
+    "roomType": "Cafeteria",
+    "themeValue": "Minutemen",
+    "name": "Cafeteria: Minutemen",
+    "names": {
+      "ru": "Столовая: Минитмены"
+    }
+  },
+  {
+    "id": "CafeteriaRailroad",
+    "kind": "Theme",
+    "roomType": "Cafeteria",
+    "themeValue": "Railroad",
+    "name": "Cafeteria: Railroad",
+    "names": {
+      "ru": "Столовая: Подземка"
+    }
+  },
+  {
+    "id": "CafeteriaVault33",
+    "kind": "Theme",
+    "roomType": "Cafeteria",
+    "themeValue": "Vault33",
+    "name": "Cafeteria: Vault 33",
+    "names": {
+      "ru": "Столовая: Убежище 33"
+    }
+  },
+  {
+    "id": "CheckeredShirt",
+    "kind": "Outfit",
+    "name": "Spring Casualwear",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Весенняя повседневная одежда"
+    }
+  },
+  {
+    "id": "ColonelSpecial",
+    "kind": "Outfit",
+    "name": "Autumn's Uniform",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Форма Отем"
+    }
+  },
+  {
+    "id": "CombatArmor",
+    "kind": "Outfit",
+    "name": "Combat Armor",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Боевая броня"
+    }
+  },
+  {
+    "id": "CombatArmor_Heavy",
+    "kind": "Outfit",
+    "name": "Heavy Combat Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Тяжёлая боевая броня"
+    }
+  },
+  {
+    "id": "CombatArmor_Sturdy",
+    "kind": "Outfit",
+    "name": "Sturdy Combat Armor",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Прочная боевая броня"
+    }
+  },
+  {
+    "id": "CombatShotgun",
+    "kind": "Weapon",
+    "name": "Combat Shotgun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Боевой дробовик"
+    }
+  },
+  {
+    "id": "CombatShotgun_CharonsShotgun",
+    "kind": "Weapon",
+    "name": "Charon's Shotgun",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Дробовик Харона"
+    }
+  },
+  {
+    "id": "CombatShotgun_DoubleBarrelled",
+    "kind": "Weapon",
+    "name": "Double-Barrel Combat Shotgun",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Двуствольный боевой дробовик"
+    }
+  },
+  {
+    "id": "CombatShotgun_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Combat Shotgun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенный боевой дробовик"
+    }
+  },
+  {
+    "id": "CombatShotgun_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Combat Shotgun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленный боевой дробовик"
+    }
+  },
+  {
+    "id": "CombatShotgun_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Combat Shotgun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавый боевой дробовик"
+    }
+  },
+  {
+    "id": "ComedianSpecial",
+    "kind": "Outfit",
+    "name": "Comedian Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм комика"
+    }
+  },
+  {
+    "id": "ConcordExterior",
+    "kind": "Theme",
+    "roomType": "FakeWasteland",
+    "themeValue": "Concord",
+    "name": "Fake Wasteland: Concord",
+    "names": {
+      "ru": "Пустошь: Конкорд"
+    }
+  },
+  {
+    "id": "CromwellSpecial",
+    "kind": "Outfit",
+    "name": "Confessor Cromwell's Rags",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Лохмотья исповедника Кромвеля"
+    }
+  },
+  {
+    "id": "DooWopOutfit",
+    "kind": "Outfit",
+    "name": "Doo-Wop Singer",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Певица ду-вопа"
+    }
+  },
+  {
+    "id": "EmpressSpecial",
+    "kind": "Outfit",
+    "name": "Republic Robes",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Одеяния Республики"
+    }
+  },
+  {
+    "id": "EnclaveExterior",
+    "kind": "Theme",
+    "roomType": "FakeWasteland",
+    "themeValue": "Enclave",
+    "name": "Fake Wasteland: Enclave",
+    "names": {
+      "ru": "Пустошь: Анклав"
+    }
+  },
+  {
+    "id": "EnclaveSecurityOutfit",
+    "kind": "Outfit",
+    "name": "Enclave Security Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Форма охраны Анклава"
+    }
+  },
+  {
+    "id": "EngineerSpecial",
+    "kind": "Outfit",
+    "name": "Engineer Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм инженера"
+    }
+  },
+  {
+    "id": "EulogyJonesSpecial",
+    "kind": "Outfit",
+    "name": "Eulogy Jones' Suit",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Костюм Юлоджи Джонса"
+    }
+  },
+  {
+    "id": "ExteriorUltracite",
+    "kind": "Theme",
+    "roomType": "FakeWasteland",
+    "themeValue": "Ultracite",
+    "name": "Fake Wasteland: Ultracite",
+    "names": {
+      "ru": "Пустошь: Ультрацит"
+    }
+  },
+  {
+    "id": "Fatman",
+    "kind": "Weapon",
+    "name": "Fat Man",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Толстяк"
+    }
+  },
+  {
+    "id": "Fatman_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Fat Man",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Улучшенный Толстяк"
+    }
+  },
+  {
+    "id": "Fatman_Guided",
+    "kind": "Weapon",
+    "name": "Guided Fat Man",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Управляемый Толстяк"
+    }
+  },
+  {
+    "id": "Fatman_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Fat Man",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Закаленный Толстяк"
+    }
+  },
+  {
+    "id": "Fatman_Mirv",
+    "kind": "Weapon",
+    "name": "MIRV",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "MIRV"
+    }
+  },
+  {
+    "id": "Fatman_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Fat Man",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Ржавый Толстяк"
+    }
+  },
+  {
+    "id": "Flamer",
+    "kind": "Weapon",
+    "name": "Flamer",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Огнемет"
+    }
+  },
+  {
+    "id": "Flamer_Burnmaster",
+    "kind": "Weapon",
+    "name": "Burnmaster",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Повелитель пламени"
+    }
+  },
+  {
+    "id": "Flamer_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Flamer",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенный огнемет"
+    }
+  },
+  {
+    "id": "Flamer_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Flamer",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленный огнемет"
+    }
+  },
+  {
+    "id": "Flamer_Pressurized",
+    "kind": "Weapon",
+    "name": "Pressurized Flamer",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Огнемет под давлением"
+    }
+  },
+  {
+    "id": "Flamer_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Flamer",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавый огнемет"
+    }
+  },
+  {
+    "id": "FlightSuit",
+    "kind": "Outfit",
+    "name": "Flight Suit",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Лётный костюм"
+    }
+  },
+  {
+    "id": "FlightSuit_Advanced",
+    "kind": "Outfit",
+    "name": "Advanced Flight Suit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенный лётный костюм"
+    }
+  },
+  {
+    "id": "FlightSuit_Expert",
+    "kind": "Outfit",
+    "name": "Expert Flight Suit",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Экспертный лётный костюм"
+    }
+  },
+  {
+    "id": "FormalWear",
+    "kind": "Outfit",
+    "name": "Formal Wear",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Деловой костюм"
+    }
+  },
+  {
+    "id": "FormalWear_Fancy",
+    "kind": "Outfit",
+    "name": "Fancy Formal Wear",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Роскошный деловой костюм"
+    }
+  },
+  {
+    "id": "FormalWear_Lucky",
+    "kind": "Outfit",
+    "name": "Lucky Formal Wear",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Счастливый деловой костюм"
+    }
+  },
+  {
+    "id": "GatlingLaser",
+    "kind": "Weapon",
+    "name": "Gatling Laser",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Гатлинг-лазер"
+    }
+  },
+  {
+    "id": "GatlingLaser_Amplified",
+    "kind": "Weapon",
+    "name": "Amplified Gatling Laser",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Усиленный гатлинг-лазер"
+    }
+  },
+  {
+    "id": "GatlingLaser_Focused",
+    "kind": "Weapon",
+    "name": "Focused Gatling Laser",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Сфокусированный гатлинг-лазер"
+    }
+  },
+  {
+    "id": "GatlingLaser_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Gatling Laser",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Ржавый гатлинг-лазер"
+    }
+  },
+  {
+    "id": "GatlingLaser_Tuned",
+    "kind": "Weapon",
+    "name": "Tuned Gatling Laser",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Настроенный гатлинг-лазер"
+    }
+  },
+  {
+    "id": "GatlingLaser_Vengeance",
+    "kind": "Weapon",
+    "name": "Vengeance",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Возмездие"
+    }
+  },
+  {
+    "id": "GaussPistol_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Gauss Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенный гаусс-пистолет"
+    }
+  },
+  {
+    "id": "GaussPistol_Focused",
+    "kind": "Weapon",
+    "name": "Focused Gauss Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Сфокусированный гаусс-пистолет"
+    }
+  },
+  {
+    "id": "GaussPistol_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Gauss Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленный гаусс-пистолет"
+    }
+  },
+  {
+    "id": "GaussPistol_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Gauss Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавый гаусс-пистолет"
+    }
+  },
+  {
+    "id": "GaussRifle",
+    "kind": "Weapon",
+    "name": "Gauss Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Гаусс-винтовка"
+    }
+  },
+  {
+    "id": "GaussRifle_Accelerated",
+    "kind": "Weapon",
+    "name": "Accelerated Gauss Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Ускоренная гаусс-винтовка"
+    }
+  },
+  {
+    "id": "GaussRifle_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Gauss Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Улучшенная гаусс-винтовка"
+    }
+  },
+  {
+    "id": "GaussRifle_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Gauss Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Закаленная гаусс-винтовка"
+    }
+  },
+  {
+    "id": "GaussRifle_Magnetro4000",
+    "kind": "Weapon",
+    "name": "Magnetron 4000",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Магнетрон 4000"
+    }
+  },
+  {
+    "id": "GaussRifle_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Gauss Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавая гаусс-винтовка"
+    }
+  },
+  {
+    "id": "GhoulRevolver",
+    "kind": "Weapon",
+    "name": "Ghoul Revolver",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Револьвер гуля"
+    }
+  },
+  {
+    "id": "GreaserSpecial",
+    "kind": "Outfit",
+    "name": "Greaser Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм стиляги"
+    }
+  },
+  {
+    "id": "GrognaksAxe",
+    "kind": "Weapon",
+    "name": "Grognak's Axe",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Топор Грогнака"
+    }
+  },
+  {
+    "id": "HandymanJumpsuit",
+    "kind": "Outfit",
+    "name": "Handyman Jumpsuit",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Комбинезон разнорабочего"
+    }
+  },
+  {
+    "id": "HandymanJumpsuit_Advanced",
+    "kind": "Outfit",
+    "name": "Advanced Jumpsuit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенный комбинезон"
+    }
+  },
+  {
+    "id": "HandymanJumpsuit_Expert",
+    "kind": "Outfit",
+    "name": "Expert Jumpsuit",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Экспертный комбинезон"
+    }
+  },
+  {
+    "id": "HazmatSuit",
+    "kind": "Outfit",
+    "name": "Wasteland Gear",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Снаряжение Пустошей"
+    }
+  },
+  {
+    "id": "HazmatSuit_Heavy",
+    "kind": "Outfit",
+    "name": "Heavy Wasteland Gear",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Тяжёлое снаряжение Пустошей"
+    }
+  },
+  {
+    "id": "HazmatSuit_Sturdy",
+    "kind": "Outfit",
+    "name": "Sturdy Wasteland Gear",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Прочное снаряжение Пустошей"
+    }
+  },
+  {
+    "id": "HunterGear_Bounty",
+    "kind": "Outfit",
+    "name": "Bounty Hunter Gear",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Снаряжение охотника за головами"
+    }
+  },
+  {
+    "id": "HunterGear_Mutant",
+    "kind": "Outfit",
+    "name": "Mutant Hunter Gear",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Снаряжение охотника на мутантов"
+    }
+  },
+  {
+    "id": "HunterGear_Treasure",
+    "kind": "Outfit",
+    "name": "Treasure Hunter Gear",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Снаряжение охотника за сокровищами"
+    }
+  },
+  {
+    "id": "HuntingRifle",
+    "kind": "Weapon",
+    "name": "Hunting Rifle",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Охотничья винтовка"
+    }
+  },
+  {
+    "id": "HuntingRifle_ArmorPiercing",
+    "kind": "Weapon",
+    "name": "Armor Piercing Hunting Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Бронебойная охотничья винтовка"
+    }
+  },
+  {
+    "id": "HuntingRifle_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Hunting Rifle",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Улучшенная охотничья винтовка"
+    }
+  },
+  {
+    "id": "HuntingRifle_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Hunting Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленная охотничья винтовка"
+    }
+  },
+  {
+    "id": "HuntingRifle_OlPainless",
+    "kind": "Weapon",
+    "name": "Ol' Painless",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Безболезненный"
+    }
+  },
+  {
+    "id": "HuntingRifle_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Hunting Rifle",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Ржавая охотничья винтовка"
+    }
+  },
+  {
+    "id": "Incognito",
+    "kind": "Outfit",
+    "name": "Incognito Leisurewear",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Одежда для отдыха инкогнито"
+    }
+  },
+  {
+    "id": "InstituteJumper_Advanced",
+    "kind": "Outfit",
+    "name": "Advanced Institute Jumper",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенный комбинезон Института"
+    }
+  },
+  {
+    "id": "InstituteJumper_Expert",
+    "kind": "Outfit",
+    "name": "Expert Institute Jumper",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Экспертный комбинезон Института"
+    }
+  },
+  {
+    "id": "InstitutePistol",
+    "kind": "Weapon",
+    "name": "Institute Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Пистолет Института"
+    }
+  },
+  {
+    "id": "InstitutePistol_Apotheosis",
+    "kind": "Weapon",
+    "name": "Apotheosis",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Апофеоз"
+    }
+  },
+  {
+    "id": "InstitutePistol_Improved",
+    "kind": "Weapon",
+    "name": "Improved Institute Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Усовершенствованный пистолет Института"
+    }
+  },
+  {
+    "id": "InstitutePistol_Incendiary",
+    "kind": "Weapon",
+    "name": "Incendiary Institute Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Зажигательный пистолет Института"
+    }
+  },
+  {
+    "id": "InstitutePistol_Scattered",
+    "kind": "Weapon",
+    "name": "Scattered Institute Pistol",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Разбросной пистолет Института"
+    }
+  },
+  {
+    "id": "InstitutePistol_Scoped",
+    "kind": "Weapon",
+    "name": "Scoped Institute Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Пистолет Института с прицелом"
+    }
+  },
+  {
+    "id": "InstituteRifle",
+    "kind": "Weapon",
+    "name": "Institute Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Винтовка Института"
+    }
+  },
+  {
+    "id": "InstituteRifle_Excited",
+    "kind": "Weapon",
+    "name": "Excited Institute Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Активированная винтовка Института"
+    }
+  },
+  {
+    "id": "InstituteRifle_Long",
+    "kind": "Weapon",
+    "name": "Long Institute Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Длинная винтовка Института"
+    }
+  },
+  {
+    "id": "InstituteRifle_NightVision",
+    "kind": "Weapon",
+    "name": "Night-Vision Institute Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Винтовка Института с ночным прицелом"
+    }
+  },
+  {
+    "id": "InstituteRifle_Targeting",
+    "kind": "Weapon",
+    "name": "Targeting Institute Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Винтовка Института с наводкой"
+    }
+  },
+  {
+    "id": "InstituteRifle_VirgilsRifle",
+    "kind": "Weapon",
+    "name": "Virgil's Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Винтовка Вирджила"
+    }
+  },
+  {
+    "id": "JunkJet",
+    "kind": "Weapon",
+    "name": "Junk Jet",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Мусоромет"
+    }
+  },
+  {
+    "id": "JunkJet_Electrified",
+    "kind": "Weapon",
+    "name": "Electrified Junk Jet",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Электрический мусоромет"
+    }
+  },
+  {
+    "id": "JunkJet_Flaming",
+    "kind": "Weapon",
+    "name": "Flaming Junk Jet",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Огненный мусоромет"
+    }
+  },
+  {
+    "id": "JunkJet_RecoilCompensated",
+    "kind": "Weapon",
+    "name": "Recoil Compensated Junk Jet",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Мусоромет с компенсатором отдачи"
+    }
+  },
+  {
+    "id": "JunkJet_Tactical",
+    "kind": "Weapon",
+    "name": "Tactical Junk Jet",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Тактический мусоромет"
+    }
+  },
+  {
+    "id": "JunkJet_TechniciansRevenge",
+    "kind": "Weapon",
+    "name": "Technician's Revenge",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Месть техника"
+    }
+  },
+  {
+    "id": "KingSpecial",
+    "kind": "Outfit",
+    "name": "Medieval Ruler Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм средневекового правителя"
+    }
+  },
+  {
+    "id": "KnightSpecial",
+    "kind": "Outfit",
+    "name": "Knight Armor",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Рыцарские доспехи"
+    }
+  },
+  {
+    "id": "LabCoat",
+    "kind": "Outfit",
+    "name": "Lab Coat",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Лабораторный халат"
+    }
+  },
+  {
+    "id": "LabCoat_Advanced",
+    "kind": "Outfit",
+    "name": "Advanced Lab Coat",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенный лабораторный халат"
+    }
+  },
+  {
+    "id": "LabCoat_Expert",
+    "kind": "Outfit",
+    "name": "Expert Lab Coat",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Экспертный лабораторный халат"
+    }
+  },
+  {
+    "id": "LaserMusket",
+    "kind": "Weapon",
+    "name": "Laser Musket",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Лазерный мушкет"
+    }
+  },
+  {
+    "id": "LaserPistol",
+    "kind": "Weapon",
+    "name": "Laser Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Лазерный пистолет"
+    }
+  },
+  {
+    "id": "LaserPistol_Amplified",
+    "kind": "Weapon",
+    "name": "Amplified Laser Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Усиленный лазерный пистолет"
+    }
+  },
+  {
+    "id": "LaserPistol_Focused",
+    "kind": "Weapon",
+    "name": "Focused Laser Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Сфокусированный лазерный пистолет"
+    }
+  },
+  {
+    "id": "LaserPistol_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Laser Pistol",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Ржавый лазерный пистолет"
+    }
+  },
+  {
+    "id": "LaserPistol_SmugglersEnd",
+    "kind": "Weapon",
+    "name": "Smuggler's End",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Конец контрабандиста"
+    }
+  },
+  {
+    "id": "LaserPistol_Tuned",
+    "kind": "Weapon",
+    "name": "Tuned Laser Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Настроенный лазерный пистолет"
+    }
+  },
+  {
+    "id": "LaserRifle",
+    "kind": "Weapon",
+    "name": "Laser Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Лазерная винтовка"
+    }
+  },
+  {
+    "id": "LaserRifle_Amplified",
+    "kind": "Weapon",
+    "name": "Amplified Laser Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Усиленная лазерная винтовка"
+    }
+  },
+  {
+    "id": "LaserRifle_Focused",
+    "kind": "Weapon",
+    "name": "Focused Laser Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Сфокусированная лазерная винтовка"
+    }
+  },
+  {
+    "id": "LaserRifle_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Laser Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавая лазерная винтовка"
+    }
+  },
+  {
+    "id": "LaserRifle_Tuned",
+    "kind": "Weapon",
+    "name": "Tuned Laser Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Настроенная лазерная винтовка"
+    }
+  },
+  {
+    "id": "LaserRifle_WaserWifle",
+    "kind": "Weapon",
+    "name": "Wazer Wifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Вейзер Вифл"
+    }
+  },
+  {
+    "id": "LibrarianSpecial",
+    "kind": "Outfit",
+    "name": "Librarian Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм библиотекаря"
+    }
+  },
+  {
+    "id": "LifeguardOutfit",
+    "kind": "Outfit",
+    "name": "Lifeguard Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм спасателя"
+    }
+  },
+  {
+    "id": "LivingQuartersAnniversary",
+    "kind": "Theme",
+    "roomType": "LivingQuarters",
+    "themeValue": "AnniversaryParty",
+    "name": "Living Quarters: Anniversary",
+    "names": {
+      "ru": "Жилые помещения: Годовщина"
+    }
+  },
+  {
+    "id": "LivingQuartersBrotherOfStell",
+    "kind": "Theme",
+    "roomType": "LivingQuarters",
+    "themeValue": "BrotherOfSteel",
+    "name": "Living Quarters: Brotherhood of Steel",
+    "names": {
+      "ru": "Жилые помещения: Братство Стали"
+    }
+  },
+  {
+    "id": "LivingQuartersEnclave",
+    "kind": "Theme",
+    "roomType": "LivingQuarters",
+    "themeValue": "Enclave",
+    "name": "Living Quarters: Enclave",
+    "names": {
+      "ru": "Жилые помещения: Анклав"
+    }
+  },
+  {
+    "id": "LivingQuartersInstitute",
+    "kind": "Theme",
+    "roomType": "LivingQuarters",
+    "themeValue": "Institute",
+    "name": "Living Quarters: Institute",
+    "names": {
+      "ru": "Жилые помещения: Институт"
+    }
+  },
+  {
+    "id": "LivingQuartersLucky38Penthouse",
+    "kind": "Theme",
+    "roomType": "LivingQuarters",
+    "themeValue": "Lucky38Penthouse",
+    "name": "Living Quarters: Lucky 38 Penthouse",
+    "names": {
+      "ru": "Жилые помещения: Пентхаус «Лаки 38»"
+    }
+  },
+  {
+    "id": "LivingQuartersMinutemen",
+    "kind": "Theme",
+    "roomType": "LivingQuarters",
+    "themeValue": "Minutemen",
+    "name": "Living Quarters: Minutemen",
+    "names": {
+      "ru": "Жилые помещения: Минитмены"
+    }
+  },
+  {
+    "id": "LivingQuartersRailroad",
+    "kind": "Theme",
+    "roomType": "LivingQuarters",
+    "themeValue": "Railroad",
+    "name": "Living Quarters: Railroad",
+    "names": {
+      "ru": "Жилые помещения: Подземка"
+    }
+  },
+  {
+    "id": "LivingQuartersVault33",
+    "kind": "Theme",
+    "roomType": "LivingQuarters",
+    "themeValue": "Vault33",
+    "name": "Living Quarters: Vault 33",
+    "names": {
+      "ru": "Жилые помещения: Убежище 33"
+    }
+  },
+  {
+    "id": "LucasSpecial",
+    "kind": "Outfit",
+    "name": "Sheriff's Duster",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Плащ шерифа"
+    }
+  },
+  {
+    "id": "LucysVaultSuit",
+    "kind": "Outfit",
+    "name": "Lucy's Vault Suit",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Комбинезон убежища Люси"
+    }
+  },
+  {
+    "id": "Magnum",
+    "kind": "Weapon",
+    "name": "Scoped .44",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Револьвер .44 с прицелом"
+    }
+  },
+  {
+    "id": "Magnum_ArmorPiercing",
+    "kind": "Weapon",
+    "name": "Armor Piercing Scoped .44",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Бронебойный револьвер .44 с прицелом"
+    }
+  },
+  {
+    "id": "Magnum_Blackhawk",
+    "kind": "Weapon",
+    "name": "Blackhawk",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Черный ястреб"
+    }
+  },
+  {
+    "id": "Magnum_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Scoped .44",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Улучшенный револьвер .44 с прицелом"
+    }
+  },
+  {
+    "id": "Magnum_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Scoped .44",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленный револьвер .44 с прицелом"
+    }
+  },
+  {
+    "id": "Magnum_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Scoped .44",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Ржавый револьвер .44 с прицелом"
+    }
+  },
+  {
+    "id": "MaJuneJacket",
+    "kind": "Outfit",
+    "name": "Ma June Jacket",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Куртка Мэй Джун"
+    }
+  },
+  {
+    "id": "MaresLeg",
+    "kind": "Weapon",
+    "name": "Mare's Leg",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Кобылья нога"
+    }
+  },
+  {
+    "id": "MayorSpecial",
+    "kind": "Outfit",
+    "name": "Mayor Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм мэра"
+    }
+  },
+  {
+    "id": "MechanicJumpsuit",
+    "kind": "Outfit",
+    "name": "Mechanic Jumpsuit",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Комбинезон механика"
+    }
+  },
+  {
+    "id": "Melee_BaseballBat",
+    "kind": "Weapon",
+    "name": "Baseball Bat",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Бейсбольная бита"
+    }
+  },
+  {
+    "id": "Melee_ButcherKnife",
+    "kind": "Weapon",
+    "name": "Butcher Knife",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Нож мясника"
+    }
+  },
+  {
+    "id": "Melee_FireHydrantBat",
+    "kind": "Weapon",
+    "name": "Fire Hydrant Bat",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Бита из пожарного гидранта"
+    }
+  },
+  {
+    "id": "Melee_KitchenKnife",
+    "kind": "Weapon",
+    "name": "Kitchen Knife",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Кухонный нож"
+    }
+  },
+  {
+    "id": "Melee_Pickaxe",
+    "kind": "Weapon",
+    "name": "Pickaxe",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Кирка"
+    }
+  },
+  {
+    "id": "Melee_PoolCue",
+    "kind": "Weapon",
+    "name": "Pool Cue",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Кий для бильярда"
+    }
+  },
+  {
+    "id": "Melee_RaiderSword",
+    "kind": "Weapon",
+    "name": "Relentless Raider Sword",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Меч неумолимого рейдера"
+    }
+  },
+  {
+    "id": "MetalArmor_Heavy",
+    "kind": "Outfit",
+    "name": "Heavy Metal Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Тяжёлая металлическая броня"
+    }
+  },
+  {
+    "id": "MetalArmor_Sturdy",
+    "kind": "Outfit",
+    "name": "Sturdy Metal Armor",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Прочная металлическая броня"
+    }
+  },
+  {
+    "id": "MilitaryJumpsuit",
+    "kind": "Outfit",
+    "name": "Military Fatigues",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Военная форма"
+    }
+  },
+  {
+    "id": "MilitaryJumpsuit_Commander",
+    "kind": "Outfit",
+    "name": "Commander Fatigues",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Форма командира"
+    }
+  },
+  {
+    "id": "MilitaryJumpsuit_Officer",
+    "kind": "Outfit",
+    "name": "Officer Fatigues",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Форма офицера"
+    }
+  },
+  {
+    "id": "Minigun",
+    "kind": "Weapon",
+    "name": "Minigun",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Миниган"
+    }
+  },
+  {
+    "id": "Minigun_ArmorPiercing",
+    "kind": "Weapon",
+    "name": "Armor Piercing Minigun",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Бронебойный миниган"
+    }
+  },
+  {
+    "id": "Minigun_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Minigun",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Улучшенный миниган"
+    }
+  },
+  {
+    "id": "Minigun_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Minigun",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Закаленный миниган"
+    }
+  },
+  {
+    "id": "Minigun_LeadBelcher",
+    "kind": "Weapon",
+    "name": "Lead Belcher",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Пожиратель свинца"
+    }
+  },
+  {
+    "id": "Minigun_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Minigun",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Ржавый миниган"
+    }
+  },
+  {
+    "id": "MissilLauncher",
+    "kind": "Weapon",
+    "name": "Missile Launcher",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Ракетная установка"
+    }
+  },
+  {
+    "id": "MissilLauncher_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Missile Launcher",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Улучшенная ракетная установка"
+    }
+  },
+  {
+    "id": "MissilLauncher_Guided",
+    "kind": "Weapon",
+    "name": "Guided Missile Launcher",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Управляемая ракетная установка"
+    }
+  },
+  {
+    "id": "MissilLauncher_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Missile Launcher",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Закаленная ракетная установка"
+    }
+  },
+  {
+    "id": "MissilLauncher_MissLauncher",
+    "kind": "Weapon",
+    "name": "Miss Launcher",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Промах"
+    }
+  },
+  {
+    "id": "MissilLauncher_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Missile Launcher",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Ржавая ракетная установка"
+    }
+  },
+  {
+    "id": "MoldaversArmor",
+    "kind": "Outfit",
+    "name": "Moldaver's Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Броня Молдавер"
+    }
+  },
+  {
+    "id": "MountainMomma",
+    "kind": "Weapon",
+    "name": "Mountain Momma",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Горная мамаша"
+    }
+  },
+  {
+    "id": "MoviefanSpecial",
+    "kind": "Outfit",
+    "name": "Movie Fan Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм киномана"
+    }
+  },
+  {
+    "id": "NCR_Ranger",
+    "kind": "Outfit",
+    "name": "NCR Ranger Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Форма рейнджера НКР"
+    }
+  },
+  {
+    "id": "NewVegasExterior",
+    "kind": "Theme",
+    "roomType": "FakeWasteland",
+    "themeValue": "NewVegas",
+    "name": "Fake Wasteland: New Vegas",
+    "names": {
+      "ru": "Пустошь: Новый Вегас"
+    }
+  },
+  {
+    "id": "NewVegasNightExterior",
+    "kind": "Theme",
+    "roomType": "FakeWasteland",
+    "themeValue": "NewVegasNight",
+    "name": "Fake Wasteland: New Vegas (Night)",
+    "names": {
+      "ru": "Пустошь: Новый Вегас (ночь)"
+    }
+  },
+  {
+    "id": "NinjaSuit",
+    "kind": "Outfit",
+    "name": "Ninja Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм ниндзя"
+    }
+  },
+  {
+    "id": "OverseerClaffsJumpsuit",
+    "kind": "Outfit",
+    "name": "Pioneer Overseer Suit",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Комбинезон смотрителя-пионера"
+    }
+  },
+  {
+    "id": "PipePistol",
+    "kind": "Weapon",
+    "name": "Pipe Pistol",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Самодельный пистолет"
+    }
+  },
+  {
+    "id": "PipePistol_Auto",
+    "kind": "Weapon",
+    "name": "Auto Pipe Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Автоматический самодельный пистолет"
+    }
+  },
+  {
+    "id": "PipePistol_HairTrigger",
+    "kind": "Weapon",
+    "name": "Hair Trigger Pipe Pistol",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Самодельный пистолет с легким спуском"
+    }
+  },
+  {
+    "id": "PipePistol_Heavy",
+    "kind": "Weapon",
+    "name": "Heavy Pipe Pistol",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Тяжелый самодельный пистолет"
+    }
+  },
+  {
+    "id": "PipePistol_LittleBrother",
+    "kind": "Weapon",
+    "name": "Little Brother",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Младший брат"
+    }
+  },
+  {
+    "id": "PipePistol_Scoped",
+    "kind": "Weapon",
+    "name": "Scoped Pipe Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Самодельный пистолет с прицелом"
+    }
+  },
+  {
+    "id": "PipeRifle",
+    "kind": "Weapon",
+    "name": "Pipe Rifle",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Самодельная винтовка"
+    }
+  },
+  {
+    "id": "PipeRifle_Bayoneted",
+    "kind": "Weapon",
+    "name": "Bayoneted Pipe Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Самодельная винтовка со штыком"
+    }
+  },
+  {
+    "id": "PipeRifle_BigSister",
+    "kind": "Weapon",
+    "name": "Big Sister",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Старшая сестра"
+    }
+  },
+  {
+    "id": "PipeRifle_Calibrated",
+    "kind": "Weapon",
+    "name": "Calibrated Pipe Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Откалиброванная самодельная винтовка"
+    }
+  },
+  {
+    "id": "PipeRifle_Long",
+    "kind": "Weapon",
+    "name": "Long Pipe Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Длинная самодельная винтовка"
+    }
+  },
+  {
+    "id": "PipeRifle_NightVision",
+    "kind": "Weapon",
+    "name": "Night-Vision Pipe Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Самодельная винтовка с ночным прицелом"
+    }
+  },
+  {
+    "id": "PiperSpecial",
+    "kind": "Outfit",
+    "name": "Piper's Outfit",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Костюм Пайпер"
+    }
+  },
+  {
+    "id": "Pistol",
+    "kind": "Weapon",
+    "name": "10mm Pistol",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Пистолет 10 мм"
+    }
+  },
+  {
+    "id": "Pistol_ArmorPiercing",
+    "kind": "Weapon",
+    "name": "Armor Piercing 10mm Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Бронебойный пистолет 10 мм"
+    }
+  },
+  {
+    "id": "Pistol_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced 10mm Pistol",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Улучшенный пистолет 10 мм"
+    }
+  },
+  {
+    "id": "Pistol_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened 10mm Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленный пистолет 10 мм"
+    }
+  },
+  {
+    "id": "Pistol_LoneWanderer",
+    "kind": "Weapon",
+    "name": "Lone Wanderer",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Одинокий странник"
+    }
+  },
+  {
+    "id": "Pistol_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty 10mm Pistol",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Ржавый пистолет 10 мм"
+    }
+  },
+  {
+    "id": "PlasmaCaster",
+    "kind": "Weapon",
+    "name": "Plasma Caster",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Плазменная пушка"
+    }
+  },
+  {
+    "id": "PlasmaCaster_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Plasma Caster",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Улучшенная плазменная пушка"
+    }
+  },
+  {
+    "id": "PlasmaCaster_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Plasma Caster",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Закаленная плазменная пушка"
+    }
+  },
+  {
+    "id": "PlasmaCaster_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Plasma Caster",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Ржавая плазменная пушка"
+    }
+  },
+  {
+    "id": "PlasmaPistol",
+    "kind": "Weapon",
+    "name": "Plasma Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Плазменный пистолет"
+    }
+  },
+  {
+    "id": "PlasmaPistol_Amplified",
+    "kind": "Weapon",
+    "name": "Amplified Plasma Pistol",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Усиленный плазменный пистолет"
+    }
+  },
+  {
+    "id": "PlasmaPistol_Focused",
+    "kind": "Weapon",
+    "name": "Focused Plasma Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Сфокусированный плазменный пистолет"
+    }
+  },
+  {
+    "id": "PlasmaPistol_MPLXNovasurge",
+    "kind": "Weapon",
+    "name": "MPLX Novasurge",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "MPLX Novasurge"
+    }
+  },
+  {
+    "id": "PlasmaPistol_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Plasma Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавый плазменный пистолет"
+    }
+  },
+  {
+    "id": "PlasmaPistol_Tuned",
+    "kind": "Weapon",
+    "name": "Tuned Plasma Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Настроенный плазменный пистолет"
+    }
+  },
+  {
+    "id": "PlasmaRifle",
+    "kind": "Weapon",
+    "name": "Plasma Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Плазменная винтовка"
+    }
+  },
+  {
+    "id": "PlasmaRifle_Amplified",
+    "kind": "Weapon",
+    "name": "Amplified Plasma Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Усиленная плазменная винтовка"
+    }
+  },
+  {
+    "id": "PlasmaRifle_Focused",
+    "kind": "Weapon",
+    "name": "Focused Plasma Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Сфокусированная плазменная винтовка"
+    }
+  },
+  {
+    "id": "PlasmaRifle_MeanGreenMonster",
+    "kind": "Weapon",
+    "name": "Mean Green Monster",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Зеленый монстр"
+    }
+  },
+  {
+    "id": "PlasmaRifle_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Plasma Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавая плазменная винтовка"
+    }
+  },
+  {
+    "id": "PlasmaRifle_Tuned",
+    "kind": "Weapon",
+    "name": "Tuned Plasma Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Настроенная плазменная винтовка"
+    }
+  },
+  {
+    "id": "PlasmaThrower",
+    "kind": "Weapon",
+    "name": "Plasma Thrower",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Плазменный метатель"
+    }
+  },
+  {
+    "id": "PlasmaThrower_Agitated",
+    "kind": "Weapon",
+    "name": "Agitated Plasma Thrower",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Возбужденный плазменный метатель"
+    }
+  },
+  {
+    "id": "PlasmaThrower_Boosted",
+    "kind": "Weapon",
+    "name": "Boosted Plasma Thrower",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Форсированный плазменный метатель"
+    }
+  },
+  {
+    "id": "PlasmaThrower_DragonsMaw",
+    "kind": "Weapon",
+    "name": "Dragon's Maw",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Пасть дракона"
+    }
+  },
+  {
+    "id": "PlasmaThrower_Overcharged",
+    "kind": "Weapon",
+    "name": "Overcharged Plasma Thrower",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Перегруженный плазменный метатель"
+    }
+  },
+  {
+    "id": "PlasmaThrower_Tactical",
+    "kind": "Weapon",
+    "name": "Tactical Plasma Thrower",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Тактический плазменный метатель"
+    }
+  },
+  {
+    "id": "PolkaDotDress",
+    "kind": "Outfit",
+    "name": "Polka Dot Sundress",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Сарафан в горошек"
+    }
+  },
+  {
+    "id": "PowerArmor",
+    "kind": "Outfit",
+    "name": "T-45a Power Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Силовая броня T-45a"
+    }
+  },
+  {
+    "id": "PowerArmor_51a",
+    "kind": "Outfit",
+    "name": "T-51a Power Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Силовая броня T-51a"
+    }
+  },
+  {
+    "id": "PowerArmor_51d",
+    "kind": "Outfit",
+    "name": "T-51d Power Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Силовая броня T-51d"
+    }
+  },
+  {
+    "id": "PowerArmor_51f",
+    "kind": "Outfit",
+    "name": "T-51f Power Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Силовая броня T-51f"
+    }
+  },
+  {
+    "id": "PowerArmor_MkI",
+    "kind": "Outfit",
+    "name": "X-01 Mk I Power Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Силовая броня X-01 Mk I"
+    }
+  },
+  {
+    "id": "PowerArmor_MkIV",
+    "kind": "Outfit",
+    "name": "X-01 Mk IV Power Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Силовая броня X-01 Mk IV"
+    }
+  },
+  {
+    "id": "PowerArmor_MkVI",
+    "kind": "Outfit",
+    "name": "X-01 Mk VI Power Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Силовая броня X-01 Mk VI"
+    }
+  },
+  {
+    "id": "PowerArmor_T45d",
+    "kind": "Outfit",
+    "name": "T-45d Power Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Силовая броня T-45d"
+    }
+  },
+  {
+    "id": "PowerArmor_T45f",
+    "kind": "Outfit",
+    "name": "T-45f Power Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Силовая броня T-45f"
+    }
+  },
+  {
+    "id": "PowerArmor_T60a",
+    "kind": "Outfit",
+    "name": "T-60a Power Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Силовая броня T-60a"
+    }
+  },
+  {
+    "id": "PowerArmor_T60d",
+    "kind": "Outfit",
+    "name": "T-60d Power Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Силовая броня T-60d"
+    }
+  },
+  {
+    "id": "PowerArmor_T60f",
+    "kind": "Outfit",
+    "name": "T-60f Power Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Силовая броня T-60f"
+    }
+  },
+  {
+    "id": "PowerFist",
+    "kind": "Weapon",
+    "name": "Power Fist",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Силовая перчатка"
+    }
+  },
+  {
+    "id": "PowerFist_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Power Fist",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Улучшенная силовая перчатка"
+    }
+  },
+  {
+    "id": "PowerFist_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Power Fist",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Закаленная силовая перчатка"
+    }
+  },
+  {
+    "id": "PowerFist_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Power Fist",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Ржавая силовая перчатка"
+    }
+  },
+  {
+    "id": "PowerFistEd",
+    "kind": "Weapon",
+    "name": "Ed's Custom Power Fist",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Силовая перчатка Эда"
+    }
+  },
+  {
+    "id": "PrestonSpecial",
+    "kind": "Outfit",
+    "name": "Minuteman Uniform",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Форма Минитменов"
+    }
+  },
+  {
+    "id": "PrewarCowboy",
+    "kind": "Outfit",
+    "name": "Prewar Cowboy Costume",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Довоенный костюм ковбоя"
+    }
+  },
+  {
+    "id": "PrinceSpecial",
+    "kind": "Outfit",
+    "name": "Nobility Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм знати"
+    }
+  },
+  {
+    "id": "ProfessorSpecial",
+    "kind": "Outfit",
+    "name": "Professor Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм профессора"
+    }
+  },
+  {
+    "id": "PulseRifle",
+    "kind": "Weapon",
+    "name": "Pulse Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Импульсная винтовка"
+    }
+  },
+  {
+    "id": "PulseRifle_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Pulse Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Улучшенная импульсная винтовка"
+    }
+  },
+  {
+    "id": "PulseRifle_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Pulse Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Закаленная импульсная винтовка"
+    }
+  },
+  {
+    "id": "PulseRifle_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Pulse Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Ржавая импульсная винтовка"
+    }
+  },
+  {
+    "id": "RadiationSuit",
+    "kind": "Outfit",
+    "name": "Radiation Suit",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Противорадиационный костюм"
+    }
+  },
+  {
+    "id": "RadiationSuit_Advanced",
+    "kind": "Outfit",
+    "name": "Advanced Radiation Suit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенный противорадиационный костюм"
+    }
+  },
+  {
+    "id": "RadiationSuit_Expert",
+    "kind": "Outfit",
+    "name": "Expert Radiation Suit",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Экспертный противорадиационный костюм"
+    }
+  },
+  {
+    "id": "RaiderArmor",
+    "kind": "Outfit",
+    "name": "Raider Armor",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Броня рейдера"
+    }
+  },
+  {
+    "id": "RaiderArmor_Heavy",
+    "kind": "Outfit",
+    "name": "Heavy Raider Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Тяжёлая броня рейдера"
+    }
+  },
+  {
+    "id": "RaiderArmor_Sturdy",
+    "kind": "Outfit",
+    "name": "Sturdy Raider Armor",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Прочная броня рейдера"
+    }
+  },
+  {
+    "id": "Railgun",
+    "kind": "Weapon",
+    "name": "Railway Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Железнодорожная винтовка"
+    }
+  },
+  {
+    "id": "Railgun_Accelerated",
+    "kind": "Weapon",
+    "name": "Accelerated Railway Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Ускоренная железнодорожная винтовка"
+    }
+  },
+  {
+    "id": "Railgun_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Railway Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенная железнодорожная винтовка"
+    }
+  },
+  {
+    "id": "Railgun_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Railway Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Закаленная железнодорожная винтовка"
+    }
+  },
+  {
+    "id": "Railgun_Railmaster",
+    "kind": "Weapon",
+    "name": "Railmaster",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Мастер рельсов"
+    }
+  },
+  {
+    "id": "Railgun_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Railway Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавая железнодорожная винтовка"
+    }
+  },
+  {
+    "id": "Rifle",
+    "kind": "Weapon",
+    "name": "Lever-Action Rifle",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Рычажная винтовка"
+    }
+  },
+  {
+    "id": "Rifle_ArmorPiercing",
+    "kind": "Weapon",
+    "name": "Armor Piercing Lever-Action Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Бронебойная рычажная винтовка"
+    }
+  },
+  {
+    "id": "Rifle_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Lever-Action Rifle",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Улучшенная рычажная винтовка"
+    }
+  },
+  {
+    "id": "Rifle_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Lever-Action Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленная рычажная винтовка"
+    }
+  },
+  {
+    "id": "Rifle_LincolnsRepeater",
+    "kind": "Weapon",
+    "name": "Lincoln's Repeater",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Повторитель Линкольна"
+    }
+  },
+  {
+    "id": "Rifle_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Lever-Action Rifle",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Ржавая рычажная винтовка"
+    }
+  },
+  {
+    "id": "RiotGear",
+    "kind": "Outfit",
+    "name": "Merc Gear",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Снаряжение наёмника"
+    }
+  },
+  {
+    "id": "RiotGear_Heavy",
+    "kind": "Outfit",
+    "name": "Heavy Merc Gear",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Тяжёлое снаряжение наёмника"
+    }
+  },
+  {
+    "id": "RiotGear_Sturdy",
+    "kind": "Outfit",
+    "name": "Sturdy Merc Gear",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Прочное снаряжение наёмника"
+    }
+  },
+  {
+    "id": "Ripper",
+    "kind": "Weapon",
+    "name": "Ripper",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Потрошитель"
+    }
+  },
+  {
+    "id": "Ripper_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Ripper",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенный потрошитель"
+    }
+  },
+  {
+    "id": "Ripper_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Ripper",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленный потрошитель"
+    }
+  },
+  {
+    "id": "Ripper_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Ripper",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавый потрошитель"
+    }
+  },
+  {
+    "id": "RothchildSpecial",
+    "kind": "Outfit",
+    "name": "Scribe Rothchild's Robe",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Одеяние писца Ротшильда"
+    }
+  },
+  {
+    "id": "RottedDuster",
+    "kind": "Outfit",
+    "name": "The Ghoul's Coat",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Пальто Гуля"
+    }
+  },
+  {
+    "id": "SawedOffShotgun",
+    "kind": "Weapon",
+    "name": "Sawed-Off Shotgun",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Обрез"
+    }
+  },
+  {
+    "id": "SawedOffShotgun_DoubleBarrelled",
+    "kind": "Weapon",
+    "name": "Double-Barrel Sawed-Off Shotgun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Двуствольный обрез"
+    }
+  },
+  {
+    "id": "SawedOffShotgun_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Sawed-Off Shotgun",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Улучшенный обрез"
+    }
+  },
+  {
+    "id": "SawedOffShotgun_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Sawed-Off Shotgun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленный обрез"
+    }
+  },
+  {
+    "id": "SawedOffShotgun_Kneecapper",
+    "kind": "Weapon",
+    "name": "Kneecapper",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Коленолом"
+    }
+  },
+  {
+    "id": "SawedOffShotgun_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Sawed-Off Shotgun",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Ржавый обрез"
+    }
+  },
+  {
+    "id": "ScarredPowerArmor",
+    "kind": "Outfit",
+    "name": "Scarred Power Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Израненная силовая броня"
+    }
+  },
+  {
+    "id": "ScientistScrubs",
+    "kind": "Outfit",
+    "name": "Junior Officer Uniform",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Форма младшего офицера"
+    }
+  },
+  {
+    "id": "ScientistScrubs_Commander",
+    "kind": "Outfit",
+    "name": "Commander Uniform",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Форма командира"
+    }
+  },
+  {
+    "id": "ScientistScrubs_Officer",
+    "kind": "Outfit",
+    "name": "Officer Uniform",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Форма офицера"
+    }
+  },
+  {
+    "id": "ScifiSpecial",
+    "kind": "Outfit",
+    "name": "Sci-Fi Fan Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм фаната фантастики"
+    }
+  },
+  {
+    "id": "ScribeRobe",
+    "kind": "Outfit",
+    "name": "Scribe Robe",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Одеяние писца"
+    }
+  },
+  {
+    "id": "ScribeRobe_Elder",
+    "kind": "Outfit",
+    "name": "Elder Robe",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Одеяние старейшины"
+    }
+  },
+  {
+    "id": "ScribeRobe_Initiate",
+    "kind": "Outfit",
+    "name": "Initiate Robe",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Одеяние послушника"
+    }
+  },
+  {
+    "id": "SequinDress",
+    "kind": "Outfit",
+    "name": "Vault Socialite",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Светская львица убежища"
+    }
+  },
+  {
+    "id": "Shotgun",
+    "kind": "Weapon",
+    "name": "Shotgun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Дробовик"
+    }
+  },
+  {
+    "id": "Shotgun_DoubleBarrelled",
+    "kind": "Weapon",
+    "name": "Double-Barrel Shotgun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Двуствольный дробовик"
+    }
+  },
+  {
+    "id": "Shotgun_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Shotgun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенный дробовик"
+    }
+  },
+  {
+    "id": "Shotgun_FarmersDaughter",
+    "kind": "Weapon",
+    "name": "Farmer's Daughter",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Дочь фермера"
+    }
+  },
+  {
+    "id": "Shotgun_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Shotgun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленный дробовик"
+    }
+  },
+  {
+    "id": "Shotgun_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Shotgun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавый дробовик"
+    }
+  },
+  {
+    "id": "SlasherSpecial",
+    "kind": "Outfit",
+    "name": "Horror Fan Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм любителя ужасов"
+    }
+  },
+  {
+    "id": "SleazySuit",
+    "kind": "Outfit",
+    "name": "Sleazy Suit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Пошлый костюм"
+    }
+  },
+  {
+    "id": "SleekSuit",
+    "kind": "Outfit",
+    "name": "Sleek Suit",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Элегантный костюм"
+    }
+  },
+  {
+    "id": "SniperRifle",
+    "kind": "Weapon",
+    "name": "Sniper Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Снайперская винтовка"
+    }
+  },
+  {
+    "id": "SniperRifle_ArmorPiercing",
+    "kind": "Weapon",
+    "name": "Armor Piercing Sniper Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Бронебойная снайперская винтовка"
+    }
+  },
+  {
+    "id": "SniperRifle_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Sniper Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенная снайперская винтовка"
+    }
+  },
+  {
+    "id": "SniperRifle_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Sniper Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленная снайперская винтовка"
+    }
+  },
+  {
+    "id": "SniperRifle_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Sniper Rifle",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавая снайперская винтовка"
+    }
+  },
+  {
+    "id": "SniperRifle_VictoryRifle",
+    "kind": "Weapon",
+    "name": "Victory Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Винтовка победы"
+    }
+  },
+  {
+    "id": "SodaFountainDress",
+    "kind": "Outfit",
+    "name": "Soda Fountain Dress",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Платье продавщицы газировки"
+    }
+  },
+  {
+    "id": "SoldierSpecial",
+    "kind": "Outfit",
+    "name": "Soldier Uniform",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Солдатская форма"
+    }
+  },
+  {
+    "id": "SportsfanSpecial",
+    "kind": "Outfit",
+    "name": "Sports Fan Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм болельщика"
+    }
+  },
+  {
+    "id": "SunsetSarsaparilla",
+    "kind": "Theme",
+    "roomType": "NukaCola",
+    "themeValue": "SunsetSarsaparilla",
+    "name": "Nuka Cola: Sunset Sarsaparilla",
+    "names": {
+      "ru": "Завод «Ядер-колы»: Сансет Саспарилла"
+    }
+  },
+  {
+    "id": "SurgeonSpecial",
+    "kind": "Outfit",
+    "name": "Surgeon Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм хирурга"
+    }
+  },
+  {
+    "id": "SurgicalRipper",
+    "kind": "Weapon",
+    "name": "Surgical Ripper",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Хирургический потрошитель"
+    }
+  },
+  {
+    "id": "SurgicalRipper_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Surgical Ripper",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенный хирургический потрошитель"
+    }
+  },
+  {
+    "id": "SurgicalRipper_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Surgical Ripper",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленный хирургический потрошитель"
+    }
+  },
+  {
+    "id": "SurgicalRipper_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Surgical Ripper",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавый хирургический потрошитель"
+    }
+  },
+  {
+    "id": "SurvivorSpecial",
+    "kind": "Outfit",
+    "name": "Survivor Armor",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Броня выжившего"
+    }
+  },
+  {
+    "id": "SweaterVest",
+    "kind": "Outfit",
+    "name": "Pre-War Suburbanite",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Довоенный житель пригорода"
+    }
+  },
+  {
+    "id": "Swimsuit",
+    "kind": "Outfit",
+    "name": "Swimsuit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Купальник"
+    }
+  },
+  {
+    "id": "SynthArmor_Heavy",
+    "kind": "Outfit",
+    "name": "Heavy Synth Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Тяжёлая броня синтов"
+    }
+  },
+  {
+    "id": "T60Pistol",
+    "kind": "Weapon",
+    "name": "T60 Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Пистолет T60"
+    }
+  },
+  {
+    "id": "T60Pistol_ArmorPiercing",
+    "kind": "Weapon",
+    "name": "Armor Piercing T60 Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Бронебойный пистолет T60"
+    }
+  },
+  {
+    "id": "T60Pistol_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced T60 Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенный пистолет T60"
+    }
+  },
+  {
+    "id": "T60Pistol_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened T60 Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленный пистолет T60"
+    }
+  },
+  {
+    "id": "T60Pistol_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty T60 Pistol",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавый пистолет T60"
+    }
+  },
+  {
+    "id": "ThreedogSpecial",
+    "kind": "Outfit",
+    "name": "Three Dog's Outfit",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Костюм Три-Собаки"
+    }
+  },
+  {
+    "id": "TranqPistol",
+    "kind": "Weapon",
+    "name": "Tranq Gun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Транквилизатор"
+    }
+  },
+  {
+    "id": "TranqPistol_Enhanced",
+    "kind": "Weapon",
+    "name": "Enhanced Tranq Gun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Улучшенный транквилизатор"
+    }
+  },
+  {
+    "id": "TranqPistol_Hardened",
+    "kind": "Weapon",
+    "name": "Hardened Tranq Gun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Закаленный транквилизатор"
+    }
+  },
+  {
+    "id": "TranqPistol_Rusty",
+    "kind": "Weapon",
+    "name": "Rusty Tranq Gun",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Ржавый транквилизатор"
+    }
+  },
+  {
+    "id": "UltraciteGatling1",
+    "kind": "Weapon",
+    "name": "Ultracite Gatling Laser",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Гатлинг-лазер из ультрацита"
+    }
+  },
+  {
+    "id": "UltraciteGatling2",
+    "kind": "Weapon",
+    "name": "Maximized Ultracite Gatling Laser",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Максимальный гатлинг-лазер из ультрацита"
+    }
+  },
+  {
+    "id": "UltracitePlasma1",
+    "kind": "Weapon",
+    "name": "Ultracite Plasma Rifle",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Плазменная винтовка из ультрацита"
+    }
+  },
+  {
+    "id": "UltracitePlasma2",
+    "kind": "Weapon",
+    "name": "Optimized Ultracite Plasma Rifle",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Оптимизированная плазменная винтовка из ультрацита"
+    }
+  },
+  {
+    "id": "UltraciteSword1",
+    "kind": "Weapon",
+    "name": "Ultracite Sword",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Меч из ультрацита"
+    }
+  },
+  {
+    "id": "UltraciteSword2",
+    "kind": "Weapon",
+    "name": "Ultracite Sword2",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Меч из ультрацита 2"
+    }
+  },
+  {
+    "id": "UtilityJumpsuit",
+    "kind": "Outfit",
+    "name": "Armored Vault Suit",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Бронированный комбинезон убежища"
+    }
+  },
+  {
+    "id": "UtilityJumpsuit_Heavy",
+    "kind": "Outfit",
+    "name": "Heavy Vault Suit",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Тяжёлый комбинезон убежища"
+    }
+  },
+  {
+    "id": "UtilityJumpsuit_Sturdy",
+    "kind": "Outfit",
+    "name": "Sturdy Vault Suit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Прочный комбинезон убежища"
+    }
+  },
+  {
+    "id": "Vault33Suit",
+    "kind": "Outfit",
+    "name": "Vault 33 Suit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Комбинезон убежища 33"
+    }
+  },
+  {
+    "id": "VaultSecurityOutfit",
+    "kind": "Outfit",
+    "name": "Vault Security Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Форма охраны убежища"
+    }
+  },
+  {
+    "id": "Vest",
+    "kind": "Outfit",
+    "name": "Post-War Casanova",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Послевоенный Казанова"
+    }
+  },
+  {
+    "id": "WandererArmor",
+    "kind": "Outfit",
+    "name": "Leather Armor",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Кожаная броня"
+    }
+  },
+  {
+    "id": "WandererArmor_Heavy",
+    "kind": "Outfit",
+    "name": "Heavy Leather Armor",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Тяжёлая кожаная броня"
+    }
+  },
+  {
+    "id": "WandererArmor_Sturdy",
+    "kind": "Outfit",
+    "name": "Sturdy Leather Armor",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Прочная кожаная броня"
+    }
+  },
+  {
+    "id": "WastelandSurgeon",
+    "kind": "Outfit",
+    "name": "Wasteland Surgeon",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Хирург Пустошей"
+    }
+  },
+  {
+    "id": "WastelandSurgeon_Doctor",
+    "kind": "Outfit",
+    "name": "Wasteland Doctor",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Врач Пустошей"
+    }
+  },
+  {
+    "id": "WastelandSurgeon_Settler",
+    "kind": "Outfit",
+    "name": "Wasteland Medic",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Медик Пустошей"
+    }
+  },
+  {
+    "id": "WeaponFactory_Ultracite",
+    "kind": "Theme",
+    "roomType": "WeaponFactory",
+    "themeValue": "Ultracite",
+    "name": "Weapon Factory: Ultracite",
+    "names": {
+      "ru": "Оружейная мастерская: Ультрацит"
+    }
+  },
+  {
+    "id": "WeddingDress",
+    "kind": "Outfit",
+    "name": "Wedding Dress",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Свадебное платье"
+    }
+  },
+  {
+    "id": "WilzigsTravelwear",
+    "kind": "Outfit",
+    "name": "Wilzig's Travelwear",
+    "rarity": "Legendary",
+    "names": {
+      "ru": "Дорожная одежда Вилзига"
+    }
+  },
+  {
+    "id": "WorkDress",
+    "kind": "Outfit",
+    "name": "Rural Schoolmarm",
+    "rarity": "Normal",
+    "names": {
+      "ru": "Сельская учительница"
+    }
+  },
+  {
+    "id": "WrestlerSpecial",
+    "kind": "Outfit",
+    "name": "Wrestler Outfit",
+    "rarity": "Rare",
+    "names": {
+      "ru": "Костюм рестлера"
+    }
+  }
+]
